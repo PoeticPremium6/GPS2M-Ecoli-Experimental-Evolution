@@ -1,0 +1,19 @@
+name: Reproduce public structural controls
+
+on: [push, pull_request, workflow_dispatch]
+
+jobs:
+  public-structure:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - name: Install direct dependencies
+        run: python -m pip install -r upstream_public_structure/requirements.txt
+      - name: Test matching
+        run: python -B -m unittest discover -s upstream_public_structure/tests -v
+      - name: Rebuild and compare structural results
+        run: python -B -u upstream_public_structure/run_structure.py --output "$RUNNER_TEMP/public_structure.tsv"

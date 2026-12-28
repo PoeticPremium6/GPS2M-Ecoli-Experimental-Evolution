@@ -18,6 +18,10 @@ The replay starts from frozen derived inputs. It reselects matched controls, rec
 
 The [cohort workflow](upstream_cohort/README.md) rebuilds the public ALE record-inclusion tiers from frozen evidence tables; it does not retrieve the original source records.
 
+## Public structural matched controls
+
+The [structural workflow](upstream_public_structure/README.md) rebuilds the public-mask matched controls and compares the six outcomes per cohort with the archived sensitivity analysis.
+
 ## Historical repository
 
 The original Data, Figures and Scripts directories remain as historical material. Their [original README](README_historical.md) describes an earlier interpretation.

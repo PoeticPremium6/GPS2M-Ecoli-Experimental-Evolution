@@ -1,0 +1,12 @@
+{
+  ".gitattributes": "705fd4d6451a31d36b3df7de96f83f30ac976c9b4a6d1e51671d8e2f33e2d0da",
+  "README.md": "7eee6a2f8172666ff06aff576ba3fff0df5d0064e8168b8545edb2b2ec411893",
+  "inputs/cohorts.tsv": "1e520aa3bf571386977938de2cdd6f732c20ad037933c96d4ca84c46c73a1cb3",
+  "inputs/public_cases.tsv.gz": "b34b6e9d6fc1b31cc073a5e24fd9810761923e4eb8c45eb24535bd48fa09c499",
+  "inputs/public_residue_universe.tsv.gz": "09887326c3790ba52e4c38101d95dd2cb5aae3084bfea505fedd51b1d2789338",
+  "matching.py": "b9c6de93b062910bab5197f93a36a475e8033a5fc9556ba10aa099dc199bb2f1",
+  "reference/public_mask_results.tsv": "600c503466239472fab461e74be3096d4f375cd3b7e5c206169b078315487128",
+  "requirements.txt": "5f611d39ee5c198144434c76b7155d51b4ab617e9cbc8848e200a01bb4390888",
+  "run_structure.py": "7021d11cb6133b5996816d3a35c53ffb917e28cd255be6541fe934982f0f0617",
+  "tests/test_matching.py": "9158c642b19fd777e5e88938079bbef690a2fe67bc632407661e4f4bdc440d03"
+}

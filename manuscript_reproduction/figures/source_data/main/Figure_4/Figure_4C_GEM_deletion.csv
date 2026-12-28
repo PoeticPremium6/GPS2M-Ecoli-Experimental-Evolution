@@ -1,0 +1,6 @@
+deletion_id,deleted_gene_ids,growth_ratio,nitrate_flux,solver_status,interpretation_boundary
+narG_single,b1224,1.0,20,optimal,GPR logic only; transcriptional regulation and allele kinetics are absent from the GEM
+narH_single,b1225,1.0,20,optimal,GPR logic only; transcriptional regulation and allele kinetics are absent from the GEM
+narGH_double,b1224|b1225,1.0,20,optimal,GPR logic only; transcriptional regulation and allele kinetics are absent from the GEM
+narGHI_complex,b1224|b1225|b1226|b1227,1.0,20,optimal,GPR logic only; transcriptional regulation and allele kinetics are absent from the GEM
+narGHI_plus_narZYV,b1224|b1225|b1226|b1227|b1465|b1466|b1467|b1468,0.915354663958,0,optimal,GPR logic only; transcriptional regulation and allele kinetics are absent from the GEM

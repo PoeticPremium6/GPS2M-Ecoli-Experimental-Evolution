@@ -1,0 +1,7 @@
+cohort,mapping_status,site_strata,cohort_strata,share_percent
+Public ALE,Exact,519,553,93.85171790235081
+Public ALE,Discordant,3,553,0.5424954792043399
+Public ALE,Unmapped,31,553,5.605786618444847
+LTEE,Exact,1353,1359,99.55849889624724
+LTEE,Discordant,3,1359,0.22075055187637968
+LTEE,Unmapped,3,1359,0.22075055187637968

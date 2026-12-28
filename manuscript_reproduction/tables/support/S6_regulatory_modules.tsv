@@ -1,0 +1,144 @@
+module	universe	query	annotated	overlap	p	q
+Acetate	288	16	0	0	1	1
+Acid Shock RNA	288	16	0	0	1	1
+ArcA	288	16	4	0	1	1
+Arginine	288	16	1	0	1	1
+BasR	288	16	0	0	1	1
+Biofilm	288	16	0	0	1	1
+Biotin	288	16	2	1	0.108207510646535	1
+CP4-44	288	16	0	0	1	1
+Capsule	288	16	2	0	1	1
+Cellulose	288	16	5	0	1	1
+Cold Shock	288	16	0	0	1	1
+Copper	288	16	2	0	1	1
+CpxR	288	16	4	0	1	1
+Cra	288	16	2	0	1	1
+Crp-1	288	16	1	0	1	1
+Crp-2	288	16	0	0	1	1
+Curli-1	288	16	0	0	1	1
+Curli-2	288	16	0	0	1	1
+Cysteine-1	288	16	2	0	1	1
+Cysteine-2	288	16	0	0	1	1
+Cytochrome c	288	16	1	0	1	1
+DNA Damage	288	16	3	0	1	1
+DhaR	288	16	0	0	1	1
+Dipeptide	288	16	2	0	1	1
+Efflux Pump	288	16	0	0	1	1
+EvgA	288	16	0	0	1	1
+FDH-N/NRA	288	16	2	0	1	1
+FDH-O	288	16	1	0	1	1
+FHL	288	16	2	1	0.108207510646535	1
+Fatty Acid	288	16	2	0	1	1
+Ferric Citrate	288	16	1	0	1	1
+Fimbriae	288	16	0	0	1	1
+Flagella	288	16	0	0	1	1
+FlhDC-1	288	16	0	0	1	1
+FlhDC-2	288	16	1	1	0.0555555555555556	1
+FliA	288	16	0	0	1	1
+Fnr-1	288	16	3	0	1	1
+Fnr-2	288	16	5	0	1	1
+Fnr-3	288	16	3	0	1	1
+FucR/AllR/AraC	288	16	4	1	0.205362673270247	1
+FucR/ExuR	288	16	3	0	1	1
+Fur-1	288	16	4	1	0.205362673270247	1
+Fur-2	288	16	4	0	1	1
+GadX	288	16	0	0	1	1
+GadXW	288	16	0	0	1	1
+Galactose	288	16	1	0	1	1
+GlcNAc	288	16	4	0	1	1
+Gluconate	288	16	2	0	1	1
+Glutamine	288	16	0	0	1	1
+Glutarate	288	16	0	0	1	1
+Glycerol	288	16	1	0	1	1
+Glycine	288	16	0	0	1	1
+Glycolate	288	16	1	0	1	1
+Glyoxylate	288	16	2	0	1	1
+Histidine	288	16	1	0	1	1
+IS Elements-1	288	16	0	0	1	1
+IS Elements-2	288	16	0	0	1	1
+Ile/Val	288	16	1	1	0.0555555555555556	1
+Isc System	288	16	1	0	1	1
+LPS	288	16	0	0	1	1
+Leu/Val/Ile	288	16	0	0	1	1
+Leucine	288	16	1	1	0.0555555555555556	1
+Lrp	288	16	1	0	1	1
+Lysine/T2SS	288	16	1	0	1	1
+Magnesium	288	16	2	0	1	1
+Maltose	288	16	1	0	1	1
+Membrane	288	16	1	0	1	1
+Methionine	288	16	3	0	1	1
+Microaerobic	288	16	0	0	1	1
+Molybdenum	288	16	0	0	1	1
+N Reduction	288	16	2	0	1	1
+NDH-1	288	16	2	1	0.108207510646535	1
+NO Stress	288	16	2	0	1	1
+NRZ	288	16	0	0	1	1
+Nickel	288	16	1	0	1	1
+Nickel/Cobalt	288	16	0	0	1	1
+Nitrate/Nitrite	288	16	2	0	1	1
+Nitrogen	288	16	1	1	0.0555555555555556	1
+NrdR	288	16	1	1	0.0555555555555556	1
+NtrC-1	288	16	2	0	1	1
+NtrC-2	288	16	0	0	1	1
+NtrC-3	288	16	1	0	1	1
+Nucleoside	288	16	0	0	1	1
+Nucleotide Stress	288	16	1	0	1	1
+Osmoprotectant	288	16	0	0	1	1
+Oxidoreductase	288	16	0	0	1	1
+OxyR	288	16	4	0	1	1
+PaaX	288	16	0	0	1	1
+Phage Shock	288	16	0	0	1	1
+Phosphate-1	288	16	1	0	1	1
+Phosphate-2	288	16	4	0	1	1
+PlaR	288	16	0	0	1	1
+Potassium	288	16	0	0	1	1
+Propionate	288	16	1	0	1	1
+Purine	288	16	2	0	1	1
+Putrescine	288	16	0	0	1	1
+Pyrimidine	288	16	3	0	1	1
+Pyruvate-1	288	16	0	0	1	1
+Pyruvate-2	288	16	0	0	1	1
+Quorum Sensing	288	16	0	0	1	1
+Resistance	288	16	0	0	1	1
+Rhamnose	288	16	2	0	1	1
+Ribose	288	16	1	0	1	1
+RpoE	288	16	1	0	1	1
+RpoH	288	16	5	1	0.250130973367698	1
+RpoS	288	16	6	0	1	1
+SCFA	288	16	1	0	1	1
+Salicylic Acid	288	16	0	0	1	1
+Sialic Acid	288	16	1	0	1	1
+Sorbitol	288	16	0	0	1	1
+SoxS	288	16	11	2	0.118729811856267	1
+Suf System	288	16	1	0	1	1
+Sugar Diacid	288	16	3	0	1	1
+Sulfate	288	16	1	0	1	1
+Sulfoquinovose	288	16	0	0	1	1
+Thiamine-1	288	16	1	0	1	1
+Thiamine-2	288	16	0	0	1	1
+Thr/Ser-1	288	16	0	0	1	1
+Thr/Ser-2	288	16	0	0	1	1
+Translation	288	16	9	0	1	1
+Tryptophan	288	16	0	0	1	1
+Tryptophanase	288	16	0	0	1	1
+Tyr/Trp/Phe	288	16	0	0	1	1
+UC-1	288	16	0	0	1	1
+UC-2	288	16	8	0	1	1
+UC-3	288	16	4	1	0.205362673270247	1
+UC-4	288	16	0	0	1	1
+UC-5	288	16	0	0	1	1
+UC-6	288	16	0	0	1	1
+UC-7	288	16	3	0	1	1
+UC-8	288	16	0	0	1	1
+UC-9	288	16	1	0	1	1
+Xylose	288	16	0	0	1	1
+YcjW	288	16	1	0	1	1
+YgbI	288	16	1	1	0.0555555555555556	1
+YgeV	288	16	0	0	1	1
+YieP	288	16	0	0	1	1
+YjfJ	288	16	0	0	1	1
+YmfT	288	16	0	0	1	1
+Zinc-1	288	16	1	0	1	1
+Zinc-2	288	16	0	0	1	1
+gcvB	288	16	1	0	1	1
+ppGpp	288	16	4	0	1	1

@@ -1,0 +1,21 @@
+condition_id,gene,model_gene_id,target_reaction,perturbation,baseline_growth,KO_status,KO_growth,KO_growth_fraction,KO_growth_loss_fraction,ATPM_relaxed_status_if_infeasible,ATPM_relaxed_growth_if_infeasible,interpretation,loss_display
+aerobic_glucose_reference,guaD,b2883,GUAD,whole_gene_KO,0.821797933626604,optimal,0.821797933626602,0.999999999999998,2.44249065417534e-15,,,complete hypothetical loss of function; not observed variant phenotype,0
+aerobic_glucose_reference,bioB,b0775,BTS5,whole_gene_KO,0.821797933626604,optimal,0,0,1,,,complete hypothetical loss of function; not observed variant phenotype,1
+aerobic_glucose_reference,sodB,b1656,SPODM,whole_gene_KO,0.821797933626604,optimal,0.821797933626627,1.00000000000003,-2.73114864057789e-14,,,complete hypothetical loss of function; not observed variant phenotype,0
+aerobic_glucose_reference,fucI,b2802,FCI,whole_gene_KO,0.821797933626604,optimal,0.82179793362661,1.00000000000001,-6.88338275267597e-15,,,complete hypothetical loss of function; not observed variant phenotype,0
+anaerobic_glucose,guaD,b2883,GUAD,whole_gene_KO,0.157539816937596,optimal,0.157539816937594,0.999999999999987,1.32116539930394e-14,,,complete hypothetical loss of function; not observed variant phenotype,0
+anaerobic_glucose,bioB,b0775,BTS5,whole_gene_KO,0.157539816937596,optimal,0,0,1,,,complete hypothetical loss of function; not observed variant phenotype,1
+anaerobic_glucose,sodB,b1656,SPODM,whole_gene_KO,0.157539816937596,optimal,0.157539816937591,0.999999999999972,2.83106871279415e-14,,,complete hypothetical loss of function; not observed variant phenotype,0
+anaerobic_glucose,fucI,b2802,FCI,whole_gene_KO,0.157539816937596,optimal,0.157539816937595,0.999999999999998,1.77635683940025e-15,,,complete hypothetical loss of function; not observed variant phenotype,0
+anaerobic_glucose_nitrate,guaD,b2883,GUAD,whole_gene_KO,0.684205909944245,optimal,0.684205909944292,1.00000000000007,-6.99440505513849e-14,,,complete hypothetical loss of function; not observed variant phenotype,0
+anaerobic_glucose_nitrate,bioB,b0775,BTS5,whole_gene_KO,0.684205909944245,optimal,0,0,1,,,complete hypothetical loss of function; not observed variant phenotype,1
+anaerobic_glucose_nitrate,sodB,b1656,SPODM,whole_gene_KO,0.684205909944245,optimal,0.684205909944282,1.00000000000006,-5.50670620214078e-14,,,complete hypothetical loss of function; not observed variant phenotype,0
+anaerobic_glucose_nitrate,fucI,b2802,FCI,whole_gene_KO,0.684205909944245,optimal,0.684205909944282,1.00000000000006,-5.50670620214078e-14,,,complete hypothetical loss of function; not observed variant phenotype,0
+anaerobic_glucose_formate_nitrate,guaD,b2883,GUAD,whole_gene_KO,0.741777329151267,optimal,0.741777329151255,0.999999999999984,1.57651669496772e-14,,,complete hypothetical loss of function; not observed variant phenotype,0
+anaerobic_glucose_formate_nitrate,bioB,b0775,BTS5,whole_gene_KO,0.741777329151267,optimal,0,0,1,,,complete hypothetical loss of function; not observed variant phenotype,1
+anaerobic_glucose_formate_nitrate,sodB,b1656,SPODM,whole_gene_KO,0.741777329151267,optimal,0.741777329151277,1.00000000000001,-1.31006316905768e-14,,,complete hypothetical loss of function; not observed variant phenotype,0
+anaerobic_glucose_formate_nitrate,fucI,b2802,FCI,whole_gene_KO,0.741777329151267,optimal,0.741777329151278,1.00000000000001,-1.48769885299771e-14,,,complete hypothetical loss of function; not observed variant phenotype,0
+anaerobic_formate_nitrate,guaD,b2883,GUAD,whole_gene_KO,0.0154867773333084,optimal,0.0154867773333062,0.999999999999859,1.41442413337245e-13,,,complete hypothetical loss of function; not observed variant phenotype,0
+anaerobic_formate_nitrate,bioB,b0775,BTS5,whole_gene_KO,0.0154867773333084,optimal,0.0154867773333087,1.00000000000003,-2.55351295663786e-14,,,complete hypothetical loss of function; not observed variant phenotype,0
+anaerobic_formate_nitrate,sodB,b1656,SPODM,whole_gene_KO,0.0154867773333084,optimal,0.0154867773333061,0.999999999999858,1.42330591756945e-13,,,complete hypothetical loss of function; not observed variant phenotype,0
+anaerobic_formate_nitrate,fucI,b2802,FCI,whole_gene_KO,0.0154867773333084,optimal,0.015486777333309,1.00000000000004,-3.88578058618805e-14,,,complete hypothetical loss of function; not observed variant phenotype,0

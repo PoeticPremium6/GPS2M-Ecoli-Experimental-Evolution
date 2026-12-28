@@ -1,0 +1,19 @@
+cohort	scope	partner	observed	positive_control_slots	expected	excess
+Public ALE	all	amino_acid	164	2740	137	27
+Public ALE	all	nucleotide	13	335	16.75	-3.75
+Public ALE	all	unclassified	0	9	0.45	-0.45
+Public ALE	RpoB	amino_acid	36	407	20.35	15.65
+Public ALE	RpoB	nucleotide	0	0	0	0
+Public ALE	RpoB	unclassified	0	0	0	0
+Public ALE	other	amino_acid	128	2333	116.65	11.35
+Public ALE	other	nucleotide	13	335	16.75	-3.75
+Public ALE	other	unclassified	0	9	0.45	-0.45
+LTEE	all	amino_acid	306	6134	306.7	-0.7
+LTEE	all	nucleotide	31	571	28.55	2.45
+LTEE	all	unclassified	0	16	0.8	-0.8
+LTEE	RpoB	amino_acid	3	64	3.2	-0.2
+LTEE	RpoB	nucleotide	0	0	0	0
+LTEE	RpoB	unclassified	0	0	0	0
+LTEE	other	amino_acid	303	6070	303.5	-0.5
+LTEE	other	nucleotide	31	571	28.55	2.45
+LTEE	other	unclassified	0	16	0.8	-0.8

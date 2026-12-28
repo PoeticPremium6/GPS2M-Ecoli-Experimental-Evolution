@@ -1,0 +1,4047 @@
+cohort	rpob	outcome	eligible	positive_in_pool	positive_controls	observed	sites
+LTEE	0	direct_transition_contact_3a	20	0	0	0	70
+LTEE	0	direct_transition_contact_3a	20	1	1	0	1
+LTEE	0	direct_transition_contact_3a	21	0	0	0	60
+LTEE	0	direct_transition_contact_3a	21	1	1	0	2
+LTEE	0	direct_transition_contact_3a	21	2	2	0	2
+LTEE	0	direct_transition_contact_3a	22	0	0	0	67
+LTEE	0	direct_transition_contact_3a	22	1	1	0	3
+LTEE	0	direct_transition_contact_3a	22	2	2	0	1
+LTEE	0	direct_transition_contact_3a	22	3	3	0	1
+LTEE	0	direct_transition_contact_3a	23	0	0	0	45
+LTEE	0	direct_transition_contact_3a	23	1	1	0	3
+LTEE	0	direct_transition_contact_3a	23	1	1	1	1
+LTEE	0	direct_transition_contact_3a	23	3	3	0	1
+LTEE	0	direct_transition_contact_3a	23	5	5	0	1
+LTEE	0	direct_transition_contact_3a	24	0	0	0	51
+LTEE	0	direct_transition_contact_3a	24	1	0	0	1
+LTEE	0	direct_transition_contact_3a	24	1	1	0	1
+LTEE	0	direct_transition_contact_3a	24	2	2	0	2
+LTEE	0	direct_transition_contact_3a	25	0	0	0	57
+LTEE	0	direct_transition_contact_3a	25	4	4	0	1
+LTEE	0	direct_transition_contact_3a	26	0	0	0	49
+LTEE	0	direct_transition_contact_3a	26	1	1	0	1
+LTEE	0	direct_transition_contact_3a	27	0	0	0	43
+LTEE	0	direct_transition_contact_3a	27	1	1	0	3
+LTEE	0	direct_transition_contact_3a	27	2	1	0	1
+LTEE	0	direct_transition_contact_3a	27	2	2	0	1
+LTEE	0	direct_transition_contact_3a	28	0	0	0	44
+LTEE	0	direct_transition_contact_3a	28	3	1	0	1
+LTEE	0	direct_transition_contact_3a	29	0	0	0	45
+LTEE	0	direct_transition_contact_3a	30	0	0	0	33
+LTEE	0	direct_transition_contact_3a	30	1	1	0	1
+LTEE	0	direct_transition_contact_3a	30	2	2	1	1
+LTEE	0	direct_transition_contact_3a	30	4	3	0	1
+LTEE	0	direct_transition_contact_3a	31	0	0	0	36
+LTEE	0	direct_transition_contact_3a	31	1	0	0	1
+LTEE	0	direct_transition_contact_3a	31	1	1	0	2
+LTEE	0	direct_transition_contact_3a	31	2	2	0	1
+LTEE	0	direct_transition_contact_3a	31	4	2	0	1
+LTEE	0	direct_transition_contact_3a	31	4	4	0	1
+LTEE	0	direct_transition_contact_3a	32	0	0	0	35
+LTEE	0	direct_transition_contact_3a	32	8	4	0	1
+LTEE	0	direct_transition_contact_3a	33	0	0	0	37
+LTEE	0	direct_transition_contact_3a	33	1	0	0	1
+LTEE	0	direct_transition_contact_3a	33	1	1	0	1
+LTEE	0	direct_transition_contact_3a	33	2	1	0	1
+LTEE	0	direct_transition_contact_3a	34	0	0	0	31
+LTEE	0	direct_transition_contact_3a	34	1	1	0	2
+LTEE	0	direct_transition_contact_3a	34	4	3	0	1
+LTEE	0	direct_transition_contact_3a	35	0	0	0	32
+LTEE	0	direct_transition_contact_3a	35	1	0	0	1
+LTEE	0	direct_transition_contact_3a	35	1	1	0	1
+LTEE	0	direct_transition_contact_3a	35	3	2	0	1
+LTEE	0	direct_transition_contact_3a	35	4	1	0	1
+LTEE	0	direct_transition_contact_3a	36	0	0	0	28
+LTEE	0	direct_transition_contact_3a	36	2	1	0	1
+LTEE	0	direct_transition_contact_3a	37	0	0	0	20
+LTEE	0	direct_transition_contact_3a	37	2	1	0	1
+LTEE	0	direct_transition_contact_3a	38	0	0	0	33
+LTEE	0	direct_transition_contact_3a	38	5	2	0	1
+LTEE	0	direct_transition_contact_3a	39	0	0	0	26
+LTEE	0	direct_transition_contact_3a	39	1	0	0	1
+LTEE	0	direct_transition_contact_3a	39	2	1	0	1
+LTEE	0	direct_transition_contact_3a	39	3	1	0	1
+LTEE	0	direct_transition_contact_3a	39	4	4	0	1
+LTEE	0	direct_transition_contact_3a	40	0	0	0	19
+LTEE	0	direct_transition_contact_3a	40	1	0	0	1
+LTEE	0	direct_transition_contact_3a	41	0	0	0	24
+LTEE	0	direct_transition_contact_3a	41	2	2	0	2
+LTEE	0	direct_transition_contact_3a	42	0	0	0	24
+LTEE	0	direct_transition_contact_3a	43	0	0	0	21
+LTEE	0	direct_transition_contact_3a	43	1	1	0	1
+LTEE	0	direct_transition_contact_3a	43	3	2	1	1
+LTEE	0	direct_transition_contact_3a	44	0	0	0	14
+LTEE	0	direct_transition_contact_3a	44	1	0	0	1
+LTEE	0	direct_transition_contact_3a	44	1	1	0	1
+LTEE	0	direct_transition_contact_3a	45	0	0	0	13
+LTEE	0	direct_transition_contact_3a	45	1	0	0	1
+LTEE	0	direct_transition_contact_3a	45	2	0	0	1
+LTEE	0	direct_transition_contact_3a	45	2	0	1	1
+LTEE	0	direct_transition_contact_3a	45	2	2	0	1
+LTEE	0	direct_transition_contact_3a	46	0	0	0	13
+LTEE	0	direct_transition_contact_3a	46	1	0	0	1
+LTEE	0	direct_transition_contact_3a	47	0	0	0	10
+LTEE	0	direct_transition_contact_3a	47	1	0	0	1
+LTEE	0	direct_transition_contact_3a	48	0	0	0	19
+LTEE	0	direct_transition_contact_3a	48	3	0	0	1
+LTEE	0	direct_transition_contact_3a	48	4	1	0	1
+LTEE	0	direct_transition_contact_3a	49	0	0	0	18
+LTEE	0	direct_transition_contact_3a	50	0	0	0	20
+LTEE	0	direct_transition_contact_3a	51	0	0	0	19
+LTEE	0	direct_transition_contact_3a	52	0	0	0	14
+LTEE	0	direct_transition_contact_3a	53	0	0	0	9
+LTEE	0	direct_transition_contact_3a	54	0	0	0	10
+LTEE	0	direct_transition_contact_3a	55	0	0	0	12
+LTEE	0	direct_transition_contact_3a	55	1	0	0	1
+LTEE	0	direct_transition_contact_3a	56	0	0	0	4
+LTEE	0	direct_transition_contact_3a	57	0	0	0	7
+LTEE	0	direct_transition_contact_3a	57	1	0	0	1
+LTEE	0	direct_transition_contact_3a	58	0	0	0	14
+LTEE	0	direct_transition_contact_3a	59	0	0	0	7
+LTEE	0	direct_transition_contact_3a	60	0	0	0	9
+LTEE	0	direct_transition_contact_3a	60	2	0	0	1
+LTEE	0	direct_transition_contact_3a	61	0	0	0	12
+LTEE	0	direct_transition_contact_3a	62	0	0	0	13
+LTEE	0	direct_transition_contact_3a	63	0	0	0	14
+LTEE	0	direct_transition_contact_3a	64	0	0	0	7
+LTEE	0	direct_transition_contact_3a	65	0	0	0	6
+LTEE	0	direct_transition_contact_3a	66	0	0	0	6
+LTEE	0	direct_transition_contact_3a	66	3	0	0	1
+LTEE	0	direct_transition_contact_3a	67	0	0	0	6
+LTEE	0	direct_transition_contact_3a	67	2	1	0	1
+LTEE	0	direct_transition_contact_3a	68	0	0	0	7
+LTEE	0	direct_transition_contact_3a	69	0	0	0	6
+LTEE	0	direct_transition_contact_3a	69	8	3	0	1
+LTEE	0	direct_transition_contact_3a	70	6	1	0	1
+LTEE	0	direct_transition_contact_3a	71	0	0	0	4
+LTEE	0	direct_transition_contact_3a	72	0	0	0	1
+LTEE	0	direct_transition_contact_3a	73	0	0	0	4
+LTEE	0	direct_transition_contact_3a	74	0	0	0	2
+LTEE	0	direct_transition_contact_3a	75	0	0	0	1
+LTEE	0	direct_transition_contact_3a	75	8	1	0	1
+LTEE	0	direct_transition_contact_3a	76	0	0	0	1
+LTEE	0	direct_transition_contact_3a	77	0	0	0	2
+LTEE	0	direct_transition_contact_3a	79	0	0	0	2
+LTEE	0	direct_transition_contact_3a	80	0	0	0	2
+LTEE	0	direct_transition_contact_3a	81	0	0	0	1
+LTEE	0	direct_transition_contact_3a	83	0	0	0	1
+LTEE	0	direct_transition_contact_3a	84	0	0	0	2
+LTEE	0	direct_transition_contact_3a	85	0	0	0	4
+LTEE	0	direct_transition_contact_3a	87	0	0	0	1
+LTEE	0	direct_transition_contact_3a	87	2	0	0	1
+LTEE	0	direct_transition_contact_3a	88	0	0	0	1
+LTEE	0	direct_transition_contact_3a	88	1	1	0	1
+LTEE	0	direct_transition_contact_3a	89	0	0	0	1
+LTEE	0	direct_transition_contact_3a	90	2	0	1	1
+LTEE	0	direct_transition_contact_3a	92	0	0	0	1
+LTEE	0	direct_transition_contact_3a	92	4	0	0	1
+LTEE	0	direct_transition_contact_3a	93	0	0	0	1
+LTEE	0	direct_transition_contact_3a	94	0	0	0	1
+LTEE	0	direct_transition_contact_3a	95	0	0	0	1
+LTEE	0	direct_transition_contact_3a	95	2	1	0	1
+LTEE	0	direct_transition_contact_3a	99	0	0	0	1
+LTEE	0	direct_transition_contact_3a	100	0	0	0	1
+LTEE	0	direct_transition_contact_3a	101	0	0	0	1
+LTEE	0	direct_transition_contact_3a	102	0	0	0	1
+LTEE	0	direct_transition_contact_3a	103	0	0	0	1
+LTEE	0	direct_transition_contact_3a	113	1	0	0	1
+LTEE	0	direct_transition_contact_3a	113	1	1	1	1
+LTEE	0	direct_transition_contact_3a	114	0	0	0	1
+LTEE	0	direct_transition_contact_3a	114	3	0	0	1
+LTEE	0	direct_transition_contact_3a	139	10	1	1	1
+LTEE	0	direct_transition_contact_3a	174	1	0	0	1
+LTEE	0	direct_transition_contact_3a	193	0	0	0	1
+LTEE	0	direct_transition_contact_3a	215	0	0	0	1
+LTEE	0	interface_contact_5a	20	0	0	0	21
+LTEE	0	interface_contact_5a	20	0	0	1	1
+LTEE	0	interface_contact_5a	20	1	1	0	10
+LTEE	0	interface_contact_5a	20	1	1	1	1
+LTEE	0	interface_contact_5a	20	2	2	0	6
+LTEE	0	interface_contact_5a	20	2	2	1	2
+LTEE	0	interface_contact_5a	20	3	3	0	5
+LTEE	0	interface_contact_5a	20	3	3	1	1
+LTEE	0	interface_contact_5a	20	4	4	0	4
+LTEE	0	interface_contact_5a	20	5	5	0	9
+LTEE	0	interface_contact_5a	20	6	6	0	2
+LTEE	0	interface_contact_5a	20	6	6	1	2
+LTEE	0	interface_contact_5a	20	7	7	0	1
+LTEE	0	interface_contact_5a	20	8	8	0	1
+LTEE	0	interface_contact_5a	20	10	10	1	1
+LTEE	0	interface_contact_5a	20	11	11	0	2
+LTEE	0	interface_contact_5a	20	11	11	1	1
+LTEE	0	interface_contact_5a	20	15	15	0	1
+LTEE	0	interface_contact_5a	21	0	0	0	21
+LTEE	0	interface_contact_5a	21	1	1	0	2
+LTEE	0	interface_contact_5a	21	1	1	1	1
+LTEE	0	interface_contact_5a	21	2	1	1	1
+LTEE	0	interface_contact_5a	21	2	2	0	7
+LTEE	0	interface_contact_5a	21	2	2	1	1
+LTEE	0	interface_contact_5a	21	3	3	0	3
+LTEE	0	interface_contact_5a	21	4	4	0	1
+LTEE	0	interface_contact_5a	21	4	4	1	2
+LTEE	0	interface_contact_5a	21	5	4	0	1
+LTEE	0	interface_contact_5a	21	5	5	0	5
+LTEE	0	interface_contact_5a	21	5	5	1	1
+LTEE	0	interface_contact_5a	21	6	5	0	1
+LTEE	0	interface_contact_5a	21	6	6	0	4
+LTEE	0	interface_contact_5a	21	6	6	1	1
+LTEE	0	interface_contact_5a	21	7	6	0	1
+LTEE	0	interface_contact_5a	21	7	6	1	1
+LTEE	0	interface_contact_5a	21	7	7	0	3
+LTEE	0	interface_contact_5a	21	8	7	0	1
+LTEE	0	interface_contact_5a	21	9	8	0	1
+LTEE	0	interface_contact_5a	21	10	10	0	1
+LTEE	0	interface_contact_5a	21	11	11	0	1
+LTEE	0	interface_contact_5a	21	12	11	1	1
+LTEE	0	interface_contact_5a	21	15	14	0	1
+LTEE	0	interface_contact_5a	21	18	17	0	1
+LTEE	0	interface_contact_5a	22	0	0	0	23
+LTEE	0	interface_contact_5a	22	1	1	0	5
+LTEE	0	interface_contact_5a	22	2	1	0	1
+LTEE	0	interface_contact_5a	22	2	2	0	4
+LTEE	0	interface_contact_5a	22	2	2	1	1
+LTEE	0	interface_contact_5a	22	3	1	0	1
+LTEE	0	interface_contact_5a	22	3	2	0	3
+LTEE	0	interface_contact_5a	22	3	3	0	10
+LTEE	0	interface_contact_5a	22	4	3	0	2
+LTEE	0	interface_contact_5a	22	4	4	0	1
+LTEE	0	interface_contact_5a	22	4	4	1	1
+LTEE	0	interface_contact_5a	22	5	5	0	3
+LTEE	0	interface_contact_5a	22	6	5	0	2
+LTEE	0	interface_contact_5a	22	6	6	0	3
+LTEE	0	interface_contact_5a	22	6	6	1	1
+LTEE	0	interface_contact_5a	22	7	6	0	1
+LTEE	0	interface_contact_5a	22	7	6	1	1
+LTEE	0	interface_contact_5a	22	7	7	0	1
+LTEE	0	interface_contact_5a	22	7	7	1	1
+LTEE	0	interface_contact_5a	22	8	8	0	1
+LTEE	0	interface_contact_5a	22	9	7	0	2
+LTEE	0	interface_contact_5a	22	11	10	0	1
+LTEE	0	interface_contact_5a	22	16	15	1	1
+LTEE	0	interface_contact_5a	22	17	16	0	1
+LTEE	0	interface_contact_5a	22	18	16	1	1
+LTEE	0	interface_contact_5a	23	0	0	0	18
+LTEE	0	interface_contact_5a	23	1	1	0	1
+LTEE	0	interface_contact_5a	23	2	2	0	2
+LTEE	0	interface_contact_5a	23	2	2	1	1
+LTEE	0	interface_contact_5a	23	3	2	0	4
+LTEE	0	interface_contact_5a	23	3	3	0	2
+LTEE	0	interface_contact_5a	23	4	4	0	3
+LTEE	0	interface_contact_5a	23	4	4	1	3
+LTEE	0	interface_contact_5a	23	5	4	0	2
+LTEE	0	interface_contact_5a	23	5	5	0	3
+LTEE	0	interface_contact_5a	23	5	5	1	1
+LTEE	0	interface_contact_5a	23	6	4	0	1
+LTEE	0	interface_contact_5a	23	6	5	0	2
+LTEE	0	interface_contact_5a	23	6	5	1	1
+LTEE	0	interface_contact_5a	23	7	5	1	1
+LTEE	0	interface_contact_5a	23	7	6	1	1
+LTEE	0	interface_contact_5a	23	8	6	0	1
+LTEE	0	interface_contact_5a	23	8	7	0	1
+LTEE	0	interface_contact_5a	23	8	8	1	1
+LTEE	0	interface_contact_5a	23	10	9	0	1
+LTEE	0	interface_contact_5a	23	14	13	1	1
+LTEE	0	interface_contact_5a	24	0	0	0	20
+LTEE	0	interface_contact_5a	24	1	1	0	2
+LTEE	0	interface_contact_5a	24	2	0	0	1
+LTEE	0	interface_contact_5a	24	2	2	0	3
+LTEE	0	interface_contact_5a	24	3	1	0	1
+LTEE	0	interface_contact_5a	24	3	2	0	2
+LTEE	0	interface_contact_5a	24	3	3	0	3
+LTEE	0	interface_contact_5a	24	4	3	0	2
+LTEE	0	interface_contact_5a	24	4	3	1	1
+LTEE	0	interface_contact_5a	24	4	4	0	3
+LTEE	0	interface_contact_5a	24	5	5	0	4
+LTEE	0	interface_contact_5a	24	6	5	0	1
+LTEE	0	interface_contact_5a	24	6	6	0	2
+LTEE	0	interface_contact_5a	24	7	4	0	1
+LTEE	0	interface_contact_5a	24	8	6	1	1
+LTEE	0	interface_contact_5a	24	9	8	0	1
+LTEE	0	interface_contact_5a	24	10	8	1	1
+LTEE	0	interface_contact_5a	24	10	9	1	1
+LTEE	0	interface_contact_5a	24	10	10	0	1
+LTEE	0	interface_contact_5a	24	12	8	0	1
+LTEE	0	interface_contact_5a	24	14	11	0	1
+LTEE	0	interface_contact_5a	24	14	11	1	1
+LTEE	0	interface_contact_5a	24	14	12	1	1
+LTEE	0	interface_contact_5a	25	0	0	0	20
+LTEE	0	interface_contact_5a	25	1	1	0	4
+LTEE	0	interface_contact_5a	25	2	1	0	1
+LTEE	0	interface_contact_5a	25	2	2	0	3
+LTEE	0	interface_contact_5a	25	3	2	0	2
+LTEE	0	interface_contact_5a	25	3	3	1	1
+LTEE	0	interface_contact_5a	25	4	2	0	2
+LTEE	0	interface_contact_5a	25	4	3	1	1
+LTEE	0	interface_contact_5a	25	4	4	0	3
+LTEE	0	interface_contact_5a	25	5	3	0	1
+LTEE	0	interface_contact_5a	25	5	4	1	1
+LTEE	0	interface_contact_5a	25	5	5	0	1
+LTEE	0	interface_contact_5a	25	6	3	0	1
+LTEE	0	interface_contact_5a	25	6	4	0	2
+LTEE	0	interface_contact_5a	25	6	5	0	1
+LTEE	0	interface_contact_5a	25	6	5	1	1
+LTEE	0	interface_contact_5a	25	6	6	0	2
+LTEE	0	interface_contact_5a	25	7	4	0	2
+LTEE	0	interface_contact_5a	25	7	5	0	2
+LTEE	0	interface_contact_5a	25	9	8	0	1
+LTEE	0	interface_contact_5a	25	10	7	0	1
+LTEE	0	interface_contact_5a	25	10	8	0	1
+LTEE	0	interface_contact_5a	25	10	9	0	1
+LTEE	0	interface_contact_5a	25	10	10	1	1
+LTEE	0	interface_contact_5a	25	11	9	1	1
+LTEE	0	interface_contact_5a	25	13	10	0	1
+LTEE	0	interface_contact_5a	26	0	0	0	25
+LTEE	0	interface_contact_5a	26	1	0	0	2
+LTEE	0	interface_contact_5a	26	1	1	0	1
+LTEE	0	interface_contact_5a	26	2	2	0	1
+LTEE	0	interface_contact_5a	26	3	1	0	1
+LTEE	0	interface_contact_5a	26	4	3	0	1
+LTEE	0	interface_contact_5a	26	4	4	0	1
+LTEE	0	interface_contact_5a	26	5	4	0	1
+LTEE	0	interface_contact_5a	26	5	4	1	1
+LTEE	0	interface_contact_5a	26	5	5	1	1
+LTEE	0	interface_contact_5a	26	6	3	1	1
+LTEE	0	interface_contact_5a	26	6	4	0	1
+LTEE	0	interface_contact_5a	26	6	5	0	1
+LTEE	0	interface_contact_5a	26	7	4	0	2
+LTEE	0	interface_contact_5a	26	7	5	1	1
+LTEE	0	interface_contact_5a	26	7	7	0	1
+LTEE	0	interface_contact_5a	26	7	7	1	1
+LTEE	0	interface_contact_5a	26	8	5	0	1
+LTEE	0	interface_contact_5a	26	10	7	0	1
+LTEE	0	interface_contact_5a	26	10	8	0	1
+LTEE	0	interface_contact_5a	26	11	7	1	1
+LTEE	0	interface_contact_5a	26	11	8	1	1
+LTEE	0	interface_contact_5a	26	11	9	1	1
+LTEE	0	interface_contact_5a	26	22	17	0	1
+LTEE	0	interface_contact_5a	27	0	0	0	15
+LTEE	0	interface_contact_5a	27	1	1	0	3
+LTEE	0	interface_contact_5a	27	2	1	0	3
+LTEE	0	interface_contact_5a	27	2	2	0	1
+LTEE	0	interface_contact_5a	27	2	2	1	1
+LTEE	0	interface_contact_5a	27	3	2	0	1
+LTEE	0	interface_contact_5a	27	3	3	0	1
+LTEE	0	interface_contact_5a	27	3	3	1	1
+LTEE	0	interface_contact_5a	27	4	2	0	1
+LTEE	0	interface_contact_5a	27	4	3	0	1
+LTEE	0	interface_contact_5a	27	4	3	1	1
+LTEE	0	interface_contact_5a	27	4	4	0	2
+LTEE	0	interface_contact_5a	27	5	2	0	1
+LTEE	0	interface_contact_5a	27	5	4	0	1
+LTEE	0	interface_contact_5a	27	5	5	0	1
+LTEE	0	interface_contact_5a	27	6	6	0	1
+LTEE	0	interface_contact_5a	27	7	6	0	1
+LTEE	0	interface_contact_5a	27	8	4	0	1
+LTEE	0	interface_contact_5a	27	8	5	0	1
+LTEE	0	interface_contact_5a	27	8	6	0	2
+LTEE	0	interface_contact_5a	27	8	6	1	1
+LTEE	0	interface_contact_5a	27	10	7	0	1
+LTEE	0	interface_contact_5a	27	10	8	0	1
+LTEE	0	interface_contact_5a	27	12	9	1	1
+LTEE	0	interface_contact_5a	27	13	9	0	1
+LTEE	0	interface_contact_5a	27	15	11	1	1
+LTEE	0	interface_contact_5a	27	23	17	1	1
+LTEE	0	interface_contact_5a	27	23	18	1	1
+LTEE	0	interface_contact_5a	28	0	0	0	13
+LTEE	0	interface_contact_5a	28	1	1	0	3
+LTEE	0	interface_contact_5a	28	2	1	0	1
+LTEE	0	interface_contact_5a	28	3	2	0	2
+LTEE	0	interface_contact_5a	28	3	3	0	1
+LTEE	0	interface_contact_5a	28	4	2	0	1
+LTEE	0	interface_contact_5a	28	4	4	0	2
+LTEE	0	interface_contact_5a	28	5	2	1	1
+LTEE	0	interface_contact_5a	28	5	3	0	1
+LTEE	0	interface_contact_5a	28	5	4	0	1
+LTEE	0	interface_contact_5a	28	6	5	0	1
+LTEE	0	interface_contact_5a	28	7	3	0	1
+LTEE	0	interface_contact_5a	28	7	4	0	1
+LTEE	0	interface_contact_5a	28	7	5	0	5
+LTEE	0	interface_contact_5a	28	8	6	0	1
+LTEE	0	interface_contact_5a	28	9	6	1	3
+LTEE	0	interface_contact_5a	28	9	8	0	1
+LTEE	0	interface_contact_5a	28	10	8	0	1
+LTEE	0	interface_contact_5a	28	10	8	1	1
+LTEE	0	interface_contact_5a	28	11	8	0	1
+LTEE	0	interface_contact_5a	28	11	9	0	1
+LTEE	0	interface_contact_5a	28	13	8	0	1
+LTEE	0	interface_contact_5a	28	13	9	0	1
+LTEE	0	interface_contact_5a	29	0	0	0	21
+LTEE	0	interface_contact_5a	29	1	0	0	4
+LTEE	0	interface_contact_5a	29	1	1	0	1
+LTEE	0	interface_contact_5a	29	2	1	0	2
+LTEE	0	interface_contact_5a	29	3	1	0	2
+LTEE	0	interface_contact_5a	29	3	3	0	1
+LTEE	0	interface_contact_5a	29	4	1	1	1
+LTEE	0	interface_contact_5a	29	4	3	1	1
+LTEE	0	interface_contact_5a	29	5	3	0	1
+LTEE	0	interface_contact_5a	29	5	4	0	1
+LTEE	0	interface_contact_5a	29	6	4	0	1
+LTEE	0	interface_contact_5a	29	6	5	0	1
+LTEE	0	interface_contact_5a	29	6	6	0	1
+LTEE	0	interface_contact_5a	29	7	5	0	1
+LTEE	0	interface_contact_5a	29	8	4	0	1
+LTEE	0	interface_contact_5a	29	8	5	1	1
+LTEE	0	interface_contact_5a	29	9	5	0	1
+LTEE	0	interface_contact_5a	29	10	8	0	1
+LTEE	0	interface_contact_5a	29	11	6	0	1
+LTEE	0	interface_contact_5a	29	11	8	0	1
+LTEE	0	interface_contact_5a	30	0	0	0	13
+LTEE	0	interface_contact_5a	30	3	2	0	2
+LTEE	0	interface_contact_5a	30	3	3	0	1
+LTEE	0	interface_contact_5a	30	3	3	1	1
+LTEE	0	interface_contact_5a	30	4	2	0	1
+LTEE	0	interface_contact_5a	30	4	2	1	1
+LTEE	0	interface_contact_5a	30	4	4	0	1
+LTEE	0	interface_contact_5a	30	5	5	1	1
+LTEE	0	interface_contact_5a	30	6	4	0	1
+LTEE	0	interface_contact_5a	30	7	2	0	1
+LTEE	0	interface_contact_5a	30	7	3	0	1
+LTEE	0	interface_contact_5a	30	7	4	0	1
+LTEE	0	interface_contact_5a	30	7	5	0	2
+LTEE	0	interface_contact_5a	30	8	5	1	1
+LTEE	0	interface_contact_5a	30	9	5	1	1
+LTEE	0	interface_contact_5a	30	10	6	0	2
+LTEE	0	interface_contact_5a	30	10	7	0	1
+LTEE	0	interface_contact_5a	30	11	8	1	1
+LTEE	0	interface_contact_5a	30	13	10	0	1
+LTEE	0	interface_contact_5a	30	17	12	0	1
+LTEE	0	interface_contact_5a	30	18	13	0	1
+LTEE	0	interface_contact_5a	31	0	0	0	13
+LTEE	0	interface_contact_5a	31	1	0	0	1
+LTEE	0	interface_contact_5a	31	1	1	0	1
+LTEE	0	interface_contact_5a	31	2	1	0	2
+LTEE	0	interface_contact_5a	31	2	2	0	1
+LTEE	0	interface_contact_5a	31	3	2	0	1
+LTEE	0	interface_contact_5a	31	3	3	0	2
+LTEE	0	interface_contact_5a	31	4	1	0	1
+LTEE	0	interface_contact_5a	31	4	3	0	3
+LTEE	0	interface_contact_5a	31	4	3	1	1
+LTEE	0	interface_contact_5a	31	5	3	0	1
+LTEE	0	interface_contact_5a	31	6	3	0	1
+LTEE	0	interface_contact_5a	31	6	4	0	1
+LTEE	0	interface_contact_5a	31	6	5	1	1
+LTEE	0	interface_contact_5a	31	6	6	0	1
+LTEE	0	interface_contact_5a	31	7	4	0	1
+LTEE	0	interface_contact_5a	31	8	7	0	1
+LTEE	0	interface_contact_5a	31	9	6	1	1
+LTEE	0	interface_contact_5a	31	10	5	0	1
+LTEE	0	interface_contact_5a	31	10	8	0	1
+LTEE	0	interface_contact_5a	31	11	8	0	1
+LTEE	0	interface_contact_5a	31	13	8	0	1
+LTEE	0	interface_contact_5a	31	14	10	0	1
+LTEE	0	interface_contact_5a	31	16	8	1	1
+LTEE	0	interface_contact_5a	31	21	15	1	1
+LTEE	0	interface_contact_5a	31	23	15	1	1
+LTEE	0	interface_contact_5a	32	0	0	0	12
+LTEE	0	interface_contact_5a	32	1	0	0	1
+LTEE	0	interface_contact_5a	32	1	1	0	3
+LTEE	0	interface_contact_5a	32	2	1	0	1
+LTEE	0	interface_contact_5a	32	2	2	0	1
+LTEE	0	interface_contact_5a	32	3	1	0	1
+LTEE	0	interface_contact_5a	32	3	3	0	1
+LTEE	0	interface_contact_5a	32	4	1	0	1
+LTEE	0	interface_contact_5a	32	5	1	0	1
+LTEE	0	interface_contact_5a	32	5	2	0	1
+LTEE	0	interface_contact_5a	32	5	4	0	2
+LTEE	0	interface_contact_5a	32	6	3	0	1
+LTEE	0	interface_contact_5a	32	8	5	1	1
+LTEE	0	interface_contact_5a	32	8	8	0	1
+LTEE	0	interface_contact_5a	32	9	4	0	1
+LTEE	0	interface_contact_5a	32	9	6	1	1
+LTEE	0	interface_contact_5a	32	9	7	0	1
+LTEE	0	interface_contact_5a	32	9	9	1	1
+LTEE	0	interface_contact_5a	32	10	6	0	1
+LTEE	0	interface_contact_5a	32	13	7	1	1
+LTEE	0	interface_contact_5a	32	18	14	0	1
+LTEE	0	interface_contact_5a	32	24	14	0	1
+LTEE	0	interface_contact_5a	33	0	0	0	14
+LTEE	0	interface_contact_5a	33	1	0	1	1
+LTEE	0	interface_contact_5a	33	2	0	0	1
+LTEE	0	interface_contact_5a	33	2	1	0	2
+LTEE	0	interface_contact_5a	33	3	1	0	1
+LTEE	0	interface_contact_5a	33	3	2	0	1
+LTEE	0	interface_contact_5a	33	3	2	1	1
+LTEE	0	interface_contact_5a	33	3	3	0	1
+LTEE	0	interface_contact_5a	33	3	3	1	1
+LTEE	0	interface_contact_5a	33	5	2	0	2
+LTEE	0	interface_contact_5a	33	5	3	0	1
+LTEE	0	interface_contact_5a	33	5	4	1	1
+LTEE	0	interface_contact_5a	33	5	5	1	1
+LTEE	0	interface_contact_5a	33	6	2	0	1
+LTEE	0	interface_contact_5a	33	6	2	1	1
+LTEE	0	interface_contact_5a	33	7	5	0	1
+LTEE	0	interface_contact_5a	33	9	4	0	1
+LTEE	0	interface_contact_5a	33	9	5	0	1
+LTEE	0	interface_contact_5a	33	9	7	1	1
+LTEE	0	interface_contact_5a	33	10	6	1	1
+LTEE	0	interface_contact_5a	33	11	6	0	1
+LTEE	0	interface_contact_5a	33	11	6	1	1
+LTEE	0	interface_contact_5a	33	11	7	0	1
+LTEE	0	interface_contact_5a	33	12	7	0	1
+LTEE	0	interface_contact_5a	33	18	9	0	1
+LTEE	0	interface_contact_5a	34	0	0	0	12
+LTEE	0	interface_contact_5a	34	1	0	0	2
+LTEE	0	interface_contact_5a	34	2	1	0	1
+LTEE	0	interface_contact_5a	34	3	1	0	1
+LTEE	0	interface_contact_5a	34	3	2	0	3
+LTEE	0	interface_contact_5a	34	4	2	0	1
+LTEE	0	interface_contact_5a	34	4	3	0	1
+LTEE	0	interface_contact_5a	34	5	2	0	2
+LTEE	0	interface_contact_5a	34	6	4	0	1
+LTEE	0	interface_contact_5a	34	8	5	1	1
+LTEE	0	interface_contact_5a	34	9	5	0	1
+LTEE	0	interface_contact_5a	34	10	6	0	1
+LTEE	0	interface_contact_5a	34	10	7	0	1
+LTEE	0	interface_contact_5a	34	11	5	0	2
+LTEE	0	interface_contact_5a	34	13	8	0	2
+LTEE	0	interface_contact_5a	34	15	9	1	1
+LTEE	0	interface_contact_5a	34	15	12	0	1
+LTEE	0	interface_contact_5a	35	0	0	0	18
+LTEE	0	interface_contact_5a	35	2	1	0	1
+LTEE	0	interface_contact_5a	35	2	2	1	1
+LTEE	0	interface_contact_5a	35	3	1	0	1
+LTEE	0	interface_contact_5a	35	3	3	0	1
+LTEE	0	interface_contact_5a	35	4	2	1	1
+LTEE	0	interface_contact_5a	35	5	4	0	1
+LTEE	0	interface_contact_5a	35	6	3	0	3
+LTEE	0	interface_contact_5a	35	6	3	1	1
+LTEE	0	interface_contact_5a	35	7	4	0	1
+LTEE	0	interface_contact_5a	35	7	4	1	1
+LTEE	0	interface_contact_5a	35	7	5	0	1
+LTEE	0	interface_contact_5a	35	7	5	1	1
+LTEE	0	interface_contact_5a	35	8	4	0	1
+LTEE	0	interface_contact_5a	35	13	9	0	1
+LTEE	0	interface_contact_5a	35	14	11	0	1
+LTEE	0	interface_contact_5a	35	19	10	0	1
+LTEE	0	interface_contact_5a	36	0	0	0	14
+LTEE	0	interface_contact_5a	36	2	2	0	1
+LTEE	0	interface_contact_5a	36	3	3	0	1
+LTEE	0	interface_contact_5a	36	4	0	0	1
+LTEE	0	interface_contact_5a	36	4	2	0	2
+LTEE	0	interface_contact_5a	36	4	3	0	1
+LTEE	0	interface_contact_5a	36	5	3	1	1
+LTEE	0	interface_contact_5a	36	6	4	0	1
+LTEE	0	interface_contact_5a	36	7	2	0	1
+LTEE	0	interface_contact_5a	36	7	3	0	1
+LTEE	0	interface_contact_5a	36	8	3	0	1
+LTEE	0	interface_contact_5a	36	8	5	0	1
+LTEE	0	interface_contact_5a	36	9	6	0	1
+LTEE	0	interface_contact_5a	36	14	6	1	1
+LTEE	0	interface_contact_5a	36	14	7	0	1
+LTEE	0	interface_contact_5a	37	0	0	0	6
+LTEE	0	interface_contact_5a	37	1	1	0	2
+LTEE	0	interface_contact_5a	37	2	2	0	1
+LTEE	0	interface_contact_5a	37	3	2	1	1
+LTEE	0	interface_contact_5a	37	4	4	1	1
+LTEE	0	interface_contact_5a	37	6	3	1	1
+LTEE	0	interface_contact_5a	37	6	4	0	2
+LTEE	0	interface_contact_5a	37	7	2	1	1
+LTEE	0	interface_contact_5a	37	9	1	0	1
+LTEE	0	interface_contact_5a	37	9	6	0	1
+LTEE	0	interface_contact_5a	37	10	5	0	1
+LTEE	0	interface_contact_5a	37	16	8	0	1
+LTEE	0	interface_contact_5a	37	17	9	0	1
+LTEE	0	interface_contact_5a	37	18	12	0	1
+LTEE	0	interface_contact_5a	38	0	0	0	12
+LTEE	0	interface_contact_5a	38	1	0	0	1
+LTEE	0	interface_contact_5a	38	1	1	1	1
+LTEE	0	interface_contact_5a	38	2	2	0	1
+LTEE	0	interface_contact_5a	38	3	2	0	2
+LTEE	0	interface_contact_5a	38	3	3	0	1
+LTEE	0	interface_contact_5a	38	4	4	0	2
+LTEE	0	interface_contact_5a	38	5	3	0	1
+LTEE	0	interface_contact_5a	38	6	3	0	3
+LTEE	0	interface_contact_5a	38	6	4	0	1
+LTEE	0	interface_contact_5a	38	7	2	0	1
+LTEE	0	interface_contact_5a	38	7	2	1	1
+LTEE	0	interface_contact_5a	38	9	3	0	1
+LTEE	0	interface_contact_5a	38	9	5	0	1
+LTEE	0	interface_contact_5a	38	9	7	0	1
+LTEE	0	interface_contact_5a	38	10	6	1	1
+LTEE	0	interface_contact_5a	38	11	6	0	1
+LTEE	0	interface_contact_5a	38	11	7	0	1
+LTEE	0	interface_contact_5a	38	21	11	1	1
+LTEE	0	interface_contact_5a	39	0	0	0	10
+LTEE	0	interface_contact_5a	39	1	0	0	1
+LTEE	0	interface_contact_5a	39	2	1	0	1
+LTEE	0	interface_contact_5a	39	3	0	0	1
+LTEE	0	interface_contact_5a	39	3	1	0	2
+LTEE	0	interface_contact_5a	39	3	2	0	1
+LTEE	0	interface_contact_5a	39	4	2	0	1
+LTEE	0	interface_contact_5a	39	6	1	0	1
+LTEE	0	interface_contact_5a	39	6	2	0	2
+LTEE	0	interface_contact_5a	39	6	3	0	1
+LTEE	0	interface_contact_5a	39	6	4	1	2
+LTEE	0	interface_contact_5a	39	8	5	0	1
+LTEE	0	interface_contact_5a	39	8	6	0	1
+LTEE	0	interface_contact_5a	39	14	6	0	1
+LTEE	0	interface_contact_5a	39	15	8	0	2
+LTEE	0	interface_contact_5a	39	16	12	1	1
+LTEE	0	interface_contact_5a	39	19	10	0	1
+LTEE	0	interface_contact_5a	40	0	0	0	2
+LTEE	0	interface_contact_5a	40	1	0	0	1
+LTEE	0	interface_contact_5a	40	2	0	0	2
+LTEE	0	interface_contact_5a	40	3	1	0	1
+LTEE	0	interface_contact_5a	40	4	3	0	1
+LTEE	0	interface_contact_5a	40	4	3	1	1
+LTEE	0	interface_contact_5a	40	5	3	0	1
+LTEE	0	interface_contact_5a	40	5	4	1	1
+LTEE	0	interface_contact_5a	40	6	2	0	1
+LTEE	0	interface_contact_5a	40	6	5	0	1
+LTEE	0	interface_contact_5a	40	7	3	0	1
+LTEE	0	interface_contact_5a	40	8	3	0	1
+LTEE	0	interface_contact_5a	40	8	4	0	1
+LTEE	0	interface_contact_5a	40	9	7	0	1
+LTEE	0	interface_contact_5a	40	10	4	0	1
+LTEE	0	interface_contact_5a	40	14	7	1	1
+LTEE	0	interface_contact_5a	40	14	9	0	1
+LTEE	0	interface_contact_5a	40	16	7	0	1
+LTEE	0	interface_contact_5a	41	0	0	0	2
+LTEE	0	interface_contact_5a	41	0	0	1	1
+LTEE	0	interface_contact_5a	41	1	1	1	1
+LTEE	0	interface_contact_5a	41	2	0	0	2
+LTEE	0	interface_contact_5a	41	2	0	1	1
+LTEE	0	interface_contact_5a	41	2	1	0	3
+LTEE	0	interface_contact_5a	41	3	0	0	1
+LTEE	0	interface_contact_5a	41	3	1	0	1
+LTEE	0	interface_contact_5a	41	4	2	0	1
+LTEE	0	interface_contact_5a	41	4	3	0	1
+LTEE	0	interface_contact_5a	41	5	0	0	1
+LTEE	0	interface_contact_5a	41	5	2	0	1
+LTEE	0	interface_contact_5a	41	6	1	0	1
+LTEE	0	interface_contact_5a	41	6	1	1	1
+LTEE	0	interface_contact_5a	41	6	3	1	1
+LTEE	0	interface_contact_5a	41	7	0	0	1
+LTEE	0	interface_contact_5a	41	8	3	0	1
+LTEE	0	interface_contact_5a	41	10	2	0	1
+LTEE	0	interface_contact_5a	41	10	4	1	2
+LTEE	0	interface_contact_5a	41	16	6	1	2
+LTEE	0	interface_contact_5a	42	0	0	0	9
+LTEE	0	interface_contact_5a	42	2	2	0	1
+LTEE	0	interface_contact_5a	42	2	2	1	2
+LTEE	0	interface_contact_5a	42	3	1	1	1
+LTEE	0	interface_contact_5a	42	4	1	0	1
+LTEE	0	interface_contact_5a	42	4	3	0	1
+LTEE	0	interface_contact_5a	42	5	5	0	1
+LTEE	0	interface_contact_5a	42	7	3	0	1
+LTEE	0	interface_contact_5a	42	8	3	0	1
+LTEE	0	interface_contact_5a	42	8	6	1	1
+LTEE	0	interface_contact_5a	42	9	3	0	1
+LTEE	0	interface_contact_5a	42	13	4	0	1
+LTEE	0	interface_contact_5a	42	14	7	1	1
+LTEE	0	interface_contact_5a	42	14	8	1	1
+LTEE	0	interface_contact_5a	42	22	11	1	1
+LTEE	0	interface_contact_5a	43	0	0	0	9
+LTEE	0	interface_contact_5a	43	1	0	0	1
+LTEE	0	interface_contact_5a	43	3	0	0	1
+LTEE	0	interface_contact_5a	43	3	2	0	1
+LTEE	0	interface_contact_5a	43	3	2	1	1
+LTEE	0	interface_contact_5a	43	4	1	0	1
+LTEE	0	interface_contact_5a	43	5	1	0	1
+LTEE	0	interface_contact_5a	43	5	2	0	1
+LTEE	0	interface_contact_5a	43	6	2	0	1
+LTEE	0	interface_contact_5a	43	8	4	0	1
+LTEE	0	interface_contact_5a	43	10	4	0	1
+LTEE	0	interface_contact_5a	43	10	5	0	1
+LTEE	0	interface_contact_5a	43	13	8	1	1
+LTEE	0	interface_contact_5a	43	14	7	0	1
+LTEE	0	interface_contact_5a	43	18	6	0	1
+LTEE	0	interface_contact_5a	44	0	0	0	9
+LTEE	0	interface_contact_5a	44	3	0	0	1
+LTEE	0	interface_contact_5a	44	7	2	0	1
+LTEE	0	interface_contact_5a	44	7	5	0	1
+LTEE	0	interface_contact_5a	44	8	5	1	1
+LTEE	0	interface_contact_5a	44	11	4	0	1
+LTEE	0	interface_contact_5a	44	14	6	0	1
+LTEE	0	interface_contact_5a	44	34	14	1	1
+LTEE	0	interface_contact_5a	45	0	0	0	7
+LTEE	0	interface_contact_5a	45	1	0	1	1
+LTEE	0	interface_contact_5a	45	2	1	0	1
+LTEE	0	interface_contact_5a	45	4	1	1	1
+LTEE	0	interface_contact_5a	45	7	1	0	1
+LTEE	0	interface_contact_5a	45	7	1	1	1
+LTEE	0	interface_contact_5a	45	7	3	1	1
+LTEE	0	interface_contact_5a	45	11	3	0	1
+LTEE	0	interface_contact_5a	45	11	5	1	1
+LTEE	0	interface_contact_5a	45	11	9	0	1
+LTEE	0	interface_contact_5a	45	13	8	0	1
+LTEE	0	interface_contact_5a	46	0	0	0	2
+LTEE	0	interface_contact_5a	46	1	1	0	1
+LTEE	0	interface_contact_5a	46	3	0	0	2
+LTEE	0	interface_contact_5a	46	4	2	0	1
+LTEE	0	interface_contact_5a	46	5	1	0	1
+LTEE	0	interface_contact_5a	46	7	4	0	1
+LTEE	0	interface_contact_5a	46	7	4	1	1
+LTEE	0	interface_contact_5a	46	11	2	0	1
+LTEE	0	interface_contact_5a	46	11	3	0	1
+LTEE	0	interface_contact_5a	46	11	4	0	1
+LTEE	0	interface_contact_5a	46	16	5	0	1
+LTEE	0	interface_contact_5a	46	17	7	0	1
+LTEE	0	interface_contact_5a	47	0	0	0	4
+LTEE	0	interface_contact_5a	47	3	0	0	1
+LTEE	0	interface_contact_5a	47	4	2	0	1
+LTEE	0	interface_contact_5a	47	5	1	1	1
+LTEE	0	interface_contact_5a	47	5	2	0	1
+LTEE	0	interface_contact_5a	47	12	6	0	1
+LTEE	0	interface_contact_5a	47	12	6	1	1
+LTEE	0	interface_contact_5a	47	15	7	1	1
+LTEE	0	interface_contact_5a	48	0	0	0	6
+LTEE	0	interface_contact_5a	48	2	1	0	2
+LTEE	0	interface_contact_5a	48	3	2	0	1
+LTEE	0	interface_contact_5a	48	5	2	0	1
+LTEE	0	interface_contact_5a	48	7	7	0	1
+LTEE	0	interface_contact_5a	48	9	4	1	2
+LTEE	0	interface_contact_5a	48	13	4	1	2
+LTEE	0	interface_contact_5a	48	13	8	1	1
+LTEE	0	interface_contact_5a	48	14	3	1	1
+LTEE	0	interface_contact_5a	48	16	7	0	1
+LTEE	0	interface_contact_5a	48	16	8	1	1
+LTEE	0	interface_contact_5a	48	23	9	0	1
+LTEE	0	interface_contact_5a	48	34	14	1	1
+LTEE	0	interface_contact_5a	49	0	0	0	3
+LTEE	0	interface_contact_5a	49	1	0	0	3
+LTEE	0	interface_contact_5a	49	1	1	0	2
+LTEE	0	interface_contact_5a	49	4	3	0	1
+LTEE	0	interface_contact_5a	49	7	3	0	1
+LTEE	0	interface_contact_5a	49	7	4	1	2
+LTEE	0	interface_contact_5a	49	8	4	0	1
+LTEE	0	interface_contact_5a	49	9	4	0	1
+LTEE	0	interface_contact_5a	49	14	6	0	1
+LTEE	0	interface_contact_5a	49	21	9	0	1
+LTEE	0	interface_contact_5a	49	25	12	0	1
+LTEE	0	interface_contact_5a	49	28	9	1	1
+LTEE	0	interface_contact_5a	50	0	0	0	4
+LTEE	0	interface_contact_5a	50	2	1	0	1
+LTEE	0	interface_contact_5a	50	2	2	0	1
+LTEE	0	interface_contact_5a	50	3	0	0	1
+LTEE	0	interface_contact_5a	50	4	2	0	1
+LTEE	0	interface_contact_5a	50	5	0	0	1
+LTEE	0	interface_contact_5a	50	5	3	1	1
+LTEE	0	interface_contact_5a	50	6	2	0	2
+LTEE	0	interface_contact_5a	50	6	4	0	1
+LTEE	0	interface_contact_5a	50	7	1	0	1
+LTEE	0	interface_contact_5a	50	7	4	0	1
+LTEE	0	interface_contact_5a	50	7	4	1	1
+LTEE	0	interface_contact_5a	50	13	4	0	1
+LTEE	0	interface_contact_5a	50	15	6	1	1
+LTEE	0	interface_contact_5a	50	24	8	1	1
+LTEE	0	interface_contact_5a	50	37	14	0	1
+LTEE	0	interface_contact_5a	51	0	0	0	7
+LTEE	0	interface_contact_5a	51	6	2	0	1
+LTEE	0	interface_contact_5a	51	6	3	0	2
+LTEE	0	interface_contact_5a	51	7	2	0	1
+LTEE	0	interface_contact_5a	51	7	3	1	1
+LTEE	0	interface_contact_5a	51	7	5	0	1
+LTEE	0	interface_contact_5a	51	9	4	0	1
+LTEE	0	interface_contact_5a	51	9	4	1	1
+LTEE	0	interface_contact_5a	51	9	6	0	1
+LTEE	0	interface_contact_5a	51	12	5	0	1
+LTEE	0	interface_contact_5a	51	33	14	1	1
+LTEE	0	interface_contact_5a	51	35	15	0	1
+LTEE	0	interface_contact_5a	52	0	0	0	8
+LTEE	0	interface_contact_5a	52	1	0	0	1
+LTEE	0	interface_contact_5a	52	6	3	0	1
+LTEE	0	interface_contact_5a	52	7	2	1	1
+LTEE	0	interface_contact_5a	52	12	4	1	1
+LTEE	0	interface_contact_5a	52	15	3	0	1
+LTEE	0	interface_contact_5a	52	28	14	0	1
+LTEE	0	interface_contact_5a	53	0	0	0	2
+LTEE	0	interface_contact_5a	53	4	1	0	1
+LTEE	0	interface_contact_5a	53	5	2	0	1
+LTEE	0	interface_contact_5a	53	8	1	0	2
+LTEE	0	interface_contact_5a	53	10	4	0	1
+LTEE	0	interface_contact_5a	53	15	6	0	1
+LTEE	0	interface_contact_5a	53	31	12	1	1
+LTEE	0	interface_contact_5a	54	0	0	0	1
+LTEE	0	interface_contact_5a	54	2	0	0	1
+LTEE	0	interface_contact_5a	54	4	2	0	1
+LTEE	0	interface_contact_5a	54	9	2	0	1
+LTEE	0	interface_contact_5a	54	9	5	0	1
+LTEE	0	interface_contact_5a	54	10	3	0	3
+LTEE	0	interface_contact_5a	54	10	5	0	1
+LTEE	0	interface_contact_5a	54	16	5	0	1
+LTEE	0	interface_contact_5a	55	0	0	0	5
+LTEE	0	interface_contact_5a	55	1	0	0	1
+LTEE	0	interface_contact_5a	55	3	2	0	2
+LTEE	0	interface_contact_5a	55	8	2	0	1
+LTEE	0	interface_contact_5a	55	9	4	0	1
+LTEE	0	interface_contact_5a	55	10	3	0	1
+LTEE	0	interface_contact_5a	55	12	6	0	1
+LTEE	0	interface_contact_5a	55	15	6	1	1
+LTEE	0	interface_contact_5a	56	0	0	0	2
+LTEE	0	interface_contact_5a	56	7	2	0	1
+LTEE	0	interface_contact_5a	56	8	1	0	1
+LTEE	0	interface_contact_5a	57	0	0	0	2
+LTEE	0	interface_contact_5a	57	3	0	0	1
+LTEE	0	interface_contact_5a	57	3	2	0	1
+LTEE	0	interface_contact_5a	57	11	1	1	1
+LTEE	0	interface_contact_5a	57	14	7	0	1
+LTEE	0	interface_contact_5a	57	16	3	0	1
+LTEE	0	interface_contact_5a	57	20	6	0	1
+LTEE	0	interface_contact_5a	58	0	0	0	5
+LTEE	0	interface_contact_5a	58	1	0	0	2
+LTEE	0	interface_contact_5a	58	2	0	0	1
+LTEE	0	interface_contact_5a	58	3	1	0	1
+LTEE	0	interface_contact_5a	58	7	2	0	1
+LTEE	0	interface_contact_5a	58	8	3	0	1
+LTEE	0	interface_contact_5a	58	12	2	0	1
+LTEE	0	interface_contact_5a	58	14	3	0	1
+LTEE	0	interface_contact_5a	58	19	4	1	1
+LTEE	0	interface_contact_5a	59	0	0	0	2
+LTEE	0	interface_contact_5a	59	10	4	0	1
+LTEE	0	interface_contact_5a	59	11	5	0	1
+LTEE	0	interface_contact_5a	59	16	5	0	1
+LTEE	0	interface_contact_5a	59	20	7	1	1
+LTEE	0	interface_contact_5a	59	21	9	0	1
+LTEE	0	interface_contact_5a	60	0	0	0	3
+LTEE	0	interface_contact_5a	60	6	1	1	2
+LTEE	0	interface_contact_5a	60	8	2	1	1
+LTEE	0	interface_contact_5a	60	14	3	0	1
+LTEE	0	interface_contact_5a	60	14	3	1	1
+LTEE	0	interface_contact_5a	60	14	5	0	1
+LTEE	0	interface_contact_5a	60	26	10	1	1
+LTEE	0	interface_contact_5a	61	0	0	0	2
+LTEE	0	interface_contact_5a	61	4	1	0	1
+LTEE	0	interface_contact_5a	61	6	3	0	1
+LTEE	0	interface_contact_5a	61	7	1	0	1
+LTEE	0	interface_contact_5a	61	8	5	0	1
+LTEE	0	interface_contact_5a	61	9	2	1	1
+LTEE	0	interface_contact_5a	61	13	5	1	1
+LTEE	0	interface_contact_5a	61	13	6	0	2
+LTEE	0	interface_contact_5a	61	21	5	1	1
+LTEE	0	interface_contact_5a	61	21	8	0	1
+LTEE	0	interface_contact_5a	62	0	0	0	1
+LTEE	0	interface_contact_5a	62	1	0	0	1
+LTEE	0	interface_contact_5a	62	2	0	0	1
+LTEE	0	interface_contact_5a	62	6	2	0	2
+LTEE	0	interface_contact_5a	62	7	2	1	1
+LTEE	0	interface_contact_5a	62	7	4	0	1
+LTEE	0	interface_contact_5a	62	8	3	0	1
+LTEE	0	interface_contact_5a	62	12	4	0	2
+LTEE	0	interface_contact_5a	62	15	6	0	1
+LTEE	0	interface_contact_5a	62	18	6	0	1
+LTEE	0	interface_contact_5a	62	34	10	1	1
+LTEE	0	interface_contact_5a	63	0	0	0	4
+LTEE	0	interface_contact_5a	63	2	1	1	1
+LTEE	0	interface_contact_5a	63	4	1	0	1
+LTEE	0	interface_contact_5a	63	4	2	0	1
+LTEE	0	interface_contact_5a	63	8	1	0	1
+LTEE	0	interface_contact_5a	63	9	1	0	1
+LTEE	0	interface_contact_5a	63	10	2	0	1
+LTEE	0	interface_contact_5a	63	12	4	0	1
+LTEE	0	interface_contact_5a	63	16	5	0	1
+LTEE	0	interface_contact_5a	63	18	5	0	1
+LTEE	0	interface_contact_5a	63	18	8	0	1
+LTEE	0	interface_contact_5a	64	0	0	0	4
+LTEE	0	interface_contact_5a	64	15	5	0	1
+LTEE	0	interface_contact_5a	64	15	6	0	1
+LTEE	0	interface_contact_5a	64	16	7	0	1
+LTEE	0	interface_contact_5a	65	0	0	0	4
+LTEE	0	interface_contact_5a	65	5	0	0	1
+LTEE	0	interface_contact_5a	65	8	3	0	1
+LTEE	0	interface_contact_5a	66	0	0	0	3
+LTEE	0	interface_contact_5a	66	15	7	1	1
+LTEE	0	interface_contact_5a	66	19	5	0	1
+LTEE	0	interface_contact_5a	66	22	8	0	1
+LTEE	0	interface_contact_5a	66	28	8	0	1
+LTEE	0	interface_contact_5a	67	0	0	0	1
+LTEE	0	interface_contact_5a	67	5	2	0	1
+LTEE	0	interface_contact_5a	67	5	4	0	1
+LTEE	0	interface_contact_5a	67	14	6	1	1
+LTEE	0	interface_contact_5a	67	16	7	0	1
+LTEE	0	interface_contact_5a	67	17	5	0	1
+LTEE	0	interface_contact_5a	67	45	15	1	1
+LTEE	0	interface_contact_5a	68	0	0	0	2
+LTEE	0	interface_contact_5a	68	8	1	0	1
+LTEE	0	interface_contact_5a	68	8	2	1	1
+LTEE	0	interface_contact_5a	68	8	3	0	1
+LTEE	0	interface_contact_5a	68	8	4	1	1
+LTEE	0	interface_contact_5a	68	23	10	1	1
+LTEE	0	interface_contact_5a	69	0	0	0	4
+LTEE	0	interface_contact_5a	69	6	0	0	1
+LTEE	0	interface_contact_5a	69	12	3	0	1
+LTEE	0	interface_contact_5a	69	17	5	0	1
+LTEE	0	interface_contact_5a	70	28	8	0	1
+LTEE	0	interface_contact_5a	71	0	0	0	2
+LTEE	0	interface_contact_5a	71	18	6	1	1
+LTEE	0	interface_contact_5a	71	27	9	0	1
+LTEE	0	interface_contact_5a	72	28	7	0	1
+LTEE	0	interface_contact_5a	73	0	0	0	1
+LTEE	0	interface_contact_5a	73	4	3	0	1
+LTEE	0	interface_contact_5a	73	8	1	0	1
+LTEE	0	interface_contact_5a	73	15	2	0	1
+LTEE	0	interface_contact_5a	74	12	6	0	1
+LTEE	0	interface_contact_5a	74	13	2	0	1
+LTEE	0	interface_contact_5a	75	0	0	0	2
+LTEE	0	interface_contact_5a	76	13	3	0	1
+LTEE	0	interface_contact_5a	77	0	0	0	2
+LTEE	0	interface_contact_5a	79	26	6	0	1
+LTEE	0	interface_contact_5a	79	30	11	1	1
+LTEE	0	interface_contact_5a	80	0	0	0	2
+LTEE	0	interface_contact_5a	81	6	1	0	1
+LTEE	0	interface_contact_5a	83	32	8	1	1
+LTEE	0	interface_contact_5a	84	0	0	0	1
+LTEE	0	interface_contact_5a	84	10	4	0	1
+LTEE	0	interface_contact_5a	85	0	0	0	2
+LTEE	0	interface_contact_5a	85	30	5	1	1
+LTEE	0	interface_contact_5a	85	45	11	1	1
+LTEE	0	interface_contact_5a	87	0	0	0	1
+LTEE	0	interface_contact_5a	87	16	7	0	1
+LTEE	0	interface_contact_5a	88	4	1	0	1
+LTEE	0	interface_contact_5a	88	17	2	0	1
+LTEE	0	interface_contact_5a	89	0	0	0	1
+LTEE	0	interface_contact_5a	90	28	6	1	1
+LTEE	0	interface_contact_5a	92	0	0	0	1
+LTEE	0	interface_contact_5a	92	30	6	1	1
+LTEE	0	interface_contact_5a	93	0	0	0	1
+LTEE	0	interface_contact_5a	94	0	0	0	1
+LTEE	0	interface_contact_5a	95	21	4	0	1
+LTEE	0	interface_contact_5a	95	33	5	0	1
+LTEE	0	interface_contact_5a	99	32	2	0	1
+LTEE	0	interface_contact_5a	100	30	9	0	1
+LTEE	0	interface_contact_5a	101	38	9	0	1
+LTEE	0	interface_contact_5a	102	50	8	1	1
+LTEE	0	interface_contact_5a	103	45	10	1	1
+LTEE	0	interface_contact_5a	113	14	4	0	1
+LTEE	0	interface_contact_5a	113	22	5	0	1
+LTEE	0	interface_contact_5a	114	6	1	0	1
+LTEE	0	interface_contact_5a	114	33	6	0	1
+LTEE	0	interface_contact_5a	139	45	5	0	1
+LTEE	0	interface_contact_5a	174	11	1	0	1
+LTEE	0	interface_contact_5a	193	10	1	0	1
+LTEE	0	interface_contact_5a	215	31	1	0	1
+LTEE	0	interface_near_8a	20	0	0	0	20
+LTEE	0	interface_near_8a	20	0	0	1	1
+LTEE	0	interface_near_8a	20	1	1	0	1
+LTEE	0	interface_near_8a	20	2	2	0	3
+LTEE	0	interface_near_8a	20	3	3	0	4
+LTEE	0	interface_near_8a	20	3	3	1	2
+LTEE	0	interface_near_8a	20	4	4	0	3
+LTEE	0	interface_near_8a	20	4	4	1	1
+LTEE	0	interface_near_8a	20	5	5	0	4
+LTEE	0	interface_near_8a	20	5	5	1	2
+LTEE	0	interface_near_8a	20	6	6	0	2
+LTEE	0	interface_near_8a	20	7	7	0	4
+LTEE	0	interface_near_8a	20	7	7	1	3
+LTEE	0	interface_near_8a	20	8	8	0	7
+LTEE	0	interface_near_8a	20	8	8	1	1
+LTEE	0	interface_near_8a	20	9	9	0	3
+LTEE	0	interface_near_8a	20	10	10	0	1
+LTEE	0	interface_near_8a	20	11	11	0	2
+LTEE	0	interface_near_8a	20	12	12	1	1
+LTEE	0	interface_near_8a	20	13	13	0	1
+LTEE	0	interface_near_8a	20	14	14	1	1
+LTEE	0	interface_near_8a	20	15	15	1	1
+LTEE	0	interface_near_8a	20	16	16	1	1
+LTEE	0	interface_near_8a	20	17	17	0	1
+LTEE	0	interface_near_8a	20	17	17	1	1
+LTEE	0	interface_near_8a	21	0	0	0	20
+LTEE	0	interface_near_8a	21	1	1	1	1
+LTEE	0	interface_near_8a	21	2	2	0	1
+LTEE	0	interface_near_8a	21	3	3	0	1
+LTEE	0	interface_near_8a	21	4	4	0	1
+LTEE	0	interface_near_8a	21	5	5	1	1
+LTEE	0	interface_near_8a	21	6	5	0	2
+LTEE	0	interface_near_8a	21	6	6	0	6
+LTEE	0	interface_near_8a	21	6	6	1	1
+LTEE	0	interface_near_8a	21	7	7	0	1
+LTEE	0	interface_near_8a	21	7	7	1	2
+LTEE	0	interface_near_8a	21	8	8	0	1
+LTEE	0	interface_near_8a	21	8	8	1	2
+LTEE	0	interface_near_8a	21	9	8	0	1
+LTEE	0	interface_near_8a	21	10	9	0	2
+LTEE	0	interface_near_8a	21	10	9	1	1
+LTEE	0	interface_near_8a	21	10	10	0	2
+LTEE	0	interface_near_8a	21	11	10	0	1
+LTEE	0	interface_near_8a	21	11	10	1	1
+LTEE	0	interface_near_8a	21	11	11	1	1
+LTEE	0	interface_near_8a	21	12	11	0	1
+LTEE	0	interface_near_8a	21	12	11	1	1
+LTEE	0	interface_near_8a	21	12	12	1	1
+LTEE	0	interface_near_8a	21	13	12	0	1
+LTEE	0	interface_near_8a	21	13	12	1	1
+LTEE	0	interface_near_8a	21	14	13	0	2
+LTEE	0	interface_near_8a	21	14	13	1	1
+LTEE	0	interface_near_8a	21	15	14	0	1
+LTEE	0	interface_near_8a	21	15	14	1	1
+LTEE	0	interface_near_8a	21	15	15	1	1
+LTEE	0	interface_near_8a	21	16	15	1	1
+LTEE	0	interface_near_8a	21	16	16	1	1
+LTEE	0	interface_near_8a	21	17	16	1	1
+LTEE	0	interface_near_8a	21	19	18	0	1
+LTEE	0	interface_near_8a	22	0	0	0	22
+LTEE	0	interface_near_8a	22	1	1	0	2
+LTEE	0	interface_near_8a	22	2	1	0	1
+LTEE	0	interface_near_8a	22	3	2	0	1
+LTEE	0	interface_near_8a	22	3	3	0	4
+LTEE	0	interface_near_8a	22	4	3	0	3
+LTEE	0	interface_near_8a	22	4	4	0	1
+LTEE	0	interface_near_8a	22	4	4	1	1
+LTEE	0	interface_near_8a	22	5	4	0	2
+LTEE	0	interface_near_8a	22	5	5	0	1
+LTEE	0	interface_near_8a	22	6	4	0	1
+LTEE	0	interface_near_8a	22	6	6	0	1
+LTEE	0	interface_near_8a	22	6	6	1	1
+LTEE	0	interface_near_8a	22	7	5	0	1
+LTEE	0	interface_near_8a	22	7	7	0	2
+LTEE	0	interface_near_8a	22	7	7	1	1
+LTEE	0	interface_near_8a	22	8	6	1	1
+LTEE	0	interface_near_8a	22	8	7	0	2
+LTEE	0	interface_near_8a	22	8	8	0	2
+LTEE	0	interface_near_8a	22	8	8	1	1
+LTEE	0	interface_near_8a	22	9	8	1	1
+LTEE	0	interface_near_8a	22	10	8	1	1
+LTEE	0	interface_near_8a	22	10	9	0	1
+LTEE	0	interface_near_8a	22	10	10	0	4
+LTEE	0	interface_near_8a	22	11	9	0	2
+LTEE	0	interface_near_8a	22	11	9	1	1
+LTEE	0	interface_near_8a	22	11	10	1	2
+LTEE	0	interface_near_8a	22	11	11	1	2
+LTEE	0	interface_near_8a	22	12	11	0	1
+LTEE	0	interface_near_8a	22	13	11	1	1
+LTEE	0	interface_near_8a	22	17	15	1	1
+LTEE	0	interface_near_8a	22	18	16	0	1
+LTEE	0	interface_near_8a	22	20	18	1	1
+LTEE	0	interface_near_8a	22	21	19	1	1
+LTEE	0	interface_near_8a	22	21	20	0	1
+LTEE	0	interface_near_8a	23	0	0	0	16
+LTEE	0	interface_near_8a	23	1	1	0	2
+LTEE	0	interface_near_8a	23	3	3	0	1
+LTEE	0	interface_near_8a	23	4	3	0	2
+LTEE	0	interface_near_8a	23	4	4	0	2
+LTEE	0	interface_near_8a	23	6	4	0	1
+LTEE	0	interface_near_8a	23	6	6	0	3
+LTEE	0	interface_near_8a	23	6	6	1	1
+LTEE	0	interface_near_8a	23	7	6	0	1
+LTEE	0	interface_near_8a	23	7	7	1	1
+LTEE	0	interface_near_8a	23	8	6	1	1
+LTEE	0	interface_near_8a	23	8	7	0	1
+LTEE	0	interface_near_8a	23	8	7	1	1
+LTEE	0	interface_near_8a	23	9	7	1	1
+LTEE	0	interface_near_8a	23	9	8	0	2
+LTEE	0	interface_near_8a	23	9	8	1	1
+LTEE	0	interface_near_8a	23	9	9	1	1
+LTEE	0	interface_near_8a	23	10	8	0	1
+LTEE	0	interface_near_8a	23	10	9	0	1
+LTEE	0	interface_near_8a	23	11	9	0	1
+LTEE	0	interface_near_8a	23	11	9	1	1
+LTEE	0	interface_near_8a	23	11	10	0	1
+LTEE	0	interface_near_8a	23	11	11	1	1
+LTEE	0	interface_near_8a	23	12	9	1	1
+LTEE	0	interface_near_8a	23	13	10	0	1
+LTEE	0	interface_near_8a	23	13	11	1	1
+LTEE	0	interface_near_8a	23	14	12	0	1
+LTEE	0	interface_near_8a	23	15	13	0	1
+LTEE	0	interface_near_8a	23	16	14	0	1
+LTEE	0	interface_near_8a	23	21	18	1	1
+LTEE	0	interface_near_8a	24	0	0	0	18
+LTEE	0	interface_near_8a	24	1	0	0	1
+LTEE	0	interface_near_8a	24	1	1	0	1
+LTEE	0	interface_near_8a	24	2	2	0	1
+LTEE	0	interface_near_8a	24	3	2	1	1
+LTEE	0	interface_near_8a	24	4	2	0	1
+LTEE	0	interface_near_8a	24	5	3	0	1
+LTEE	0	interface_near_8a	24	5	4	0	2
+LTEE	0	interface_near_8a	24	5	5	0	1
+LTEE	0	interface_near_8a	24	6	5	0	1
+LTEE	0	interface_near_8a	24	7	5	0	1
+LTEE	0	interface_near_8a	24	7	5	1	1
+LTEE	0	interface_near_8a	24	7	6	0	1
+LTEE	0	interface_near_8a	24	7	7	0	1
+LTEE	0	interface_near_8a	24	8	6	0	1
+LTEE	0	interface_near_8a	24	8	6	1	1
+LTEE	0	interface_near_8a	24	8	7	0	2
+LTEE	0	interface_near_8a	24	8	8	0	2
+LTEE	0	interface_near_8a	24	9	7	0	1
+LTEE	0	interface_near_8a	24	9	8	0	1
+LTEE	0	interface_near_8a	24	9	8	1	1
+LTEE	0	interface_near_8a	24	9	9	0	1
+LTEE	0	interface_near_8a	24	10	9	1	1
+LTEE	0	interface_near_8a	24	11	8	0	1
+LTEE	0	interface_near_8a	24	11	10	0	1
+LTEE	0	interface_near_8a	24	12	10	1	1
+LTEE	0	interface_near_8a	24	12	12	0	1
+LTEE	0	interface_near_8a	24	13	11	1	1
+LTEE	0	interface_near_8a	24	13	12	0	1
+LTEE	0	interface_near_8a	24	14	12	1	1
+LTEE	0	interface_near_8a	24	16	12	0	1
+LTEE	0	interface_near_8a	24	16	13	1	2
+LTEE	0	interface_near_8a	24	20	16	0	1
+LTEE	0	interface_near_8a	24	21	18	1	1
+LTEE	0	interface_near_8a	25	0	0	0	20
+LTEE	0	interface_near_8a	25	1	1	0	1
+LTEE	0	interface_near_8a	25	2	2	0	3
+LTEE	0	interface_near_8a	25	5	3	0	1
+LTEE	0	interface_near_8a	25	5	3	1	1
+LTEE	0	interface_near_8a	25	5	5	0	1
+LTEE	0	interface_near_8a	25	5	5	1	1
+LTEE	0	interface_near_8a	25	6	3	0	2
+LTEE	0	interface_near_8a	25	6	4	0	1
+LTEE	0	interface_near_8a	25	6	5	0	1
+LTEE	0	interface_near_8a	25	6	6	0	1
+LTEE	0	interface_near_8a	25	7	4	0	1
+LTEE	0	interface_near_8a	25	7	6	0	2
+LTEE	0	interface_near_8a	25	7	6	1	1
+LTEE	0	interface_near_8a	25	7	7	1	1
+LTEE	0	interface_near_8a	25	8	6	0	1
+LTEE	0	interface_near_8a	25	8	6	1	1
+LTEE	0	interface_near_8a	25	8	7	0	1
+LTEE	0	interface_near_8a	25	9	6	1	1
+LTEE	0	interface_near_8a	25	9	7	0	1
+LTEE	0	interface_near_8a	25	10	7	0	2
+LTEE	0	interface_near_8a	25	11	8	1	1
+LTEE	0	interface_near_8a	25	11	9	0	1
+LTEE	0	interface_near_8a	25	11	9	1	1
+LTEE	0	interface_near_8a	25	12	9	0	1
+LTEE	0	interface_near_8a	25	13	9	1	2
+LTEE	0	interface_near_8a	25	13	10	1	1
+LTEE	0	interface_near_8a	25	13	11	0	1
+LTEE	0	interface_near_8a	25	16	13	0	2
+LTEE	0	interface_near_8a	25	17	13	1	1
+LTEE	0	interface_near_8a	25	18	14	0	1
+LTEE	0	interface_near_8a	25	19	14	1	1
+LTEE	0	interface_near_8a	26	0	0	0	25
+LTEE	0	interface_near_8a	26	4	3	0	1
+LTEE	0	interface_near_8a	26	4	4	0	1
+LTEE	0	interface_near_8a	26	6	3	0	1
+LTEE	0	interface_near_8a	26	6	5	0	1
+LTEE	0	interface_near_8a	26	7	6	0	2
+LTEE	0	interface_near_8a	26	8	4	1	1
+LTEE	0	interface_near_8a	26	8	5	0	2
+LTEE	0	interface_near_8a	26	8	8	1	1
+LTEE	0	interface_near_8a	26	11	7	0	1
+LTEE	0	interface_near_8a	26	11	7	1	1
+LTEE	0	interface_near_8a	26	11	8	0	1
+LTEE	0	interface_near_8a	26	11	8	1	1
+LTEE	0	interface_near_8a	26	11	10	0	1
+LTEE	0	interface_near_8a	26	12	10	0	2
+LTEE	0	interface_near_8a	26	12	11	1	1
+LTEE	0	interface_near_8a	26	14	11	0	1
+LTEE	0	interface_near_8a	26	15	10	1	1
+LTEE	0	interface_near_8a	26	16	11	0	1
+LTEE	0	interface_near_8a	26	17	12	1	1
+LTEE	0	interface_near_8a	26	17	13	1	1
+LTEE	0	interface_near_8a	26	17	14	1	1
+LTEE	0	interface_near_8a	26	25	19	1	1
+LTEE	0	interface_near_8a	27	0	0	0	14
+LTEE	0	interface_near_8a	27	2	1	0	2
+LTEE	0	interface_near_8a	27	3	3	0	1
+LTEE	0	interface_near_8a	27	4	2	0	1
+LTEE	0	interface_near_8a	27	4	2	1	1
+LTEE	0	interface_near_8a	27	4	3	0	3
+LTEE	0	interface_near_8a	27	4	4	0	1
+LTEE	0	interface_near_8a	27	7	4	0	1
+LTEE	0	interface_near_8a	27	7	5	1	1
+LTEE	0	interface_near_8a	27	7	6	0	1
+LTEE	0	interface_near_8a	27	8	7	0	1
+LTEE	0	interface_near_8a	27	8	7	1	1
+LTEE	0	interface_near_8a	27	9	6	0	1
+LTEE	0	interface_near_8a	27	9	7	0	2
+LTEE	0	interface_near_8a	27	9	7	1	1
+LTEE	0	interface_near_8a	27	9	9	1	1
+LTEE	0	interface_near_8a	27	10	7	0	1
+LTEE	0	interface_near_8a	27	11	7	1	1
+LTEE	0	interface_near_8a	27	11	8	0	1
+LTEE	0	interface_near_8a	27	11	9	1	1
+LTEE	0	interface_near_8a	27	12	9	0	1
+LTEE	0	interface_near_8a	27	12	10	1	1
+LTEE	0	interface_near_8a	27	13	11	1	1
+LTEE	0	interface_near_8a	27	15	10	1	1
+LTEE	0	interface_near_8a	27	15	11	0	1
+LTEE	0	interface_near_8a	27	15	11	1	1
+LTEE	0	interface_near_8a	27	15	12	1	1
+LTEE	0	interface_near_8a	27	16	10	0	1
+LTEE	0	interface_near_8a	27	16	10	1	1
+LTEE	0	interface_near_8a	27	25	19	1	2
+LTEE	0	interface_near_8a	28	0	0	0	10
+LTEE	0	interface_near_8a	28	1	1	0	1
+LTEE	0	interface_near_8a	28	2	2	0	1
+LTEE	0	interface_near_8a	28	3	2	0	1
+LTEE	0	interface_near_8a	28	3	3	0	1
+LTEE	0	interface_near_8a	28	5	3	0	3
+LTEE	0	interface_near_8a	28	5	4	0	1
+LTEE	0	interface_near_8a	28	6	3	1	1
+LTEE	0	interface_near_8a	28	7	5	0	2
+LTEE	0	interface_near_8a	28	8	6	0	1
+LTEE	0	interface_near_8a	28	10	6	0	1
+LTEE	0	interface_near_8a	28	10	7	0	1
+LTEE	0	interface_near_8a	28	10	7	1	1
+LTEE	0	interface_near_8a	28	10	8	0	1
+LTEE	0	interface_near_8a	28	11	5	0	1
+LTEE	0	interface_near_8a	28	11	7	0	1
+LTEE	0	interface_near_8a	28	11	7	1	1
+LTEE	0	interface_near_8a	28	11	8	0	4
+LTEE	0	interface_near_8a	28	12	8	1	1
+LTEE	0	interface_near_8a	28	15	10	0	2
+LTEE	0	interface_near_8a	28	15	10	1	1
+LTEE	0	interface_near_8a	28	15	11	1	1
+LTEE	0	interface_near_8a	28	16	12	0	1
+LTEE	0	interface_near_8a	28	17	11	0	1
+LTEE	0	interface_near_8a	28	17	12	1	1
+LTEE	0	interface_near_8a	28	18	14	0	1
+LTEE	0	interface_near_8a	28	19	13	0	1
+LTEE	0	interface_near_8a	28	19	15	0	1
+LTEE	0	interface_near_8a	28	19	15	1	1
+LTEE	0	interface_near_8a	29	0	0	0	19
+LTEE	0	interface_near_8a	29	1	1	0	1
+LTEE	0	interface_near_8a	29	2	1	0	1
+LTEE	0	interface_near_8a	29	4	2	0	1
+LTEE	0	interface_near_8a	29	4	4	0	1
+LTEE	0	interface_near_8a	29	5	2	0	1
+LTEE	0	interface_near_8a	29	5	3	0	2
+LTEE	0	interface_near_8a	29	5	4	0	1
+LTEE	0	interface_near_8a	29	6	3	1	1
+LTEE	0	interface_near_8a	29	6	4	0	1
+LTEE	0	interface_near_8a	29	6	5	0	2
+LTEE	0	interface_near_8a	29	8	6	0	1
+LTEE	0	interface_near_8a	29	8	6	1	1
+LTEE	0	interface_near_8a	29	9	6	1	1
+LTEE	0	interface_near_8a	29	10	7	0	1
+LTEE	0	interface_near_8a	29	11	5	0	1
+LTEE	0	interface_near_8a	29	11	8	0	2
+LTEE	0	interface_near_8a	29	11	10	0	1
+LTEE	0	interface_near_8a	29	12	8	0	1
+LTEE	0	interface_near_8a	29	12	9	0	1
+LTEE	0	interface_near_8a	29	13	8	0	1
+LTEE	0	interface_near_8a	29	15	10	0	1
+LTEE	0	interface_near_8a	29	18	15	0	1
+LTEE	0	interface_near_8a	29	25	18	1	1
+LTEE	0	interface_near_8a	30	0	0	0	12
+LTEE	0	interface_near_8a	30	3	3	0	1
+LTEE	0	interface_near_8a	30	4	4	1	1
+LTEE	0	interface_near_8a	30	6	4	0	1
+LTEE	0	interface_near_8a	30	7	3	1	2
+LTEE	0	interface_near_8a	30	8	5	0	1
+LTEE	0	interface_near_8a	30	8	7	0	1
+LTEE	0	interface_near_8a	30	9	7	0	1
+LTEE	0	interface_near_8a	30	10	7	1	1
+LTEE	0	interface_near_8a	30	11	6	0	1
+LTEE	0	interface_near_8a	30	11	8	0	1
+LTEE	0	interface_near_8a	30	13	9	0	1
+LTEE	0	interface_near_8a	30	13	10	0	1
+LTEE	0	interface_near_8a	30	14	8	0	1
+LTEE	0	interface_near_8a	30	14	9	0	1
+LTEE	0	interface_near_8a	30	14	9	1	1
+LTEE	0	interface_near_8a	30	15	10	0	1
+LTEE	0	interface_near_8a	30	16	12	1	3
+LTEE	0	interface_near_8a	30	19	13	0	1
+LTEE	0	interface_near_8a	30	19	13	1	1
+LTEE	0	interface_near_8a	30	20	12	1	1
+LTEE	0	interface_near_8a	30	21	14	1	1
+LTEE	0	interface_near_8a	31	0	0	0	13
+LTEE	0	interface_near_8a	31	2	2	0	1
+LTEE	0	interface_near_8a	31	4	2	0	1
+LTEE	0	interface_near_8a	31	5	4	0	3
+LTEE	0	interface_near_8a	31	6	3	0	1
+LTEE	0	interface_near_8a	31	6	5	0	1
+LTEE	0	interface_near_8a	31	7	5	0	1
+LTEE	0	interface_near_8a	31	7	6	0	2
+LTEE	0	interface_near_8a	31	8	6	0	1
+LTEE	0	interface_near_8a	31	9	6	0	1
+LTEE	0	interface_near_8a	31	10	6	0	1
+LTEE	0	interface_near_8a	31	12	7	1	1
+LTEE	0	interface_near_8a	31	12	9	0	2
+LTEE	0	interface_near_8a	31	13	7	0	1
+LTEE	0	interface_near_8a	31	13	10	0	1
+LTEE	0	interface_near_8a	31	14	6	1	1
+LTEE	0	interface_near_8a	31	14	8	1	1
+LTEE	0	interface_near_8a	31	16	10	0	1
+LTEE	0	interface_near_8a	31	17	12	0	1
+LTEE	0	interface_near_8a	31	18	11	1	1
+LTEE	0	interface_near_8a	31	18	12	0	1
+LTEE	0	interface_near_8a	31	18	13	0	1
+LTEE	0	interface_near_8a	31	21	11	1	1
+LTEE	0	interface_near_8a	31	27	16	0	1
+LTEE	0	interface_near_8a	31	28	18	1	1
+LTEE	0	interface_near_8a	31	29	19	1	1
+LTEE	0	interface_near_8a	32	0	0	0	12
+LTEE	0	interface_near_8a	32	1	1	0	1
+LTEE	0	interface_near_8a	32	4	2	0	2
+LTEE	0	interface_near_8a	32	5	2	0	1
+LTEE	0	interface_near_8a	32	5	3	0	1
+LTEE	0	interface_near_8a	32	5	4	0	1
+LTEE	0	interface_near_8a	32	6	2	0	1
+LTEE	0	interface_near_8a	32	6	5	0	1
+LTEE	0	interface_near_8a	32	6	5	1	1
+LTEE	0	interface_near_8a	32	7	6	0	1
+LTEE	0	interface_near_8a	32	8	4	0	1
+LTEE	0	interface_near_8a	32	9	4	0	1
+LTEE	0	interface_near_8a	32	9	5	0	1
+LTEE	0	interface_near_8a	32	12	7	0	1
+LTEE	0	interface_near_8a	32	13	11	0	1
+LTEE	0	interface_near_8a	32	14	9	1	1
+LTEE	0	interface_near_8a	32	16	10	0	3
+LTEE	0	interface_near_8a	32	16	11	1	1
+LTEE	0	interface_near_8a	32	20	14	1	1
+LTEE	0	interface_near_8a	32	24	13	1	1
+LTEE	0	interface_near_8a	32	26	18	0	1
+LTEE	0	interface_near_8a	32	28	17	1	1
+LTEE	0	interface_near_8a	33	0	0	0	12
+LTEE	0	interface_near_8a	33	4	1	0	1
+LTEE	0	interface_near_8a	33	4	3	0	1
+LTEE	0	interface_near_8a	33	5	1	0	1
+LTEE	0	interface_near_8a	33	5	3	0	2
+LTEE	0	interface_near_8a	33	6	4	0	1
+LTEE	0	interface_near_8a	33	7	2	0	1
+LTEE	0	interface_near_8a	33	7	4	0	1
+LTEE	0	interface_near_8a	33	7	4	1	1
+LTEE	0	interface_near_8a	33	7	6	0	1
+LTEE	0	interface_near_8a	33	8	3	0	1
+LTEE	0	interface_near_8a	33	8	4	1	2
+LTEE	0	interface_near_8a	33	9	4	0	1
+LTEE	0	interface_near_8a	33	11	8	1	1
+LTEE	0	interface_near_8a	33	15	7	1	1
+LTEE	0	interface_near_8a	33	15	8	0	1
+LTEE	0	interface_near_8a	33	15	11	1	1
+LTEE	0	interface_near_8a	33	16	9	1	1
+LTEE	0	interface_near_8a	33	17	10	1	2
+LTEE	0	interface_near_8a	33	17	11	0	1
+LTEE	0	interface_near_8a	33	17	12	0	1
+LTEE	0	interface_near_8a	33	18	11	1	1
+LTEE	0	interface_near_8a	33	19	11	1	1
+LTEE	0	interface_near_8a	33	19	12	1	1
+LTEE	0	interface_near_8a	33	19	14	1	1
+LTEE	0	interface_near_8a	33	27	16	1	1
+LTEE	0	interface_near_8a	34	0	0	0	12
+LTEE	0	interface_near_8a	34	3	2	0	1
+LTEE	0	interface_near_8a	34	4	2	0	1
+LTEE	0	interface_near_8a	34	4	3	0	2
+LTEE	0	interface_near_8a	34	5	1	0	1
+LTEE	0	interface_near_8a	34	7	4	0	1
+LTEE	0	interface_near_8a	34	8	5	0	1
+LTEE	0	interface_near_8a	34	9	3	0	1
+LTEE	0	interface_near_8a	34	10	3	0	1
+LTEE	0	interface_near_8a	34	10	4	0	1
+LTEE	0	interface_near_8a	34	11	5	0	1
+LTEE	0	interface_near_8a	34	11	8	0	1
+LTEE	0	interface_near_8a	34	13	8	1	1
+LTEE	0	interface_near_8a	34	14	9	1	1
+LTEE	0	interface_near_8a	34	17	9	0	1
+LTEE	0	interface_near_8a	34	18	11	1	1
+LTEE	0	interface_near_8a	34	20	15	0	1
+LTEE	0	interface_near_8a	34	21	9	1	1
+LTEE	0	interface_near_8a	34	21	11	1	1
+LTEE	0	interface_near_8a	34	22	13	0	1
+LTEE	0	interface_near_8a	34	28	16	1	1
+LTEE	0	interface_near_8a	34	28	19	0	1
+LTEE	0	interface_near_8a	35	0	0	0	16
+LTEE	0	interface_near_8a	35	1	0	0	1
+LTEE	0	interface_near_8a	35	3	3	0	1
+LTEE	0	interface_near_8a	35	4	3	0	1
+LTEE	0	interface_near_8a	35	6	6	1	1
+LTEE	0	interface_near_8a	35	7	4	1	1
+LTEE	0	interface_near_8a	35	8	4	0	1
+LTEE	0	interface_near_8a	35	9	5	0	1
+LTEE	0	interface_near_8a	35	10	6	0	1
+LTEE	0	interface_near_8a	35	10	8	1	1
+LTEE	0	interface_near_8a	35	11	5	0	1
+LTEE	0	interface_near_8a	35	12	7	1	1
+LTEE	0	interface_near_8a	35	12	8	0	1
+LTEE	0	interface_near_8a	35	13	8	0	1
+LTEE	0	interface_near_8a	35	14	8	1	1
+LTEE	0	interface_near_8a	35	15	9	1	2
+LTEE	0	interface_near_8a	35	17	9	0	1
+LTEE	0	interface_near_8a	35	18	11	0	1
+LTEE	0	interface_near_8a	35	20	13	0	1
+LTEE	0	interface_near_8a	35	21	11	0	1
+LTEE	0	interface_near_8a	36	0	0	0	14
+LTEE	0	interface_near_8a	36	5	3	0	1
+LTEE	0	interface_near_8a	36	6	3	0	1
+LTEE	0	interface_near_8a	36	6	3	1	1
+LTEE	0	interface_near_8a	36	7	3	0	1
+LTEE	0	interface_near_8a	36	8	6	1	1
+LTEE	0	interface_near_8a	36	9	3	0	1
+LTEE	0	interface_near_8a	36	10	6	1	1
+LTEE	0	interface_near_8a	36	12	5	0	1
+LTEE	0	interface_near_8a	36	12	6	0	1
+LTEE	0	interface_near_8a	36	12	8	0	1
+LTEE	0	interface_near_8a	36	15	8	0	1
+LTEE	0	interface_near_8a	36	16	9	1	1
+LTEE	0	interface_near_8a	36	18	9	0	1
+LTEE	0	interface_near_8a	36	21	11	1	1
+LTEE	0	interface_near_8a	36	24	12	1	1
+LTEE	0	interface_near_8a	37	0	0	0	5
+LTEE	0	interface_near_8a	37	1	1	0	1
+LTEE	0	interface_near_8a	37	2	1	0	1
+LTEE	0	interface_near_8a	37	2	2	0	1
+LTEE	0	interface_near_8a	37	6	4	1	1
+LTEE	0	interface_near_8a	37	7	4	1	1
+LTEE	0	interface_near_8a	37	7	6	1	1
+LTEE	0	interface_near_8a	37	9	4	0	1
+LTEE	0	interface_near_8a	37	10	5	0	1
+LTEE	0	interface_near_8a	37	10	5	1	1
+LTEE	0	interface_near_8a	37	12	9	1	1
+LTEE	0	interface_near_8a	37	17	7	0	1
+LTEE	0	interface_near_8a	37	17	9	0	1
+LTEE	0	interface_near_8a	37	20	11	1	1
+LTEE	0	interface_near_8a	37	24	13	1	1
+LTEE	0	interface_near_8a	37	28	16	1	1
+LTEE	0	interface_near_8a	37	32	17	0	1
+LTEE	0	interface_near_8a	38	0	0	0	10
+LTEE	0	interface_near_8a	38	1	0	0	1
+LTEE	0	interface_near_8a	38	3	1	0	1
+LTEE	0	interface_near_8a	38	4	2	1	1
+LTEE	0	interface_near_8a	38	4	3	0	1
+LTEE	0	interface_near_8a	38	5	3	0	1
+LTEE	0	interface_near_8a	38	6	3	0	1
+LTEE	0	interface_near_8a	38	8	5	0	1
+LTEE	0	interface_near_8a	38	10	4	0	1
+LTEE	0	interface_near_8a	38	10	5	0	1
+LTEE	0	interface_near_8a	38	10	8	0	1
+LTEE	0	interface_near_8a	38	10	8	1	1
+LTEE	0	interface_near_8a	38	14	4	1	1
+LTEE	0	interface_near_8a	38	14	7	0	1
+LTEE	0	interface_near_8a	38	15	8	0	1
+LTEE	0	interface_near_8a	38	15	9	0	1
+LTEE	0	interface_near_8a	38	16	7	1	2
+LTEE	0	interface_near_8a	38	16	10	1	1
+LTEE	0	interface_near_8a	38	17	8	0	1
+LTEE	0	interface_near_8a	38	17	10	0	1
+LTEE	0	interface_near_8a	38	18	8	1	1
+LTEE	0	interface_near_8a	38	18	11	0	1
+LTEE	0	interface_near_8a	38	25	14	1	1
+LTEE	0	interface_near_8a	38	37	19	1	1
+LTEE	0	interface_near_8a	39	0	0	0	10
+LTEE	0	interface_near_8a	39	4	2	0	2
+LTEE	0	interface_near_8a	39	10	3	0	1
+LTEE	0	interface_near_8a	39	10	4	0	1
+LTEE	0	interface_near_8a	39	10	5	0	1
+LTEE	0	interface_near_8a	39	11	7	0	1
+LTEE	0	interface_near_8a	39	11	8	1	1
+LTEE	0	interface_near_8a	39	13	4	0	1
+LTEE	0	interface_near_8a	39	13	7	0	1
+LTEE	0	interface_near_8a	39	13	9	1	1
+LTEE	0	interface_near_8a	39	15	9	0	1
+LTEE	0	interface_near_8a	39	16	6	0	1
+LTEE	0	interface_near_8a	39	16	7	0	2
+LTEE	0	interface_near_8a	39	17	10	0	1
+LTEE	0	interface_near_8a	39	19	8	0	1
+LTEE	0	interface_near_8a	39	23	13	0	1
+LTEE	0	interface_near_8a	39	24	11	1	1
+LTEE	0	interface_near_8a	39	24	12	1	1
+LTEE	0	interface_near_8a	39	24	16	1	1
+LTEE	0	interface_near_8a	40	0	0	0	1
+LTEE	0	interface_near_8a	40	2	1	0	1
+LTEE	0	interface_near_8a	40	3	1	0	1
+LTEE	0	interface_near_8a	40	5	2	0	1
+LTEE	0	interface_near_8a	40	6	3	0	2
+LTEE	0	interface_near_8a	40	7	4	0	1
+LTEE	0	interface_near_8a	40	10	4	0	1
+LTEE	0	interface_near_8a	40	10	8	1	1
+LTEE	0	interface_near_8a	40	11	7	0	1
+LTEE	0	interface_near_8a	40	12	7	0	1
+LTEE	0	interface_near_8a	40	14	8	1	1
+LTEE	0	interface_near_8a	40	15	9	0	1
+LTEE	0	interface_near_8a	40	17	7	0	1
+LTEE	0	interface_near_8a	40	18	7	0	1
+LTEE	0	interface_near_8a	40	18	10	0	1
+LTEE	0	interface_near_8a	40	18	11	0	1
+LTEE	0	interface_near_8a	40	19	13	0	1
+LTEE	0	interface_near_8a	40	20	13	1	1
+LTEE	0	interface_near_8a	40	23	11	0	1
+LTEE	0	interface_near_8a	41	0	0	0	2
+LTEE	0	interface_near_8a	41	3	0	0	1
+LTEE	0	interface_near_8a	41	3	1	0	1
+LTEE	0	interface_near_8a	41	3	2	0	1
+LTEE	0	interface_near_8a	41	5	2	1	1
+LTEE	0	interface_near_8a	41	6	1	1	1
+LTEE	0	interface_near_8a	41	6	2	0	2
+LTEE	0	interface_near_8a	41	6	3	1	1
+LTEE	0	interface_near_8a	41	7	2	0	1
+LTEE	0	interface_near_8a	41	7	3	0	1
+LTEE	0	interface_near_8a	41	8	5	0	1
+LTEE	0	interface_near_8a	41	9	4	0	1
+LTEE	0	interface_near_8a	41	9	4	1	1
+LTEE	0	interface_near_8a	41	9	6	1	1
+LTEE	0	interface_near_8a	41	10	3	0	1
+LTEE	0	interface_near_8a	41	10	5	0	1
+LTEE	0	interface_near_8a	41	12	8	1	1
+LTEE	0	interface_near_8a	41	14	5	0	1
+LTEE	0	interface_near_8a	41	16	7	1	1
+LTEE	0	interface_near_8a	41	18	9	0	1
+LTEE	0	interface_near_8a	41	19	7	1	1
+LTEE	0	interface_near_8a	41	19	10	1	1
+LTEE	0	interface_near_8a	41	29	13	1	2
+LTEE	0	interface_near_8a	42	0	0	0	9
+LTEE	0	interface_near_8a	42	4	2	0	1
+LTEE	0	interface_near_8a	42	4	4	1	1
+LTEE	0	interface_near_8a	42	6	2	0	1
+LTEE	0	interface_near_8a	42	6	3	1	1
+LTEE	0	interface_near_8a	42	7	3	1	1
+LTEE	0	interface_near_8a	42	9	6	0	1
+LTEE	0	interface_near_8a	42	12	8	0	1
+LTEE	0	interface_near_8a	42	15	6	0	1
+LTEE	0	interface_near_8a	42	16	8	1	1
+LTEE	0	interface_near_8a	42	17	7	0	1
+LTEE	0	interface_near_8a	42	19	7	1	1
+LTEE	0	interface_near_8a	42	20	11	1	1
+LTEE	0	interface_near_8a	42	21	10	0	1
+LTEE	0	interface_near_8a	42	29	15	1	1
+LTEE	0	interface_near_8a	42	34	16	1	1
+LTEE	0	interface_near_8a	43	0	0	0	6
+LTEE	0	interface_near_8a	43	1	0	0	1
+LTEE	0	interface_near_8a	43	1	1	0	1
+LTEE	0	interface_near_8a	43	2	1	0	1
+LTEE	0	interface_near_8a	43	5	1	0	1
+LTEE	0	interface_near_8a	43	5	2	0	1
+LTEE	0	interface_near_8a	43	7	2	0	1
+LTEE	0	interface_near_8a	43	7	4	0	1
+LTEE	0	interface_near_8a	43	9	3	1	1
+LTEE	0	interface_near_8a	43	10	5	0	1
+LTEE	0	interface_near_8a	43	11	1	0	1
+LTEE	0	interface_near_8a	43	11	4	1	1
+LTEE	0	interface_near_8a	43	12	5	0	1
+LTEE	0	interface_near_8a	43	18	10	0	1
+LTEE	0	interface_near_8a	43	18	10	1	1
+LTEE	0	interface_near_8a	43	24	9	0	2
+LTEE	0	interface_near_8a	43	25	9	0	1
+LTEE	0	interface_near_8a	44	0	0	0	9
+LTEE	0	interface_near_8a	44	4	1	1	1
+LTEE	0	interface_near_8a	44	8	2	0	1
+LTEE	0	interface_near_8a	44	8	6	1	1
+LTEE	0	interface_near_8a	44	19	9	1	1
+LTEE	0	interface_near_8a	44	21	10	1	1
+LTEE	0	interface_near_8a	44	21	11	1	1
+LTEE	0	interface_near_8a	44	41	18	1	1
+LTEE	0	interface_near_8a	45	0	0	0	7
+LTEE	0	interface_near_8a	45	6	1	1	1
+LTEE	0	interface_near_8a	45	6	3	0	1
+LTEE	0	interface_near_8a	45	7	3	1	1
+LTEE	0	interface_near_8a	45	11	3	1	1
+LTEE	0	interface_near_8a	45	17	7	0	1
+LTEE	0	interface_near_8a	45	17	7	1	1
+LTEE	0	interface_near_8a	45	17	11	0	1
+LTEE	0	interface_near_8a	45	18	4	0	1
+LTEE	0	interface_near_8a	45	18	7	1	1
+LTEE	0	interface_near_8a	45	20	12	1	1
+LTEE	0	interface_near_8a	46	0	0	0	2
+LTEE	0	interface_near_8a	46	8	5	0	1
+LTEE	0	interface_near_8a	46	9	2	1	1
+LTEE	0	interface_near_8a	46	9	3	0	1
+LTEE	0	interface_near_8a	46	10	2	0	1
+LTEE	0	interface_near_8a	46	11	4	0	1
+LTEE	0	interface_near_8a	46	14	4	0	1
+LTEE	0	interface_near_8a	46	18	8	0	1
+LTEE	0	interface_near_8a	46	18	9	1	1
+LTEE	0	interface_near_8a	46	19	11	1	1
+LTEE	0	interface_near_8a	46	21	6	0	1
+LTEE	0	interface_near_8a	46	27	12	1	1
+LTEE	0	interface_near_8a	46	31	12	0	1
+LTEE	0	interface_near_8a	47	0	0	0	4
+LTEE	0	interface_near_8a	47	4	2	0	1
+LTEE	0	interface_near_8a	47	6	1	0	1
+LTEE	0	interface_near_8a	47	6	2	1	1
+LTEE	0	interface_near_8a	47	11	4	1	1
+LTEE	0	interface_near_8a	47	26	11	1	1
+LTEE	0	interface_near_8a	47	26	14	1	1
+LTEE	0	interface_near_8a	47	28	10	1	1
+LTEE	0	interface_near_8a	48	0	0	0	6
+LTEE	0	interface_near_8a	48	3	1	0	1
+LTEE	0	interface_near_8a	48	7	2	0	1
+LTEE	0	interface_near_8a	48	7	4	0	1
+LTEE	0	interface_near_8a	48	8	2	0	1
+LTEE	0	interface_near_8a	48	12	8	0	1
+LTEE	0	interface_near_8a	48	13	6	1	1
+LTEE	0	interface_near_8a	48	18	7	1	1
+LTEE	0	interface_near_8a	48	22	11	1	1
+LTEE	0	interface_near_8a	48	23	6	1	1
+LTEE	0	interface_near_8a	48	23	7	1	1
+LTEE	0	interface_near_8a	48	23	10	1	1
+LTEE	0	interface_near_8a	48	27	10	0	1
+LTEE	0	interface_near_8a	48	27	11	1	1
+LTEE	0	interface_near_8a	48	37	16	0	1
+LTEE	0	interface_near_8a	48	46	19	1	1
+LTEE	0	interface_near_8a	49	0	0	0	3
+LTEE	0	interface_near_8a	49	1	0	0	2
+LTEE	0	interface_near_8a	49	1	1	0	1
+LTEE	0	interface_near_8a	49	7	3	0	2
+LTEE	0	interface_near_8a	49	9	5	0	1
+LTEE	0	interface_near_8a	49	11	6	0	1
+LTEE	0	interface_near_8a	49	13	5	0	1
+LTEE	0	interface_near_8a	49	19	8	1	1
+LTEE	0	interface_near_8a	49	20	9	1	1
+LTEE	0	interface_near_8a	49	21	10	0	1
+LTEE	0	interface_near_8a	49	23	9	1	1
+LTEE	0	interface_near_8a	49	32	12	1	1
+LTEE	0	interface_near_8a	49	33	12	0	1
+LTEE	0	interface_near_8a	49	41	18	1	1
+LTEE	0	interface_near_8a	50	0	0	0	4
+LTEE	0	interface_near_8a	50	5	2	0	1
+LTEE	0	interface_near_8a	50	7	2	0	2
+LTEE	0	interface_near_8a	50	7	3	0	1
+LTEE	0	interface_near_8a	50	7	5	0	1
+LTEE	0	interface_near_8a	50	8	2	0	1
+LTEE	0	interface_near_8a	50	8	3	0	1
+LTEE	0	interface_near_8a	50	9	5	0	1
+LTEE	0	interface_near_8a	50	11	6	1	1
+LTEE	0	interface_near_8a	50	12	3	0	1
+LTEE	0	interface_near_8a	50	12	5	1	1
+LTEE	0	interface_near_8a	50	13	8	1	1
+LTEE	0	interface_near_8a	50	27	7	0	1
+LTEE	0	interface_near_8a	50	30	12	1	1
+LTEE	0	interface_near_8a	50	38	14	1	1
+LTEE	0	interface_near_8a	50	50	20	1	1
+LTEE	0	interface_near_8a	51	0	0	0	7
+LTEE	0	interface_near_8a	51	9	3	1	1
+LTEE	0	interface_near_8a	51	13	5	0	1
+LTEE	0	interface_near_8a	51	13	6	0	1
+LTEE	0	interface_near_8a	51	13	7	0	1
+LTEE	0	interface_near_8a	51	14	7	0	1
+LTEE	0	interface_near_8a	51	18	5	1	1
+LTEE	0	interface_near_8a	51	18	7	0	1
+LTEE	0	interface_near_8a	51	18	8	0	1
+LTEE	0	interface_near_8a	51	21	6	1	1
+LTEE	0	interface_near_8a	51	23	9	0	1
+LTEE	0	interface_near_8a	51	42	16	1	1
+LTEE	0	interface_near_8a	51	45	18	0	1
+LTEE	0	interface_near_8a	52	0	0	0	8
+LTEE	0	interface_near_8a	52	6	3	0	1
+LTEE	0	interface_near_8a	52	9	3	1	1
+LTEE	0	interface_near_8a	52	16	8	0	1
+LTEE	0	interface_near_8a	52	22	7	1	1
+LTEE	0	interface_near_8a	52	26	8	0	1
+LTEE	0	interface_near_8a	52	48	19	1	1
+LTEE	0	interface_near_8a	53	0	0	0	2
+LTEE	0	interface_near_8a	53	11	4	1	1
+LTEE	0	interface_near_8a	53	11	5	0	1
+LTEE	0	interface_near_8a	53	13	3	1	1
+LTEE	0	interface_near_8a	53	13	4	1	1
+LTEE	0	interface_near_8a	53	19	8	1	1
+LTEE	0	interface_near_8a	53	24	9	0	1
+LTEE	0	interface_near_8a	53	42	16	1	1
+LTEE	0	interface_near_8a	54	0	0	0	1
+LTEE	0	interface_near_8a	54	7	1	0	1
+LTEE	0	interface_near_8a	54	9	4	1	1
+LTEE	0	interface_near_8a	54	13	7	1	1
+LTEE	0	interface_near_8a	54	14	4	0	1
+LTEE	0	interface_near_8a	54	19	4	0	1
+LTEE	0	interface_near_8a	54	19	5	0	1
+LTEE	0	interface_near_8a	54	19	6	0	1
+LTEE	0	interface_near_8a	54	19	9	1	1
+LTEE	0	interface_near_8a	54	21	6	1	1
+LTEE	0	interface_near_8a	55	0	0	0	4
+LTEE	0	interface_near_8a	55	6	2	0	1
+LTEE	0	interface_near_8a	55	8	3	0	1
+LTEE	0	interface_near_8a	55	9	5	0	1
+LTEE	0	interface_near_8a	55	15	5	0	1
+LTEE	0	interface_near_8a	55	17	7	1	1
+LTEE	0	interface_near_8a	55	18	4	0	1
+LTEE	0	interface_near_8a	55	19	6	1	1
+LTEE	0	interface_near_8a	55	25	11	0	1
+LTEE	0	interface_near_8a	55	29	10	1	1
+LTEE	0	interface_near_8a	56	0	0	0	2
+LTEE	0	interface_near_8a	56	13	2	0	1
+LTEE	0	interface_near_8a	56	18	4	0	1
+LTEE	0	interface_near_8a	57	0	0	0	2
+LTEE	0	interface_near_8a	57	12	2	0	1
+LTEE	0	interface_near_8a	57	12	4	0	1
+LTEE	0	interface_near_8a	57	17	5	1	1
+LTEE	0	interface_near_8a	57	21	11	1	1
+LTEE	0	interface_near_8a	57	32	12	1	1
+LTEE	0	interface_near_8a	57	38	14	0	1
+LTEE	0	interface_near_8a	58	0	0	0	5
+LTEE	0	interface_near_8a	58	4	0	0	1
+LTEE	0	interface_near_8a	58	4	2	0	1
+LTEE	0	interface_near_8a	58	7	2	0	1
+LTEE	0	interface_near_8a	58	8	2	0	1
+LTEE	0	interface_near_8a	58	11	3	0	1
+LTEE	0	interface_near_8a	58	15	4	1	1
+LTEE	0	interface_near_8a	58	20	5	1	1
+LTEE	0	interface_near_8a	58	23	8	0	1
+LTEE	0	interface_near_8a	58	25	5	1	1
+LTEE	0	interface_near_8a	59	0	0	0	2
+LTEE	0	interface_near_8a	59	13	6	0	1
+LTEE	0	interface_near_8a	59	19	7	0	1
+LTEE	0	interface_near_8a	59	30	9	1	1
+LTEE	0	interface_near_8a	59	37	15	1	1
+LTEE	0	interface_near_8a	59	38	13	1	1
+LTEE	0	interface_near_8a	60	0	0	0	3
+LTEE	0	interface_near_8a	60	9	2	1	1
+LTEE	0	interface_near_8a	60	13	2	1	1
+LTEE	0	interface_near_8a	60	15	3	1	1
+LTEE	0	interface_near_8a	60	20	6	1	1
+LTEE	0	interface_near_8a	60	25	7	0	1
+LTEE	0	interface_near_8a	60	25	9	0	1
+LTEE	0	interface_near_8a	60	49	16	1	1
+LTEE	0	interface_near_8a	61	0	0	0	2
+LTEE	0	interface_near_8a	61	6	1	0	1
+LTEE	0	interface_near_8a	61	8	3	1	1
+LTEE	0	interface_near_8a	61	11	2	1	1
+LTEE	0	interface_near_8a	61	16	5	0	1
+LTEE	0	interface_near_8a	61	17	10	0	1
+LTEE	0	interface_near_8a	61	23	10	1	1
+LTEE	0	interface_near_8a	61	31	10	0	1
+LTEE	0	interface_near_8a	61	31	10	1	1
+LTEE	0	interface_near_8a	61	40	10	1	1
+LTEE	0	interface_near_8a	61	40	14	0	1
+LTEE	0	interface_near_8a	62	0	0	0	1
+LTEE	0	interface_near_8a	62	4	1	0	1
+LTEE	0	interface_near_8a	62	7	2	0	1
+LTEE	0	interface_near_8a	62	10	3	1	1
+LTEE	0	interface_near_8a	62	10	5	0	1
+LTEE	0	interface_near_8a	62	12	5	0	1
+LTEE	0	interface_near_8a	62	15	4	0	1
+LTEE	0	interface_near_8a	62	22	7	0	1
+LTEE	0	interface_near_8a	62	23	7	0	1
+LTEE	0	interface_near_8a	62	24	9	0	1
+LTEE	0	interface_near_8a	62	27	7	0	1
+LTEE	0	interface_near_8a	62	31	9	1	1
+LTEE	0	interface_near_8a	62	48	16	1	1
+LTEE	0	interface_near_8a	63	0	0	0	4
+LTEE	0	interface_near_8a	63	7	4	1	1
+LTEE	0	interface_near_8a	63	13	4	0	1
+LTEE	0	interface_near_8a	63	13	5	0	1
+LTEE	0	interface_near_8a	63	14	3	0	1
+LTEE	0	interface_near_8a	63	16	5	0	1
+LTEE	0	interface_near_8a	63	16	6	1	1
+LTEE	0	interface_near_8a	63	18	4	0	1
+LTEE	0	interface_near_8a	63	24	5	0	1
+LTEE	0	interface_near_8a	63	25	7	0	1
+LTEE	0	interface_near_8a	63	25	8	0	1
+LTEE	0	interface_near_8a	64	0	0	0	4
+LTEE	0	interface_near_8a	64	23	9	0	2
+LTEE	0	interface_near_8a	64	27	12	0	1
+LTEE	0	interface_near_8a	65	0	0	0	4
+LTEE	0	interface_near_8a	65	12	2	0	1
+LTEE	0	interface_near_8a	65	13	6	0	1
+LTEE	0	interface_near_8a	66	0	0	0	3
+LTEE	0	interface_near_8a	66	34	10	0	1
+LTEE	0	interface_near_8a	66	36	11	0	1
+LTEE	0	interface_near_8a	66	41	16	1	1
+LTEE	0	interface_near_8a	66	42	11	0	1
+LTEE	0	interface_near_8a	67	0	0	0	1
+LTEE	0	interface_near_8a	67	9	3	0	1
+LTEE	0	interface_near_8a	67	9	6	0	1
+LTEE	0	interface_near_8a	67	27	11	0	1
+LTEE	0	interface_near_8a	67	28	9	1	1
+LTEE	0	interface_near_8a	67	32	9	0	1
+LTEE	0	interface_near_8a	67	66	20	1	1
+LTEE	0	interface_near_8a	68	0	0	0	2
+LTEE	0	interface_near_8a	68	11	4	0	1
+LTEE	0	interface_near_8a	68	11	5	1	1
+LTEE	0	interface_near_8a	68	30	6	1	1
+LTEE	0	interface_near_8a	68	30	9	1	1
+LTEE	0	interface_near_8a	68	50	15	1	1
+LTEE	0	interface_near_8a	69	0	0	0	4
+LTEE	0	interface_near_8a	69	17	4	1	1
+LTEE	0	interface_near_8a	69	23	6	0	1
+LTEE	0	interface_near_8a	69	31	8	0	1
+LTEE	0	interface_near_8a	70	51	18	0	1
+LTEE	0	interface_near_8a	71	0	0	0	2
+LTEE	0	interface_near_8a	71	33	10	1	1
+LTEE	0	interface_near_8a	71	43	12	0	1
+LTEE	0	interface_near_8a	72	48	15	1	1
+LTEE	0	interface_near_8a	73	0	0	0	1
+LTEE	0	interface_near_8a	73	14	3	0	1
+LTEE	0	interface_near_8a	73	22	9	1	1
+LTEE	0	interface_near_8a	73	34	6	0	1
+LTEE	0	interface_near_8a	74	25	5	0	1
+LTEE	0	interface_near_8a	74	29	11	0	1
+LTEE	0	interface_near_8a	75	0	0	0	2
+LTEE	0	interface_near_8a	76	26	10	1	1
+LTEE	0	interface_near_8a	77	0	0	0	2
+LTEE	0	interface_near_8a	79	46	12	0	1
+LTEE	0	interface_near_8a	79	59	17	1	1
+LTEE	0	interface_near_8a	80	0	0	0	2
+LTEE	0	interface_near_8a	81	11	1	0	1
+LTEE	0	interface_near_8a	83	51	11	1	1
+LTEE	0	interface_near_8a	84	0	0	0	1
+LTEE	0	interface_near_8a	84	18	5	1	1
+LTEE	0	interface_near_8a	85	0	0	0	2
+LTEE	0	interface_near_8a	85	61	12	1	1
+LTEE	0	interface_near_8a	85	72	16	1	1
+LTEE	0	interface_near_8a	87	0	0	0	1
+LTEE	0	interface_near_8a	87	29	8	0	1
+LTEE	0	interface_near_8a	88	7	2	0	1
+LTEE	0	interface_near_8a	88	27	4	0	1
+LTEE	0	interface_near_8a	89	0	0	0	1
+LTEE	0	interface_near_8a	90	50	11	1	1
+LTEE	0	interface_near_8a	92	0	0	0	1
+LTEE	0	interface_near_8a	92	54	14	1	1
+LTEE	0	interface_near_8a	93	0	0	0	1
+LTEE	0	interface_near_8a	94	0	0	0	1
+LTEE	0	interface_near_8a	95	47	10	1	1
+LTEE	0	interface_near_8a	95	49	5	0	1
+LTEE	0	interface_near_8a	99	46	5	0	1
+LTEE	0	interface_near_8a	100	64	13	0	1
+LTEE	0	interface_near_8a	101	54	12	1	1
+LTEE	0	interface_near_8a	102	72	15	1	1
+LTEE	0	interface_near_8a	103	70	15	1	1
+LTEE	0	interface_near_8a	113	33	6	1	1
+LTEE	0	interface_near_8a	113	48	11	0	1
+LTEE	0	interface_near_8a	114	22	3	0	1
+LTEE	0	interface_near_8a	114	57	15	0	1
+LTEE	0	interface_near_8a	139	73	9	0	1
+LTEE	0	interface_near_8a	174	22	2	0	1
+LTEE	0	interface_near_8a	193	38	4	0	1
+LTEE	0	interface_near_8a	215	53	3	0	1
+LTEE	0	metal_adjacent_interface_10a	20	0	0	0	61
+LTEE	0	metal_adjacent_interface_10a	20	1	1	0	8
+LTEE	0	metal_adjacent_interface_10a	20	2	2	0	2
+LTEE	0	metal_adjacent_interface_10a	21	0	0	0	56
+LTEE	0	metal_adjacent_interface_10a	21	1	1	0	6
+LTEE	0	metal_adjacent_interface_10a	21	1	1	1	1
+LTEE	0	metal_adjacent_interface_10a	21	2	2	0	1
+LTEE	0	metal_adjacent_interface_10a	22	0	0	0	65
+LTEE	0	metal_adjacent_interface_10a	22	1	1	0	4
+LTEE	0	metal_adjacent_interface_10a	22	2	2	0	1
+LTEE	0	metal_adjacent_interface_10a	22	4	4	0	1
+LTEE	0	metal_adjacent_interface_10a	22	4	4	1	1
+LTEE	0	metal_adjacent_interface_10a	23	0	0	0	45
+LTEE	0	metal_adjacent_interface_10a	23	1	0	0	1
+LTEE	0	metal_adjacent_interface_10a	23	1	1	0	3
+LTEE	0	metal_adjacent_interface_10a	23	3	2	0	1
+LTEE	0	metal_adjacent_interface_10a	23	5	4	0	1
+LTEE	0	metal_adjacent_interface_10a	24	0	0	0	45
+LTEE	0	metal_adjacent_interface_10a	24	1	1	0	2
+LTEE	0	metal_adjacent_interface_10a	24	2	1	0	2
+LTEE	0	metal_adjacent_interface_10a	24	2	2	0	1
+LTEE	0	metal_adjacent_interface_10a	24	3	2	0	2
+LTEE	0	metal_adjacent_interface_10a	24	3	3	0	1
+LTEE	0	metal_adjacent_interface_10a	24	6	3	0	1
+LTEE	0	metal_adjacent_interface_10a	24	6	5	0	1
+LTEE	0	metal_adjacent_interface_10a	25	0	0	0	50
+LTEE	0	metal_adjacent_interface_10a	25	2	2	0	3
+LTEE	0	metal_adjacent_interface_10a	25	3	1	0	1
+LTEE	0	metal_adjacent_interface_10a	25	3	2	0	3
+LTEE	0	metal_adjacent_interface_10a	25	7	5	0	1
+LTEE	0	metal_adjacent_interface_10a	26	0	0	0	46
+LTEE	0	metal_adjacent_interface_10a	26	1	0	0	1
+LTEE	0	metal_adjacent_interface_10a	26	1	1	0	2
+LTEE	0	metal_adjacent_interface_10a	26	5	4	0	1
+LTEE	0	metal_adjacent_interface_10a	27	0	0	0	42
+LTEE	0	metal_adjacent_interface_10a	27	1	1	0	2
+LTEE	0	metal_adjacent_interface_10a	27	2	2	0	3
+LTEE	0	metal_adjacent_interface_10a	27	3	3	0	1
+LTEE	0	metal_adjacent_interface_10a	28	0	0	0	36
+LTEE	0	metal_adjacent_interface_10a	28	1	0	0	2
+LTEE	0	metal_adjacent_interface_10a	28	1	1	0	2
+LTEE	0	metal_adjacent_interface_10a	28	2	0	0	1
+LTEE	0	metal_adjacent_interface_10a	28	2	0	1	1
+LTEE	0	metal_adjacent_interface_10a	28	2	1	0	1
+LTEE	0	metal_adjacent_interface_10a	28	2	2	0	1
+LTEE	0	metal_adjacent_interface_10a	28	4	3	0	1
+LTEE	0	metal_adjacent_interface_10a	29	0	0	0	44
+LTEE	0	metal_adjacent_interface_10a	29	2	1	0	1
+LTEE	0	metal_adjacent_interface_10a	30	0	0	0	30
+LTEE	0	metal_adjacent_interface_10a	30	1	0	0	1
+LTEE	0	metal_adjacent_interface_10a	30	1	1	0	1
+LTEE	0	metal_adjacent_interface_10a	30	2	2	0	1
+LTEE	0	metal_adjacent_interface_10a	30	3	1	0	1
+LTEE	0	metal_adjacent_interface_10a	30	3	2	0	1
+LTEE	0	metal_adjacent_interface_10a	30	9	6	0	1
+LTEE	0	metal_adjacent_interface_10a	31	0	0	0	36
+LTEE	0	metal_adjacent_interface_10a	31	1	0	0	1
+LTEE	0	metal_adjacent_interface_10a	31	1	1	0	2
+LTEE	0	metal_adjacent_interface_10a	31	1	1	1	1
+LTEE	0	metal_adjacent_interface_10a	31	3	3	0	1
+LTEE	0	metal_adjacent_interface_10a	31	13	8	0	1
+LTEE	0	metal_adjacent_interface_10a	32	0	0	0	32
+LTEE	0	metal_adjacent_interface_10a	32	1	1	0	1
+LTEE	0	metal_adjacent_interface_10a	32	4	2	0	1
+LTEE	0	metal_adjacent_interface_10a	32	5	3	0	1
+LTEE	0	metal_adjacent_interface_10a	32	13	9	0	1
+LTEE	0	metal_adjacent_interface_10a	33	0	0	0	28
+LTEE	0	metal_adjacent_interface_10a	33	1	0	0	4
+LTEE	0	metal_adjacent_interface_10a	33	1	0	1	1
+LTEE	0	metal_adjacent_interface_10a	33	1	1	0	3
+LTEE	0	metal_adjacent_interface_10a	33	2	1	1	1
+LTEE	0	metal_adjacent_interface_10a	33	3	2	0	1
+LTEE	0	metal_adjacent_interface_10a	33	3	3	0	1
+LTEE	0	metal_adjacent_interface_10a	33	4	3	0	1
+LTEE	0	metal_adjacent_interface_10a	34	0	0	0	31
+LTEE	0	metal_adjacent_interface_10a	34	1	1	0	1
+LTEE	0	metal_adjacent_interface_10a	34	2	2	0	1
+LTEE	0	metal_adjacent_interface_10a	34	3	3	0	1
+LTEE	0	metal_adjacent_interface_10a	35	0	0	0	33
+LTEE	0	metal_adjacent_interface_10a	35	1	1	0	2
+LTEE	0	metal_adjacent_interface_10a	35	5	3	0	1
+LTEE	0	metal_adjacent_interface_10a	36	0	0	0	23
+LTEE	0	metal_adjacent_interface_10a	36	1	0	0	1
+LTEE	0	metal_adjacent_interface_10a	36	1	1	0	1
+LTEE	0	metal_adjacent_interface_10a	36	2	2	0	1
+LTEE	0	metal_adjacent_interface_10a	36	3	0	0	1
+LTEE	0	metal_adjacent_interface_10a	36	3	2	0	1
+LTEE	0	metal_adjacent_interface_10a	36	4	2	0	1
+LTEE	0	metal_adjacent_interface_10a	37	0	0	0	17
+LTEE	0	metal_adjacent_interface_10a	37	3	0	0	1
+LTEE	0	metal_adjacent_interface_10a	37	3	1	0	1
+LTEE	0	metal_adjacent_interface_10a	37	3	3	0	1
+LTEE	0	metal_adjacent_interface_10a	37	8	3	0	1
+LTEE	0	metal_adjacent_interface_10a	38	0	0	0	25
+LTEE	0	metal_adjacent_interface_10a	38	0	0	1	1
+LTEE	0	metal_adjacent_interface_10a	38	1	0	0	3
+LTEE	0	metal_adjacent_interface_10a	38	1	1	0	3
+LTEE	0	metal_adjacent_interface_10a	38	3	3	0	1
+LTEE	0	metal_adjacent_interface_10a	38	11	6	1	1
+LTEE	0	metal_adjacent_interface_10a	39	0	0	0	23
+LTEE	0	metal_adjacent_interface_10a	39	1	0	0	1
+LTEE	0	metal_adjacent_interface_10a	39	1	1	0	3
+LTEE	0	metal_adjacent_interface_10a	39	1	1	1	1
+LTEE	0	metal_adjacent_interface_10a	39	2	1	0	1
+LTEE	0	metal_adjacent_interface_10a	39	3	1	0	1
+LTEE	0	metal_adjacent_interface_10a	40	0	0	0	18
+LTEE	0	metal_adjacent_interface_10a	40	1	0	0	1
+LTEE	0	metal_adjacent_interface_10a	40	3	3	0	1
+LTEE	0	metal_adjacent_interface_10a	41	0	0	0	23
+LTEE	0	metal_adjacent_interface_10a	41	1	1	0	1
+LTEE	0	metal_adjacent_interface_10a	41	7	2	0	1
+LTEE	0	metal_adjacent_interface_10a	41	7	2	1	1
+LTEE	0	metal_adjacent_interface_10a	42	0	0	0	21
+LTEE	0	metal_adjacent_interface_10a	42	0	0	1	1
+LTEE	0	metal_adjacent_interface_10a	42	1	0	0	1
+LTEE	0	metal_adjacent_interface_10a	42	2	0	0	1
+LTEE	0	metal_adjacent_interface_10a	43	0	0	0	22
+LTEE	0	metal_adjacent_interface_10a	43	1	1	0	1
+LTEE	0	metal_adjacent_interface_10a	44	0	0	0	12
+LTEE	0	metal_adjacent_interface_10a	44	1	0	0	1
+LTEE	0	metal_adjacent_interface_10a	44	2	0	0	1
+LTEE	0	metal_adjacent_interface_10a	44	2	2	0	1
+LTEE	0	metal_adjacent_interface_10a	44	20	7	0	1
+LTEE	0	metal_adjacent_interface_10a	45	0	0	0	12
+LTEE	0	metal_adjacent_interface_10a	45	1	0	0	3
+LTEE	0	metal_adjacent_interface_10a	45	1	1	0	1
+LTEE	0	metal_adjacent_interface_10a	45	2	0	0	1
+LTEE	0	metal_adjacent_interface_10a	46	0	0	0	12
+LTEE	0	metal_adjacent_interface_10a	46	1	0	0	1
+LTEE	0	metal_adjacent_interface_10a	46	1	1	0	1
+LTEE	0	metal_adjacent_interface_10a	47	0	0	0	11
+LTEE	0	metal_adjacent_interface_10a	48	0	0	0	15
+LTEE	0	metal_adjacent_interface_10a	48	1	0	0	1
+LTEE	0	metal_adjacent_interface_10a	48	1	1	0	1
+LTEE	0	metal_adjacent_interface_10a	48	2	1	0	2
+LTEE	0	metal_adjacent_interface_10a	48	4	1	0	1
+LTEE	0	metal_adjacent_interface_10a	48	26	11	1	1
+LTEE	0	metal_adjacent_interface_10a	49	0	0	0	16
+LTEE	0	metal_adjacent_interface_10a	49	1	0	0	2
+LTEE	0	metal_adjacent_interface_10a	50	0	0	0	16
+LTEE	0	metal_adjacent_interface_10a	50	2	0	0	2
+LTEE	0	metal_adjacent_interface_10a	50	2	1	0	2
+LTEE	0	metal_adjacent_interface_10a	51	0	0	0	13
+LTEE	0	metal_adjacent_interface_10a	51	0	0	1	1
+LTEE	0	metal_adjacent_interface_10a	51	1	0	0	2
+LTEE	0	metal_adjacent_interface_10a	51	1	1	0	1
+LTEE	0	metal_adjacent_interface_10a	51	5	2	0	1
+LTEE	0	metal_adjacent_interface_10a	51	12	4	0	1
+LTEE	0	metal_adjacent_interface_10a	52	0	0	0	12
+LTEE	0	metal_adjacent_interface_10a	52	2	0	0	1
+LTEE	0	metal_adjacent_interface_10a	52	8	3	0	1
+LTEE	0	metal_adjacent_interface_10a	53	0	0	0	9
+LTEE	0	metal_adjacent_interface_10a	54	0	0	0	10
+LTEE	0	metal_adjacent_interface_10a	55	0	0	0	12
+LTEE	0	metal_adjacent_interface_10a	55	1	1	0	1
+LTEE	0	metal_adjacent_interface_10a	56	0	0	0	3
+LTEE	0	metal_adjacent_interface_10a	56	1	0	0	1
+LTEE	0	metal_adjacent_interface_10a	57	0	0	0	7
+LTEE	0	metal_adjacent_interface_10a	57	1	1	0	1
+LTEE	0	metal_adjacent_interface_10a	58	0	0	0	13
+LTEE	0	metal_adjacent_interface_10a	58	4	3	0	1
+LTEE	0	metal_adjacent_interface_10a	59	0	0	0	5
+LTEE	0	metal_adjacent_interface_10a	59	4	1	0	1
+LTEE	0	metal_adjacent_interface_10a	59	5	3	0	1
+LTEE	0	metal_adjacent_interface_10a	60	0	0	0	9
+LTEE	0	metal_adjacent_interface_10a	60	8	3	0	1
+LTEE	0	metal_adjacent_interface_10a	61	0	0	0	11
+LTEE	0	metal_adjacent_interface_10a	61	2	0	0	1
+LTEE	0	metal_adjacent_interface_10a	62	0	0	0	12
+LTEE	0	metal_adjacent_interface_10a	62	2	1	0	1
+LTEE	0	metal_adjacent_interface_10a	63	0	0	0	9
+LTEE	0	metal_adjacent_interface_10a	63	2	1	0	3
+LTEE	0	metal_adjacent_interface_10a	63	9	3	0	1
+LTEE	0	metal_adjacent_interface_10a	63	9	5	0	1
+LTEE	0	metal_adjacent_interface_10a	64	0	0	0	6
+LTEE	0	metal_adjacent_interface_10a	64	1	1	0	1
+LTEE	0	metal_adjacent_interface_10a	65	0	0	0	6
+LTEE	0	metal_adjacent_interface_10a	66	0	0	0	5
+LTEE	0	metal_adjacent_interface_10a	66	5	1	0	1
+LTEE	0	metal_adjacent_interface_10a	66	6	3	0	1
+LTEE	0	metal_adjacent_interface_10a	67	0	0	0	6
+LTEE	0	metal_adjacent_interface_10a	67	2	0	0	1
+LTEE	0	metal_adjacent_interface_10a	68	0	0	0	5
+LTEE	0	metal_adjacent_interface_10a	68	2	0	0	1
+LTEE	0	metal_adjacent_interface_10a	68	2	2	0	1
+LTEE	0	metal_adjacent_interface_10a	69	0	0	0	7
+LTEE	0	metal_adjacent_interface_10a	70	19	5	0	1
+LTEE	0	metal_adjacent_interface_10a	71	0	0	0	2
+LTEE	0	metal_adjacent_interface_10a	71	3	0	0	1
+LTEE	0	metal_adjacent_interface_10a	71	3	1	1	1
+LTEE	0	metal_adjacent_interface_10a	72	5	1	0	1
+LTEE	0	metal_adjacent_interface_10a	73	0	0	0	3
+LTEE	0	metal_adjacent_interface_10a	73	1	1	0	1
+LTEE	0	metal_adjacent_interface_10a	74	0	0	0	2
+LTEE	0	metal_adjacent_interface_10a	75	0	0	0	2
+LTEE	0	metal_adjacent_interface_10a	76	0	0	0	1
+LTEE	0	metal_adjacent_interface_10a	77	0	0	0	2
+LTEE	0	metal_adjacent_interface_10a	79	2	0	0	1
+LTEE	0	metal_adjacent_interface_10a	79	5	3	0	1
+LTEE	0	metal_adjacent_interface_10a	80	0	0	0	2
+LTEE	0	metal_adjacent_interface_10a	81	0	0	0	1
+LTEE	0	metal_adjacent_interface_10a	83	0	0	0	1
+LTEE	0	metal_adjacent_interface_10a	84	0	0	0	2
+LTEE	0	metal_adjacent_interface_10a	85	0	0	0	3
+LTEE	0	metal_adjacent_interface_10a	85	8	0	0	1
+LTEE	0	metal_adjacent_interface_10a	87	0	0	0	2
+LTEE	0	metal_adjacent_interface_10a	88	0	0	0	1
+LTEE	0	metal_adjacent_interface_10a	88	1	0	0	1
+LTEE	0	metal_adjacent_interface_10a	89	0	0	0	1
+LTEE	0	metal_adjacent_interface_10a	90	7	2	1	1
+LTEE	0	metal_adjacent_interface_10a	92	0	0	0	1
+LTEE	0	metal_adjacent_interface_10a	92	12	1	1	1
+LTEE	0	metal_adjacent_interface_10a	93	0	0	0	1
+LTEE	0	metal_adjacent_interface_10a	94	0	0	0	1
+LTEE	0	metal_adjacent_interface_10a	95	3	1	0	1
+LTEE	0	metal_adjacent_interface_10a	95	9	2	0	1
+LTEE	0	metal_adjacent_interface_10a	99	0	0	0	1
+LTEE	0	metal_adjacent_interface_10a	100	0	0	0	1
+LTEE	0	metal_adjacent_interface_10a	101	0	0	0	1
+LTEE	0	metal_adjacent_interface_10a	102	1	0	0	1
+LTEE	0	metal_adjacent_interface_10a	103	0	0	0	1
+LTEE	0	metal_adjacent_interface_10a	113	0	0	0	1
+LTEE	0	metal_adjacent_interface_10a	113	1	0	0	1
+LTEE	0	metal_adjacent_interface_10a	114	0	0	0	2
+LTEE	0	metal_adjacent_interface_10a	139	21	1	0	1
+LTEE	0	metal_adjacent_interface_10a	174	2	0	0	1
+LTEE	0	metal_adjacent_interface_10a	193	0	0	0	1
+LTEE	0	metal_adjacent_interface_10a	215	11	0	0	1
+LTEE	0	metal_adjacent_interface_8a	20	0	0	0	66
+LTEE	0	metal_adjacent_interface_8a	20	1	1	0	5
+LTEE	0	metal_adjacent_interface_8a	21	0	0	0	57
+LTEE	0	metal_adjacent_interface_8a	21	1	1	0	5
+LTEE	0	metal_adjacent_interface_8a	21	1	1	1	1
+LTEE	0	metal_adjacent_interface_8a	21	2	2	0	1
+LTEE	0	metal_adjacent_interface_8a	22	0	0	0	67
+LTEE	0	metal_adjacent_interface_8a	22	1	1	0	3
+LTEE	0	metal_adjacent_interface_8a	22	2	2	0	1
+LTEE	0	metal_adjacent_interface_8a	22	3	3	0	1
+LTEE	0	metal_adjacent_interface_8a	23	0	0	0	47
+LTEE	0	metal_adjacent_interface_8a	23	1	0	0	1
+LTEE	0	metal_adjacent_interface_8a	23	1	1	0	1
+LTEE	0	metal_adjacent_interface_8a	23	3	2	0	1
+LTEE	0	metal_adjacent_interface_8a	23	4	3	0	1
+LTEE	0	metal_adjacent_interface_8a	24	0	0	0	47
+LTEE	0	metal_adjacent_interface_8a	24	1	0	0	1
+LTEE	0	metal_adjacent_interface_8a	24	1	1	0	2
+LTEE	0	metal_adjacent_interface_8a	24	2	1	0	1
+LTEE	0	metal_adjacent_interface_8a	24	2	2	0	2
+LTEE	0	metal_adjacent_interface_8a	24	3	1	0	1
+LTEE	0	metal_adjacent_interface_8a	24	3	2	0	1
+LTEE	0	metal_adjacent_interface_8a	25	0	0	0	52
+LTEE	0	metal_adjacent_interface_8a	25	1	0	0	1
+LTEE	0	metal_adjacent_interface_8a	25	2	1	0	2
+LTEE	0	metal_adjacent_interface_8a	25	2	2	0	1
+LTEE	0	metal_adjacent_interface_8a	25	3	1	0	1
+LTEE	0	metal_adjacent_interface_8a	25	4	2	0	1
+LTEE	0	metal_adjacent_interface_8a	26	0	0	0	47
+LTEE	0	metal_adjacent_interface_8a	26	1	1	0	2
+LTEE	0	metal_adjacent_interface_8a	26	2	1	0	1
+LTEE	0	metal_adjacent_interface_8a	27	0	0	0	43
+LTEE	0	metal_adjacent_interface_8a	27	1	1	0	2
+LTEE	0	metal_adjacent_interface_8a	27	2	2	0	3
+LTEE	0	metal_adjacent_interface_8a	28	0	0	0	37
+LTEE	0	metal_adjacent_interface_8a	28	0	0	1	1
+LTEE	0	metal_adjacent_interface_8a	28	1	0	0	3
+LTEE	0	metal_adjacent_interface_8a	28	1	1	0	3
+LTEE	0	metal_adjacent_interface_8a	28	2	1	0	1
+LTEE	0	metal_adjacent_interface_8a	29	0	0	0	44
+LTEE	0	metal_adjacent_interface_8a	29	2	1	0	1
+LTEE	0	metal_adjacent_interface_8a	30	0	0	0	33
+LTEE	0	metal_adjacent_interface_8a	30	2	2	0	1
+LTEE	0	metal_adjacent_interface_8a	30	3	1	0	1
+LTEE	0	metal_adjacent_interface_8a	30	9	6	0	1
+LTEE	0	metal_adjacent_interface_8a	31	0	0	0	38
+LTEE	0	metal_adjacent_interface_8a	31	1	0	0	1
+LTEE	0	metal_adjacent_interface_8a	31	1	1	0	1
+LTEE	0	metal_adjacent_interface_8a	31	3	3	0	1
+LTEE	0	metal_adjacent_interface_8a	31	11	7	0	1
+LTEE	0	metal_adjacent_interface_8a	32	0	0	0	32
+LTEE	0	metal_adjacent_interface_8a	32	1	1	0	1
+LTEE	0	metal_adjacent_interface_8a	32	2	1	0	2
+LTEE	0	metal_adjacent_interface_8a	32	8	7	0	1
+LTEE	0	metal_adjacent_interface_8a	33	0	0	0	30
+LTEE	0	metal_adjacent_interface_8a	33	1	0	0	3
+LTEE	0	metal_adjacent_interface_8a	33	1	0	1	1
+LTEE	0	metal_adjacent_interface_8a	33	1	1	0	4
+LTEE	0	metal_adjacent_interface_8a	33	3	2	0	1
+LTEE	0	metal_adjacent_interface_8a	33	3	3	0	1
+LTEE	0	metal_adjacent_interface_8a	34	0	0	0	31
+LTEE	0	metal_adjacent_interface_8a	34	1	1	0	2
+LTEE	0	metal_adjacent_interface_8a	34	2	2	0	1
+LTEE	0	metal_adjacent_interface_8a	35	0	0	0	33
+LTEE	0	metal_adjacent_interface_8a	35	1	1	0	2
+LTEE	0	metal_adjacent_interface_8a	35	5	3	0	1
+LTEE	0	metal_adjacent_interface_8a	36	0	0	0	26
+LTEE	0	metal_adjacent_interface_8a	36	1	1	0	1
+LTEE	0	metal_adjacent_interface_8a	36	2	1	0	1
+LTEE	0	metal_adjacent_interface_8a	36	2	2	0	1
+LTEE	0	metal_adjacent_interface_8a	37	0	0	0	17
+LTEE	0	metal_adjacent_interface_8a	37	1	0	0	2
+LTEE	0	metal_adjacent_interface_8a	37	1	1	0	1
+LTEE	0	metal_adjacent_interface_8a	37	5	2	0	1
+LTEE	0	metal_adjacent_interface_8a	38	0	0	0	27
+LTEE	0	metal_adjacent_interface_8a	38	0	0	1	1
+LTEE	0	metal_adjacent_interface_8a	38	1	0	0	2
+LTEE	0	metal_adjacent_interface_8a	38	1	1	0	3
+LTEE	0	metal_adjacent_interface_8a	38	8	4	0	1
+LTEE	0	metal_adjacent_interface_8a	39	0	0	0	23
+LTEE	0	metal_adjacent_interface_8a	39	1	0	0	1
+LTEE	0	metal_adjacent_interface_8a	39	1	1	0	4
+LTEE	0	metal_adjacent_interface_8a	39	2	0	0	1
+LTEE	0	metal_adjacent_interface_8a	39	2	1	0	1
+LTEE	0	metal_adjacent_interface_8a	40	0	0	0	18
+LTEE	0	metal_adjacent_interface_8a	40	1	0	0	1
+LTEE	0	metal_adjacent_interface_8a	40	1	1	0	1
+LTEE	0	metal_adjacent_interface_8a	41	0	0	0	24
+LTEE	0	metal_adjacent_interface_8a	41	7	2	0	1
+LTEE	0	metal_adjacent_interface_8a	41	7	2	1	1
+LTEE	0	metal_adjacent_interface_8a	42	0	0	0	21
+LTEE	0	metal_adjacent_interface_8a	42	0	0	1	1
+LTEE	0	metal_adjacent_interface_8a	42	1	0	0	2
+LTEE	0	metal_adjacent_interface_8a	43	0	0	0	23
+LTEE	0	metal_adjacent_interface_8a	44	0	0	0	15
+LTEE	0	metal_adjacent_interface_8a	44	12	3	0	1
+LTEE	0	metal_adjacent_interface_8a	45	0	0	0	15
+LTEE	0	metal_adjacent_interface_8a	45	1	0	0	1
+LTEE	0	metal_adjacent_interface_8a	45	2	0	0	1
+LTEE	0	metal_adjacent_interface_8a	46	0	0	0	13
+LTEE	0	metal_adjacent_interface_8a	46	1	1	0	1
+LTEE	0	metal_adjacent_interface_8a	47	0	0	0	11
+LTEE	0	metal_adjacent_interface_8a	48	0	0	0	15
+LTEE	0	metal_adjacent_interface_8a	48	1	0	0	2
+LTEE	0	metal_adjacent_interface_8a	48	1	1	0	2
+LTEE	0	metal_adjacent_interface_8a	48	3	1	0	1
+LTEE	0	metal_adjacent_interface_8a	48	22	8	1	1
+LTEE	0	metal_adjacent_interface_8a	49	0	0	0	17
+LTEE	0	metal_adjacent_interface_8a	49	1	0	0	1
+LTEE	0	metal_adjacent_interface_8a	50	0	0	0	17
+LTEE	0	metal_adjacent_interface_8a	50	1	0	0	1
+LTEE	0	metal_adjacent_interface_8a	50	1	1	0	2
+LTEE	0	metal_adjacent_interface_8a	51	0	0	0	17
+LTEE	0	metal_adjacent_interface_8a	51	3	1	0	1
+LTEE	0	metal_adjacent_interface_8a	51	6	2	0	1
+LTEE	0	metal_adjacent_interface_8a	52	0	0	0	13
+LTEE	0	metal_adjacent_interface_8a	52	5	1	0	1
+LTEE	0	metal_adjacent_interface_8a	53	0	0	0	9
+LTEE	0	metal_adjacent_interface_8a	54	0	0	0	10
+LTEE	0	metal_adjacent_interface_8a	55	0	0	0	12
+LTEE	0	metal_adjacent_interface_8a	55	1	1	0	1
+LTEE	0	metal_adjacent_interface_8a	56	0	0	0	3
+LTEE	0	metal_adjacent_interface_8a	56	1	0	0	1
+LTEE	0	metal_adjacent_interface_8a	57	0	0	0	8
+LTEE	0	metal_adjacent_interface_8a	58	0	0	0	13
+LTEE	0	metal_adjacent_interface_8a	58	4	3	0	1
+LTEE	0	metal_adjacent_interface_8a	59	0	0	0	5
+LTEE	0	metal_adjacent_interface_8a	59	2	0	0	1
+LTEE	0	metal_adjacent_interface_8a	59	3	1	0	1
+LTEE	0	metal_adjacent_interface_8a	60	0	0	0	9
+LTEE	0	metal_adjacent_interface_8a	60	6	2	0	1
+LTEE	0	metal_adjacent_interface_8a	61	0	0	0	11
+LTEE	0	metal_adjacent_interface_8a	61	1	0	0	1
+LTEE	0	metal_adjacent_interface_8a	62	0	0	0	13
+LTEE	0	metal_adjacent_interface_8a	63	0	0	0	10
+LTEE	0	metal_adjacent_interface_8a	63	1	0	0	1
+LTEE	0	metal_adjacent_interface_8a	63	1	1	0	1
+LTEE	0	metal_adjacent_interface_8a	63	2	1	0	2
+LTEE	0	metal_adjacent_interface_8a	64	0	0	0	7
+LTEE	0	metal_adjacent_interface_8a	65	0	0	0	6
+LTEE	0	metal_adjacent_interface_8a	66	0	0	0	5
+LTEE	0	metal_adjacent_interface_8a	66	2	1	0	2
+LTEE	0	metal_adjacent_interface_8a	67	0	0	0	6
+LTEE	0	metal_adjacent_interface_8a	67	2	0	0	1
+LTEE	0	metal_adjacent_interface_8a	68	0	0	0	5
+LTEE	0	metal_adjacent_interface_8a	68	1	0	0	1
+LTEE	0	metal_adjacent_interface_8a	68	1	1	0	1
+LTEE	0	metal_adjacent_interface_8a	69	0	0	0	7
+LTEE	0	metal_adjacent_interface_8a	70	15	5	0	1
+LTEE	0	metal_adjacent_interface_8a	71	0	0	0	2
+LTEE	0	metal_adjacent_interface_8a	71	2	0	0	1
+LTEE	0	metal_adjacent_interface_8a	71	2	1	0	1
+LTEE	0	metal_adjacent_interface_8a	72	1	0	0	1
+LTEE	0	metal_adjacent_interface_8a	73	0	0	0	4
+LTEE	0	metal_adjacent_interface_8a	74	0	0	0	2
+LTEE	0	metal_adjacent_interface_8a	75	0	0	0	2
+LTEE	0	metal_adjacent_interface_8a	76	0	0	0	1
+LTEE	0	metal_adjacent_interface_8a	77	0	0	0	2
+LTEE	0	metal_adjacent_interface_8a	79	1	0	0	1
+LTEE	0	metal_adjacent_interface_8a	79	4	2	0	1
+LTEE	0	metal_adjacent_interface_8a	80	0	0	0	2
+LTEE	0	metal_adjacent_interface_8a	81	0	0	0	1
+LTEE	0	metal_adjacent_interface_8a	83	0	0	0	1
+LTEE	0	metal_adjacent_interface_8a	84	0	0	0	2
+LTEE	0	metal_adjacent_interface_8a	85	0	0	0	3
+LTEE	0	metal_adjacent_interface_8a	85	4	0	0	1
+LTEE	0	metal_adjacent_interface_8a	87	0	0	0	2
+LTEE	0	metal_adjacent_interface_8a	88	0	0	0	2
+LTEE	0	metal_adjacent_interface_8a	89	0	0	0	1
+LTEE	0	metal_adjacent_interface_8a	90	4	1	1	1
+LTEE	0	metal_adjacent_interface_8a	92	0	0	0	1
+LTEE	0	metal_adjacent_interface_8a	92	8	1	1	1
+LTEE	0	metal_adjacent_interface_8a	93	0	0	0	1
+LTEE	0	metal_adjacent_interface_8a	94	0	0	0	1
+LTEE	0	metal_adjacent_interface_8a	95	2	1	0	1
+LTEE	0	metal_adjacent_interface_8a	95	6	2	0	1
+LTEE	0	metal_adjacent_interface_8a	99	0	0	0	1
+LTEE	0	metal_adjacent_interface_8a	100	0	0	0	1
+LTEE	0	metal_adjacent_interface_8a	101	0	0	0	1
+LTEE	0	metal_adjacent_interface_8a	102	1	0	0	1
+LTEE	0	metal_adjacent_interface_8a	103	0	0	0	1
+LTEE	0	metal_adjacent_interface_8a	113	0	0	0	1
+LTEE	0	metal_adjacent_interface_8a	113	1	0	0	1
+LTEE	0	metal_adjacent_interface_8a	114	0	0	0	2
+LTEE	0	metal_adjacent_interface_8a	139	17	0	0	1
+LTEE	0	metal_adjacent_interface_8a	174	2	0	0	1
+LTEE	0	metal_adjacent_interface_8a	193	0	0	0	1
+LTEE	0	metal_adjacent_interface_8a	215	3	0	0	1
+LTEE	0	transition_metal_near_8a	20	0	0	0	55
+LTEE	0	transition_metal_near_8a	20	1	1	0	9
+LTEE	0	transition_metal_near_8a	20	2	2	0	4
+LTEE	0	transition_metal_near_8a	20	2	2	1	1
+LTEE	0	transition_metal_near_8a	20	3	3	0	1
+LTEE	0	transition_metal_near_8a	20	3	3	1	1
+LTEE	0	transition_metal_near_8a	21	0	0	0	41
+LTEE	0	transition_metal_near_8a	21	1	0	0	1
+LTEE	0	transition_metal_near_8a	21	1	1	0	7
+LTEE	0	transition_metal_near_8a	21	1	1	1	1
+LTEE	0	transition_metal_near_8a	21	2	2	0	6
+LTEE	0	transition_metal_near_8a	21	2	2	1	1
+LTEE	0	transition_metal_near_8a	21	3	3	0	2
+LTEE	0	transition_metal_near_8a	21	4	4	0	2
+LTEE	0	transition_metal_near_8a	21	5	5	0	1
+LTEE	0	transition_metal_near_8a	21	6	6	1	1
+LTEE	0	transition_metal_near_8a	21	11	10	0	1
+LTEE	0	transition_metal_near_8a	22	0	0	0	50
+LTEE	0	transition_metal_near_8a	22	1	0	0	2
+LTEE	0	transition_metal_near_8a	22	1	1	0	4
+LTEE	0	transition_metal_near_8a	22	2	0	0	1
+LTEE	0	transition_metal_near_8a	22	2	1	1	1
+LTEE	0	transition_metal_near_8a	22	2	2	0	2
+LTEE	0	transition_metal_near_8a	22	3	2	0	1
+LTEE	0	transition_metal_near_8a	22	3	3	0	4
+LTEE	0	transition_metal_near_8a	22	4	3	0	1
+LTEE	0	transition_metal_near_8a	22	4	4	0	2
+LTEE	0	transition_metal_near_8a	22	5	5	0	2
+LTEE	0	transition_metal_near_8a	22	12	10	0	1
+LTEE	0	transition_metal_near_8a	22	16	14	1	1
+LTEE	0	transition_metal_near_8a	23	0	0	0	35
+LTEE	0	transition_metal_near_8a	23	1	1	0	2
+LTEE	0	transition_metal_near_8a	23	2	1	0	2
+LTEE	0	transition_metal_near_8a	23	2	2	0	3
+LTEE	0	transition_metal_near_8a	23	3	2	0	1
+LTEE	0	transition_metal_near_8a	23	3	3	0	1
+LTEE	0	transition_metal_near_8a	23	4	3	0	1
+LTEE	0	transition_metal_near_8a	23	4	4	0	1
+LTEE	0	transition_metal_near_8a	23	6	5	0	1
+LTEE	0	transition_metal_near_8a	23	7	6	1	1
+LTEE	0	transition_metal_near_8a	23	9	8	0	1
+LTEE	0	transition_metal_near_8a	23	11	10	0	1
+LTEE	0	transition_metal_near_8a	23	18	16	1	1
+LTEE	0	transition_metal_near_8a	24	0	0	0	30
+LTEE	0	transition_metal_near_8a	24	0	0	1	1
+LTEE	0	transition_metal_near_8a	24	1	1	0	4
+LTEE	0	transition_metal_near_8a	24	2	1	1	1
+LTEE	0	transition_metal_near_8a	24	2	2	0	2
+LTEE	0	transition_metal_near_8a	24	3	2	0	1
+LTEE	0	transition_metal_near_8a	24	3	3	0	4
+LTEE	0	transition_metal_near_8a	24	4	2	0	2
+LTEE	0	transition_metal_near_8a	24	4	3	0	1
+LTEE	0	transition_metal_near_8a	24	4	4	0	4
+LTEE	0	transition_metal_near_8a	24	5	4	0	1
+LTEE	0	transition_metal_near_8a	24	6	5	0	2
+LTEE	0	transition_metal_near_8a	24	7	5	0	1
+LTEE	0	transition_metal_near_8a	24	9	8	0	1
+LTEE	0	transition_metal_near_8a	25	0	0	0	42
+LTEE	0	transition_metal_near_8a	25	1	0	0	2
+LTEE	0	transition_metal_near_8a	25	2	1	0	1
+LTEE	0	transition_metal_near_8a	25	2	2	0	3
+LTEE	0	transition_metal_near_8a	25	2	2	1	1
+LTEE	0	transition_metal_near_8a	25	3	0	0	1
+LTEE	0	transition_metal_near_8a	25	3	1	0	2
+LTEE	0	transition_metal_near_8a	25	3	2	0	2
+LTEE	0	transition_metal_near_8a	25	4	2	0	1
+LTEE	0	transition_metal_near_8a	25	5	3	0	1
+LTEE	0	transition_metal_near_8a	25	5	4	0	1
+LTEE	0	transition_metal_near_8a	25	8	7	0	1
+LTEE	0	transition_metal_near_8a	26	0	0	0	36
+LTEE	0	transition_metal_near_8a	26	1	1	0	5
+LTEE	0	transition_metal_near_8a	26	2	1	0	1
+LTEE	0	transition_metal_near_8a	26	2	1	1	2
+LTEE	0	transition_metal_near_8a	26	2	2	0	2
+LTEE	0	transition_metal_near_8a	26	3	3	0	1
+LTEE	0	transition_metal_near_8a	26	4	3	0	1
+LTEE	0	transition_metal_near_8a	26	4	4	0	1
+LTEE	0	transition_metal_near_8a	26	5	4	0	1
+LTEE	0	transition_metal_near_8a	27	0	0	0	33
+LTEE	0	transition_metal_near_8a	27	1	1	0	3
+LTEE	0	transition_metal_near_8a	27	1	1	1	1
+LTEE	0	transition_metal_near_8a	27	2	0	0	1
+LTEE	0	transition_metal_near_8a	27	2	1	0	1
+LTEE	0	transition_metal_near_8a	27	2	2	0	2
+LTEE	0	transition_metal_near_8a	27	3	2	0	1
+LTEE	0	transition_metal_near_8a	27	3	3	0	1
+LTEE	0	transition_metal_near_8a	27	5	4	0	1
+LTEE	0	transition_metal_near_8a	27	6	5	0	2
+LTEE	0	transition_metal_near_8a	27	6	5	1	2
+LTEE	0	transition_metal_near_8a	28	0	0	0	33
+LTEE	0	transition_metal_near_8a	28	1	0	0	3
+LTEE	0	transition_metal_near_8a	28	1	1	0	3
+LTEE	0	transition_metal_near_8a	28	1	1	1	1
+LTEE	0	transition_metal_near_8a	28	3	1	0	1
+LTEE	0	transition_metal_near_8a	28	3	3	0	2
+LTEE	0	transition_metal_near_8a	28	4	2	0	1
+LTEE	0	transition_metal_near_8a	28	4	3	0	1
+LTEE	0	transition_metal_near_8a	29	0	0	0	34
+LTEE	0	transition_metal_near_8a	29	1	0	0	1
+LTEE	0	transition_metal_near_8a	29	1	1	0	4
+LTEE	0	transition_metal_near_8a	29	2	1	0	2
+LTEE	0	transition_metal_near_8a	29	2	2	0	2
+LTEE	0	transition_metal_near_8a	29	5	3	0	1
+LTEE	0	transition_metal_near_8a	29	7	7	0	1
+LTEE	0	transition_metal_near_8a	30	0	0	0	22
+LTEE	0	transition_metal_near_8a	30	1	0	0	1
+LTEE	0	transition_metal_near_8a	30	1	1	0	3
+LTEE	0	transition_metal_near_8a	30	2	0	0	2
+LTEE	0	transition_metal_near_8a	30	2	1	0	3
+LTEE	0	transition_metal_near_8a	30	2	2	1	1
+LTEE	0	transition_metal_near_8a	30	3	2	0	1
+LTEE	0	transition_metal_near_8a	30	4	3	0	1
+LTEE	0	transition_metal_near_8a	30	6	4	0	1
+LTEE	0	transition_metal_near_8a	30	14	10	0	1
+LTEE	0	transition_metal_near_8a	31	0	0	0	31
+LTEE	0	transition_metal_near_8a	31	1	1	0	2
+LTEE	0	transition_metal_near_8a	31	2	0	0	1
+LTEE	0	transition_metal_near_8a	31	3	1	0	1
+LTEE	0	transition_metal_near_8a	31	3	2	0	2
+LTEE	0	transition_metal_near_8a	31	4	3	0	1
+LTEE	0	transition_metal_near_8a	31	5	3	0	2
+LTEE	0	transition_metal_near_8a	31	7	5	0	1
+LTEE	0	transition_metal_near_8a	31	20	13	0	1
+LTEE	0	transition_metal_near_8a	32	0	0	0	25
+LTEE	0	transition_metal_near_8a	32	1	0	0	3
+LTEE	0	transition_metal_near_8a	32	1	1	0	1
+LTEE	0	transition_metal_near_8a	32	2	0	0	1
+LTEE	0	transition_metal_near_8a	32	2	2	0	1
+LTEE	0	transition_metal_near_8a	32	3	2	0	2
+LTEE	0	transition_metal_near_8a	32	4	4	0	1
+LTEE	0	transition_metal_near_8a	32	8	4	0	1
+LTEE	0	transition_metal_near_8a	32	11	9	1	1
+LTEE	0	transition_metal_near_8a	33	0	0	0	22
+LTEE	0	transition_metal_near_8a	33	1	0	0	1
+LTEE	0	transition_metal_near_8a	33	1	1	0	6
+LTEE	0	transition_metal_near_8a	33	2	2	0	1
+LTEE	0	transition_metal_near_8a	33	3	1	0	2
+LTEE	0	transition_metal_near_8a	33	3	3	0	2
+LTEE	0	transition_metal_near_8a	33	4	1	1	1
+LTEE	0	transition_metal_near_8a	33	4	2	0	1
+LTEE	0	transition_metal_near_8a	33	5	3	0	2
+LTEE	0	transition_metal_near_8a	33	6	4	0	1
+LTEE	0	transition_metal_near_8a	33	6	6	0	1
+LTEE	0	transition_metal_near_8a	34	0	0	0	25
+LTEE	0	transition_metal_near_8a	34	1	0	0	1
+LTEE	0	transition_metal_near_8a	34	1	1	0	1
+LTEE	0	transition_metal_near_8a	34	2	1	0	1
+LTEE	0	transition_metal_near_8a	34	2	2	0	2
+LTEE	0	transition_metal_near_8a	34	3	2	0	1
+LTEE	0	transition_metal_near_8a	34	4	4	0	1
+LTEE	0	transition_metal_near_8a	34	5	4	0	1
+LTEE	0	transition_metal_near_8a	34	7	6	0	1
+LTEE	0	transition_metal_near_8a	35	0	0	0	27
+LTEE	0	transition_metal_near_8a	35	1	0	0	1
+LTEE	0	transition_metal_near_8a	35	2	0	0	1
+LTEE	0	transition_metal_near_8a	35	2	2	0	2
+LTEE	0	transition_metal_near_8a	35	3	2	0	1
+LTEE	0	transition_metal_near_8a	35	3	3	0	1
+LTEE	0	transition_metal_near_8a	35	4	1	1	1
+LTEE	0	transition_metal_near_8a	35	4	2	0	1
+LTEE	0	transition_metal_near_8a	35	7	4	0	1
+LTEE	0	transition_metal_near_8a	36	0	0	0	17
+LTEE	0	transition_metal_near_8a	36	1	0	0	1
+LTEE	0	transition_metal_near_8a	36	2	1	0	2
+LTEE	0	transition_metal_near_8a	36	2	2	0	2
+LTEE	0	transition_metal_near_8a	36	3	0	0	1
+LTEE	0	transition_metal_near_8a	36	3	2	1	1
+LTEE	0	transition_metal_near_8a	36	3	3	0	1
+LTEE	0	transition_metal_near_8a	36	4	2	0	1
+LTEE	0	transition_metal_near_8a	36	6	2	0	1
+LTEE	0	transition_metal_near_8a	36	8	5	0	1
+LTEE	0	transition_metal_near_8a	36	9	4	0	1
+LTEE	0	transition_metal_near_8a	37	0	0	0	13
+LTEE	0	transition_metal_near_8a	37	1	0	0	1
+LTEE	0	transition_metal_near_8a	37	1	1	0	3
+LTEE	0	transition_metal_near_8a	37	2	1	0	1
+LTEE	0	transition_metal_near_8a	37	2	2	0	1
+LTEE	0	transition_metal_near_8a	37	7	4	1	1
+LTEE	0	transition_metal_near_8a	37	8	4	0	1
+LTEE	0	transition_metal_near_8a	38	0	0	0	19
+LTEE	0	transition_metal_near_8a	38	1	0	0	4
+LTEE	0	transition_metal_near_8a	38	2	0	0	1
+LTEE	0	transition_metal_near_8a	38	2	1	0	2
+LTEE	0	transition_metal_near_8a	38	2	2	0	1
+LTEE	0	transition_metal_near_8a	38	3	1	0	1
+LTEE	0	transition_metal_near_8a	38	3	2	0	1
+LTEE	0	transition_metal_near_8a	38	3	3	0	1
+LTEE	0	transition_metal_near_8a	38	4	1	0	1
+LTEE	0	transition_metal_near_8a	38	4	2	0	1
+LTEE	0	transition_metal_near_8a	38	4	3	1	1
+LTEE	0	transition_metal_near_8a	38	14	8	0	1
+LTEE	0	transition_metal_near_8a	39	0	0	0	19
+LTEE	0	transition_metal_near_8a	39	1	0	0	1
+LTEE	0	transition_metal_near_8a	39	1	1	0	1
+LTEE	0	transition_metal_near_8a	39	3	1	0	1
+LTEE	0	transition_metal_near_8a	39	3	3	0	1
+LTEE	0	transition_metal_near_8a	39	4	2	0	3
+LTEE	0	transition_metal_near_8a	39	4	4	0	1
+LTEE	0	transition_metal_near_8a	39	5	3	0	1
+LTEE	0	transition_metal_near_8a	39	6	5	0	1
+LTEE	0	transition_metal_near_8a	39	10	3	0	1
+LTEE	0	transition_metal_near_8a	40	0	0	0	15
+LTEE	0	transition_metal_near_8a	40	1	0	0	2
+LTEE	0	transition_metal_near_8a	40	2	0	0	1
+LTEE	0	transition_metal_near_8a	40	2	2	0	2
+LTEE	0	transition_metal_near_8a	41	0	0	0	18
+LTEE	0	transition_metal_near_8a	41	1	1	0	1
+LTEE	0	transition_metal_near_8a	41	2	2	0	1
+LTEE	0	transition_metal_near_8a	41	3	2	0	2
+LTEE	0	transition_metal_near_8a	41	4	2	0	1
+LTEE	0	transition_metal_near_8a	41	6	6	0	1
+LTEE	0	transition_metal_near_8a	41	11	5	0	1
+LTEE	0	transition_metal_near_8a	41	11	5	1	1
+LTEE	0	transition_metal_near_8a	42	0	0	0	17
+LTEE	0	transition_metal_near_8a	42	1	0	0	2
+LTEE	0	transition_metal_near_8a	42	1	1	0	2
+LTEE	0	transition_metal_near_8a	42	2	0	0	1
+LTEE	0	transition_metal_near_8a	42	3	2	0	1
+LTEE	0	transition_metal_near_8a	42	4	0	1	1
+LTEE	0	transition_metal_near_8a	43	0	0	0	17
+LTEE	0	transition_metal_near_8a	43	1	0	0	1
+LTEE	0	transition_metal_near_8a	43	2	0	0	1
+LTEE	0	transition_metal_near_8a	43	2	2	0	1
+LTEE	0	transition_metal_near_8a	43	4	2	0	1
+LTEE	0	transition_metal_near_8a	43	6	4	0	1
+LTEE	0	transition_metal_near_8a	43	23	11	1	1
+LTEE	0	transition_metal_near_8a	44	0	0	0	7
+LTEE	0	transition_metal_near_8a	44	1	0	0	2
+LTEE	0	transition_metal_near_8a	44	2	1	0	1
+LTEE	0	transition_metal_near_8a	44	2	2	0	1
+LTEE	0	transition_metal_near_8a	44	3	2	0	1
+LTEE	0	transition_metal_near_8a	44	6	3	1	1
+LTEE	0	transition_metal_near_8a	44	6	4	0	1
+LTEE	0	transition_metal_near_8a	44	7	4	0	1
+LTEE	0	transition_metal_near_8a	44	16	6	0	1
+LTEE	0	transition_metal_near_8a	45	0	0	0	10
+LTEE	0	transition_metal_near_8a	45	1	0	0	1
+LTEE	0	transition_metal_near_8a	45	2	0	0	1
+LTEE	0	transition_metal_near_8a	45	2	0	1	1
+LTEE	0	transition_metal_near_8a	45	2	2	0	1
+LTEE	0	transition_metal_near_8a	45	4	1	0	1
+LTEE	0	transition_metal_near_8a	45	4	3	0	1
+LTEE	0	transition_metal_near_8a	45	6	3	0	1
+LTEE	0	transition_metal_near_8a	46	0	0	0	10
+LTEE	0	transition_metal_near_8a	46	3	3	0	1
+LTEE	0	transition_metal_near_8a	46	4	1	0	1
+LTEE	0	transition_metal_near_8a	46	4	2	0	1
+LTEE	0	transition_metal_near_8a	46	7	4	0	1
+LTEE	0	transition_metal_near_8a	47	0	0	0	9
+LTEE	0	transition_metal_near_8a	47	2	1	0	1
+LTEE	0	transition_metal_near_8a	47	3	0	0	1
+LTEE	0	transition_metal_near_8a	48	0	0	0	10
+LTEE	0	transition_metal_near_8a	48	1	0	0	1
+LTEE	0	transition_metal_near_8a	48	1	1	0	1
+LTEE	0	transition_metal_near_8a	48	2	1	0	2
+LTEE	0	transition_metal_near_8a	48	2	2	0	1
+LTEE	0	transition_metal_near_8a	48	3	0	0	1
+LTEE	0	transition_metal_near_8a	48	3	2	0	1
+LTEE	0	transition_metal_near_8a	48	4	2	0	1
+LTEE	0	transition_metal_near_8a	48	9	4	0	1
+LTEE	0	transition_metal_near_8a	48	13	5	0	1
+LTEE	0	transition_metal_near_8a	48	28	9	1	1
+LTEE	0	transition_metal_near_8a	49	0	0	0	13
+LTEE	0	transition_metal_near_8a	49	2	0	0	1
+LTEE	0	transition_metal_near_8a	49	2	1	0	1
+LTEE	0	transition_metal_near_8a	49	4	2	0	1
+LTEE	0	transition_metal_near_8a	49	5	3	0	1
+LTEE	0	transition_metal_near_8a	49	6	3	0	1
+LTEE	0	transition_metal_near_8a	50	0	0	0	9
+LTEE	0	transition_metal_near_8a	50	1	0	0	2
+LTEE	0	transition_metal_near_8a	50	2	0	0	1
+LTEE	0	transition_metal_near_8a	50	2	1	0	2
+LTEE	0	transition_metal_near_8a	50	3	1	0	2
+LTEE	0	transition_metal_near_8a	50	3	2	0	1
+LTEE	0	transition_metal_near_8a	50	5	1	0	1
+LTEE	0	transition_metal_near_8a	50	6	2	0	2
+LTEE	0	transition_metal_near_8a	51	0	0	0	13
+LTEE	0	transition_metal_near_8a	51	1	0	0	1
+LTEE	0	transition_metal_near_8a	51	2	1	0	1
+LTEE	0	transition_metal_near_8a	51	3	0	0	1
+LTEE	0	transition_metal_near_8a	51	4	2	0	1
+LTEE	0	transition_metal_near_8a	51	6	1	0	1
+LTEE	0	transition_metal_near_8a	51	11	3	0	1
+LTEE	0	transition_metal_near_8a	52	0	0	0	11
+LTEE	0	transition_metal_near_8a	52	1	1	0	1
+LTEE	0	transition_metal_near_8a	52	4	2	0	1
+LTEE	0	transition_metal_near_8a	52	9	3	0	1
+LTEE	0	transition_metal_near_8a	53	0	0	0	8
+LTEE	0	transition_metal_near_8a	53	1	0	0	1
+LTEE	0	transition_metal_near_8a	54	0	0	0	6
+LTEE	0	transition_metal_near_8a	54	5	1	0	1
+LTEE	0	transition_metal_near_8a	54	5	2	0	1
+LTEE	0	transition_metal_near_8a	54	5	3	0	1
+LTEE	0	transition_metal_near_8a	54	6	2	1	1
+LTEE	0	transition_metal_near_8a	55	0	0	0	9
+LTEE	0	transition_metal_near_8a	55	2	1	0	1
+LTEE	0	transition_metal_near_8a	55	3	0	0	1
+LTEE	0	transition_metal_near_8a	55	3	1	0	1
+LTEE	0	transition_metal_near_8a	55	5	2	0	1
+LTEE	0	transition_metal_near_8a	56	0	0	0	2
+LTEE	0	transition_metal_near_8a	56	2	1	0	1
+LTEE	0	transition_metal_near_8a	56	3	1	0	1
+LTEE	0	transition_metal_near_8a	57	0	0	0	7
+LTEE	0	transition_metal_near_8a	57	4	1	0	1
+LTEE	0	transition_metal_near_8a	58	0	0	0	7
+LTEE	0	transition_metal_near_8a	58	0	0	1	1
+LTEE	0	transition_metal_near_8a	58	1	0	0	2
+LTEE	0	transition_metal_near_8a	58	2	2	0	1
+LTEE	0	transition_metal_near_8a	58	4	2	0	1
+LTEE	0	transition_metal_near_8a	58	4	3	0	1
+LTEE	0	transition_metal_near_8a	58	8	2	0	1
+LTEE	0	transition_metal_near_8a	59	0	0	0	5
+LTEE	0	transition_metal_near_8a	59	6	1	0	1
+LTEE	0	transition_metal_near_8a	59	7	1	0	1
+LTEE	0	transition_metal_near_8a	60	0	0	0	8
+LTEE	0	transition_metal_near_8a	60	7	3	0	1
+LTEE	0	transition_metal_near_8a	60	8	3	0	1
+LTEE	0	transition_metal_near_8a	61	0	0	0	8
+LTEE	0	transition_metal_near_8a	61	1	1	0	1
+LTEE	0	transition_metal_near_8a	61	3	0	0	1
+LTEE	0	transition_metal_near_8a	61	4	2	0	1
+LTEE	0	transition_metal_near_8a	61	8	3	0	1
+LTEE	0	transition_metal_near_8a	62	0	0	0	11
+LTEE	0	transition_metal_near_8a	62	1	0	0	1
+LTEE	0	transition_metal_near_8a	62	4	1	0	1
+LTEE	0	transition_metal_near_8a	63	0	0	0	7
+LTEE	0	transition_metal_near_8a	63	1	0	0	2
+LTEE	0	transition_metal_near_8a	63	1	1	0	2
+LTEE	0	transition_metal_near_8a	63	3	1	0	1
+LTEE	0	transition_metal_near_8a	63	5	1	0	1
+LTEE	0	transition_metal_near_8a	63	5	2	0	1
+LTEE	0	transition_metal_near_8a	64	0	0	0	6
+LTEE	0	transition_metal_near_8a	64	1	1	0	1
+LTEE	0	transition_metal_near_8a	65	0	0	0	6
+LTEE	0	transition_metal_near_8a	66	0	0	0	4
+LTEE	0	transition_metal_near_8a	66	3	1	0	1
+LTEE	0	transition_metal_near_8a	66	7	2	0	1
+LTEE	0	transition_metal_near_8a	66	11	2	0	1
+LTEE	0	transition_metal_near_8a	67	0	0	0	4
+LTEE	0	transition_metal_near_8a	67	5	1	0	1
+LTEE	0	transition_metal_near_8a	67	15	2	0	1
+LTEE	0	transition_metal_near_8a	67	15	4	0	1
+LTEE	0	transition_metal_near_8a	68	0	0	0	3
+LTEE	0	transition_metal_near_8a	68	1	0	0	2
+LTEE	0	transition_metal_near_8a	68	3	0	0	1
+LTEE	0	transition_metal_near_8a	68	3	2	0	1
+LTEE	0	transition_metal_near_8a	69	0	0	0	4
+LTEE	0	transition_metal_near_8a	69	1	0	0	2
+LTEE	0	transition_metal_near_8a	69	37	11	0	1
+LTEE	0	transition_metal_near_8a	70	37	10	0	1
+LTEE	0	transition_metal_near_8a	71	0	0	0	1
+LTEE	0	transition_metal_near_8a	71	6	1	0	1
+LTEE	0	transition_metal_near_8a	71	7	3	0	1
+LTEE	0	transition_metal_near_8a	71	10	3	0	1
+LTEE	0	transition_metal_near_8a	72	3	1	0	1
+LTEE	0	transition_metal_near_8a	73	0	0	0	4
+LTEE	0	transition_metal_near_8a	74	0	0	0	2
+LTEE	0	transition_metal_near_8a	75	8	4	0	1
+LTEE	0	transition_metal_near_8a	75	45	10	0	1
+LTEE	0	transition_metal_near_8a	76	0	0	0	1
+LTEE	0	transition_metal_near_8a	77	0	0	0	2
+LTEE	0	transition_metal_near_8a	79	3	0	0	1
+LTEE	0	transition_metal_near_8a	79	5	2	0	1
+LTEE	0	transition_metal_near_8a	80	0	0	0	1
+LTEE	0	transition_metal_near_8a	80	2	0	0	1
+LTEE	0	transition_metal_near_8a	81	1	0	0	1
+LTEE	0	transition_metal_near_8a	83	0	0	0	1
+LTEE	0	transition_metal_near_8a	84	0	0	0	1
+LTEE	0	transition_metal_near_8a	84	1	1	0	1
+LTEE	0	transition_metal_near_8a	85	0	0	0	2
+LTEE	0	transition_metal_near_8a	85	4	1	0	1
+LTEE	0	transition_metal_near_8a	85	5	0	0	1
+LTEE	0	transition_metal_near_8a	87	0	0	0	1
+LTEE	0	transition_metal_near_8a	87	10	4	0	1
+LTEE	0	transition_metal_near_8a	88	6	2	0	1
+LTEE	0	transition_metal_near_8a	88	7	4	0	1
+LTEE	0	transition_metal_near_8a	89	0	0	0	1
+LTEE	0	transition_metal_near_8a	90	15	2	1	1
+LTEE	0	transition_metal_near_8a	92	2	0	0	1
+LTEE	0	transition_metal_near_8a	92	27	3	1	1
+LTEE	0	transition_metal_near_8a	93	0	0	0	1
+LTEE	0	transition_metal_near_8a	94	0	0	0	1
+LTEE	0	transition_metal_near_8a	95	15	5	0	2
+LTEE	0	transition_metal_near_8a	99	0	0	0	1
+LTEE	0	transition_metal_near_8a	100	0	0	0	1
+LTEE	0	transition_metal_near_8a	101	0	0	0	1
+LTEE	0	transition_metal_near_8a	102	3	0	0	1
+LTEE	0	transition_metal_near_8a	103	0	0	0	1
+LTEE	0	transition_metal_near_8a	113	8	2	0	1
+LTEE	0	transition_metal_near_8a	113	14	5	1	1
+LTEE	0	transition_metal_near_8a	114	0	0	0	1
+LTEE	0	transition_metal_near_8a	114	13	2	0	1
+LTEE	0	transition_metal_near_8a	139	70	9	1	1
+LTEE	0	transition_metal_near_8a	174	7	0	0	1
+LTEE	0	transition_metal_near_8a	193	0	0	0	1
+LTEE	0	transition_metal_near_8a	215	9	1	0	1
+LTEE	1	direct_transition_contact_3a	20	0	0	0	2
+LTEE	1	direct_transition_contact_3a	21	0	0	0	2
+LTEE	1	direct_transition_contact_3a	27	0	0	0	1
+LTEE	1	direct_transition_contact_3a	35	0	0	0	1
+LTEE	1	direct_transition_contact_3a	38	0	0	0	1
+LTEE	1	direct_transition_contact_3a	45	0	0	0	1
+LTEE	1	direct_transition_contact_3a	52	0	0	0	1
+LTEE	1	direct_transition_contact_3a	75	0	0	0	1
+LTEE	1	interface_contact_5a	20	2	2	0	1
+LTEE	1	interface_contact_5a	20	6	6	0	1
+LTEE	1	interface_contact_5a	21	0	0	0	1
+LTEE	1	interface_contact_5a	21	8	7	0	1
+LTEE	1	interface_contact_5a	27	5	4	1	1
+LTEE	1	interface_contact_5a	35	5	4	0	1
+LTEE	1	interface_contact_5a	38	1	1	0	1
+LTEE	1	interface_contact_5a	45	12	4	0	1
+LTEE	1	interface_contact_5a	52	13	7	0	1
+LTEE	1	interface_contact_5a	75	12	4	0	1
+LTEE	1	interface_near_8a	20	3	3	0	1
+LTEE	1	interface_near_8a	20	9	9	0	1
+LTEE	1	interface_near_8a	21	2	2	1	1
+LTEE	1	interface_near_8a	21	9	8	0	1
+LTEE	1	interface_near_8a	27	10	7	1	1
+LTEE	1	interface_near_8a	35	12	8	0	1
+LTEE	1	interface_near_8a	38	3	2	0	1
+LTEE	1	interface_near_8a	45	20	10	0	1
+LTEE	1	interface_near_8a	52	21	10	1	1
+LTEE	1	interface_near_8a	75	19	5	0	1
+LTEE	1	metal_adjacent_interface_10a	20	0	0	0	2
+LTEE	1	metal_adjacent_interface_10a	21	0	0	0	2
+LTEE	1	metal_adjacent_interface_10a	27	0	0	0	1
+LTEE	1	metal_adjacent_interface_10a	35	0	0	0	1
+LTEE	1	metal_adjacent_interface_10a	38	0	0	0	1
+LTEE	1	metal_adjacent_interface_10a	45	0	0	0	1
+LTEE	1	metal_adjacent_interface_10a	52	0	0	0	1
+LTEE	1	metal_adjacent_interface_10a	75	0	0	0	1
+LTEE	1	metal_adjacent_interface_8a	20	0	0	0	2
+LTEE	1	metal_adjacent_interface_8a	21	0	0	0	2
+LTEE	1	metal_adjacent_interface_8a	27	0	0	0	1
+LTEE	1	metal_adjacent_interface_8a	35	0	0	0	1
+LTEE	1	metal_adjacent_interface_8a	38	0	0	0	1
+LTEE	1	metal_adjacent_interface_8a	45	0	0	0	1
+LTEE	1	metal_adjacent_interface_8a	52	0	0	0	1
+LTEE	1	metal_adjacent_interface_8a	75	0	0	0	1
+LTEE	1	transition_metal_near_8a	20	0	0	0	2
+LTEE	1	transition_metal_near_8a	21	0	0	0	2
+LTEE	1	transition_metal_near_8a	27	0	0	0	1
+LTEE	1	transition_metal_near_8a	35	0	0	0	1
+LTEE	1	transition_metal_near_8a	38	0	0	0	1
+LTEE	1	transition_metal_near_8a	45	0	0	0	1
+LTEE	1	transition_metal_near_8a	52	0	0	0	1
+LTEE	1	transition_metal_near_8a	75	0	0	0	1
+Public ALE	0	direct_transition_contact_3a	20	0	0	0	38
+Public ALE	0	direct_transition_contact_3a	21	0	0	0	17
+Public ALE	0	direct_transition_contact_3a	21	1	1	1	1
+Public ALE	0	direct_transition_contact_3a	21	2	1	0	1
+Public ALE	0	direct_transition_contact_3a	21	3	3	0	1
+Public ALE	0	direct_transition_contact_3a	22	0	0	0	34
+Public ALE	0	direct_transition_contact_3a	22	3	3	1	1
+Public ALE	0	direct_transition_contact_3a	23	0	0	0	18
+Public ALE	0	direct_transition_contact_3a	23	2	2	0	1
+Public ALE	0	direct_transition_contact_3a	24	0	0	0	19
+Public ALE	0	direct_transition_contact_3a	25	0	0	0	26
+Public ALE	0	direct_transition_contact_3a	25	2	2	0	1
+Public ALE	0	direct_transition_contact_3a	26	0	0	0	19
+Public ALE	0	direct_transition_contact_3a	26	1	1	0	1
+Public ALE	0	direct_transition_contact_3a	27	0	0	0	18
+Public ALE	0	direct_transition_contact_3a	27	2	2	0	1
+Public ALE	0	direct_transition_contact_3a	28	0	0	0	17
+Public ALE	0	direct_transition_contact_3a	29	0	0	0	12
+Public ALE	0	direct_transition_contact_3a	29	1	1	0	1
+Public ALE	0	direct_transition_contact_3a	30	0	0	0	8
+Public ALE	0	direct_transition_contact_3a	30	2	0	0	1
+Public ALE	0	direct_transition_contact_3a	31	0	0	0	8
+Public ALE	0	direct_transition_contact_3a	32	0	0	0	17
+Public ALE	0	direct_transition_contact_3a	33	0	0	0	9
+Public ALE	0	direct_transition_contact_3a	33	1	1	0	1
+Public ALE	0	direct_transition_contact_3a	34	0	0	0	13
+Public ALE	0	direct_transition_contact_3a	34	1	0	0	1
+Public ALE	0	direct_transition_contact_3a	35	0	0	0	11
+Public ALE	0	direct_transition_contact_3a	35	1	1	0	1
+Public ALE	0	direct_transition_contact_3a	36	0	0	0	9
+Public ALE	0	direct_transition_contact_3a	36	1	1	0	1
+Public ALE	0	direct_transition_contact_3a	37	0	0	0	9
+Public ALE	0	direct_transition_contact_3a	37	2	1	0	1
+Public ALE	0	direct_transition_contact_3a	38	0	0	0	7
+Public ALE	0	direct_transition_contact_3a	38	4	3	0	1
+Public ALE	0	direct_transition_contact_3a	39	0	0	0	6
+Public ALE	0	direct_transition_contact_3a	39	2	1	0	1
+Public ALE	0	direct_transition_contact_3a	40	0	0	0	10
+Public ALE	0	direct_transition_contact_3a	40	1	1	0	1
+Public ALE	0	direct_transition_contact_3a	41	0	0	0	9
+Public ALE	0	direct_transition_contact_3a	41	1	0	0	1
+Public ALE	0	direct_transition_contact_3a	42	0	0	0	4
+Public ALE	0	direct_transition_contact_3a	43	0	0	0	7
+Public ALE	0	direct_transition_contact_3a	43	1	1	0	1
+Public ALE	0	direct_transition_contact_3a	43	3	1	0	2
+Public ALE	0	direct_transition_contact_3a	44	0	0	0	6
+Public ALE	0	direct_transition_contact_3a	44	1	1	0	1
+Public ALE	0	direct_transition_contact_3a	45	0	0	0	6
+Public ALE	0	direct_transition_contact_3a	45	2	1	0	1
+Public ALE	0	direct_transition_contact_3a	46	0	0	0	8
+Public ALE	0	direct_transition_contact_3a	46	4	2	0	1
+Public ALE	0	direct_transition_contact_3a	47	0	0	0	6
+Public ALE	0	direct_transition_contact_3a	48	0	0	0	7
+Public ALE	0	direct_transition_contact_3a	48	1	1	0	1
+Public ALE	0	direct_transition_contact_3a	49	0	0	0	3
+Public ALE	0	direct_transition_contact_3a	49	2	1	0	1
+Public ALE	0	direct_transition_contact_3a	50	0	0	0	3
+Public ALE	0	direct_transition_contact_3a	51	0	0	0	3
+Public ALE	0	direct_transition_contact_3a	52	0	0	0	3
+Public ALE	0	direct_transition_contact_3a	53	0	0	0	4
+Public ALE	0	direct_transition_contact_3a	54	0	0	0	4
+Public ALE	0	direct_transition_contact_3a	56	0	0	0	2
+Public ALE	0	direct_transition_contact_3a	57	0	0	0	5
+Public ALE	0	direct_transition_contact_3a	58	0	0	0	10
+Public ALE	0	direct_transition_contact_3a	58	1	0	0	1
+Public ALE	0	direct_transition_contact_3a	59	0	0	0	1
+Public ALE	0	direct_transition_contact_3a	60	0	0	0	2
+Public ALE	0	direct_transition_contact_3a	61	0	0	0	4
+Public ALE	0	direct_transition_contact_3a	62	0	0	0	3
+Public ALE	0	direct_transition_contact_3a	64	0	0	0	3
+Public ALE	0	direct_transition_contact_3a	66	0	0	0	9
+Public ALE	0	direct_transition_contact_3a	67	0	0	0	1
+Public ALE	0	direct_transition_contact_3a	69	0	0	0	2
+Public ALE	0	direct_transition_contact_3a	70	0	0	0	3
+Public ALE	0	direct_transition_contact_3a	71	0	0	0	1
+Public ALE	0	direct_transition_contact_3a	72	0	0	0	1
+Public ALE	0	direct_transition_contact_3a	74	2	1	0	1
+Public ALE	0	direct_transition_contact_3a	76	0	0	0	1
+Public ALE	0	direct_transition_contact_3a	83	0	0	0	1
+Public ALE	0	direct_transition_contact_3a	88	0	0	0	1
+Public ALE	0	direct_transition_contact_3a	89	0	0	0	1
+Public ALE	0	direct_transition_contact_3a	90	0	0	0	4
+Public ALE	0	direct_transition_contact_3a	92	0	0	0	1
+Public ALE	0	direct_transition_contact_3a	92	4	0	0	1
+Public ALE	0	direct_transition_contact_3a	123	0	0	0	1
+Public ALE	0	direct_transition_contact_3a	125	0	0	0	1
+Public ALE	0	interface_contact_5a	20	0	0	0	13
+Public ALE	0	interface_contact_5a	20	1	1	0	5
+Public ALE	0	interface_contact_5a	20	2	2	0	4
+Public ALE	0	interface_contact_5a	20	3	3	0	3
+Public ALE	0	interface_contact_5a	20	3	3	1	1
+Public ALE	0	interface_contact_5a	20	4	4	0	2
+Public ALE	0	interface_contact_5a	20	5	5	0	5
+Public ALE	0	interface_contact_5a	20	6	6	0	1
+Public ALE	0	interface_contact_5a	20	6	6	1	1
+Public ALE	0	interface_contact_5a	20	7	7	1	1
+Public ALE	0	interface_contact_5a	20	8	8	0	1
+Public ALE	0	interface_contact_5a	20	8	8	1	1
+Public ALE	0	interface_contact_5a	21	0	0	0	7
+Public ALE	0	interface_contact_5a	21	1	1	0	1
+Public ALE	0	interface_contact_5a	21	2	2	0	2
+Public ALE	0	interface_contact_5a	21	2	2	1	2
+Public ALE	0	interface_contact_5a	21	4	4	0	1
+Public ALE	0	interface_contact_5a	21	5	4	0	1
+Public ALE	0	interface_contact_5a	21	5	5	0	2
+Public ALE	0	interface_contact_5a	21	7	6	0	2
+Public ALE	0	interface_contact_5a	21	8	7	0	1
+Public ALE	0	interface_contact_5a	21	8	7	1	1
+Public ALE	0	interface_contact_5a	22	0	0	0	17
+Public ALE	0	interface_contact_5a	22	2	2	0	1
+Public ALE	0	interface_contact_5a	22	3	3	0	2
+Public ALE	0	interface_contact_5a	22	4	3	0	2
+Public ALE	0	interface_contact_5a	22	4	4	0	2
+Public ALE	0	interface_contact_5a	22	4	4	1	1
+Public ALE	0	interface_contact_5a	22	5	4	1	1
+Public ALE	0	interface_contact_5a	22	5	5	1	1
+Public ALE	0	interface_contact_5a	22	7	7	1	1
+Public ALE	0	interface_contact_5a	22	8	7	1	1
+Public ALE	0	interface_contact_5a	22	8	8	1	1
+Public ALE	0	interface_contact_5a	22	9	9	0	1
+Public ALE	0	interface_contact_5a	22	10	10	0	1
+Public ALE	0	interface_contact_5a	22	10	10	1	1
+Public ALE	0	interface_contact_5a	22	13	11	1	2
+Public ALE	0	interface_contact_5a	23	0	0	0	6
+Public ALE	0	interface_contact_5a	23	1	0	0	1
+Public ALE	0	interface_contact_5a	23	2	2	0	1
+Public ALE	0	interface_contact_5a	23	2	2	1	1
+Public ALE	0	interface_contact_5a	23	3	2	0	2
+Public ALE	0	interface_contact_5a	23	3	3	0	3
+Public ALE	0	interface_contact_5a	23	4	4	0	1
+Public ALE	0	interface_contact_5a	23	6	5	0	1
+Public ALE	0	interface_contact_5a	23	6	6	0	1
+Public ALE	0	interface_contact_5a	23	7	6	0	1
+Public ALE	0	interface_contact_5a	23	10	9	0	1
+Public ALE	0	interface_contact_5a	24	0	0	0	4
+Public ALE	0	interface_contact_5a	24	1	1	0	1
+Public ALE	0	interface_contact_5a	24	2	1	0	1
+Public ALE	0	interface_contact_5a	24	3	3	0	2
+Public ALE	0	interface_contact_5a	24	4	3	0	2
+Public ALE	0	interface_contact_5a	24	5	3	0	2
+Public ALE	0	interface_contact_5a	24	5	4	0	1
+Public ALE	0	interface_contact_5a	24	7	4	0	1
+Public ALE	0	interface_contact_5a	24	7	5	1	1
+Public ALE	0	interface_contact_5a	24	7	7	1	1
+Public ALE	0	interface_contact_5a	24	14	12	0	1
+Public ALE	0	interface_contact_5a	24	14	12	1	1
+Public ALE	0	interface_contact_5a	24	18	14	0	1
+Public ALE	0	interface_contact_5a	25	0	0	0	4
+Public ALE	0	interface_contact_5a	25	1	0	0	1
+Public ALE	0	interface_contact_5a	25	1	1	0	6
+Public ALE	0	interface_contact_5a	25	2	1	0	2
+Public ALE	0	interface_contact_5a	25	2	2	0	4
+Public ALE	0	interface_contact_5a	25	2	2	1	1
+Public ALE	0	interface_contact_5a	25	6	6	0	1
+Public ALE	0	interface_contact_5a	25	7	5	0	2
+Public ALE	0	interface_contact_5a	25	7	7	0	1
+Public ALE	0	interface_contact_5a	25	8	7	0	1
+Public ALE	0	interface_contact_5a	25	11	8	1	1
+Public ALE	0	interface_contact_5a	25	11	9	1	1
+Public ALE	0	interface_contact_5a	25	18	14	1	2
+Public ALE	0	interface_contact_5a	26	0	0	0	7
+Public ALE	0	interface_contact_5a	26	1	1	0	1
+Public ALE	0	interface_contact_5a	26	3	2	0	1
+Public ALE	0	interface_contact_5a	26	4	3	0	1
+Public ALE	0	interface_contact_5a	26	5	3	0	1
+Public ALE	0	interface_contact_5a	26	6	6	1	1
+Public ALE	0	interface_contact_5a	26	8	6	1	1
+Public ALE	0	interface_contact_5a	26	8	8	0	2
+Public ALE	0	interface_contact_5a	26	10	9	0	1
+Public ALE	0	interface_contact_5a	26	10	9	1	1
+Public ALE	0	interface_contact_5a	26	12	8	0	1
+Public ALE	0	interface_contact_5a	26	12	10	0	1
+Public ALE	0	interface_contact_5a	26	14	13	1	1
+Public ALE	0	interface_contact_5a	27	0	0	0	6
+Public ALE	0	interface_contact_5a	27	1	0	0	1
+Public ALE	0	interface_contact_5a	27	1	1	0	1
+Public ALE	0	interface_contact_5a	27	2	1	0	1
+Public ALE	0	interface_contact_5a	27	2	2	0	2
+Public ALE	0	interface_contact_5a	27	3	3	1	1
+Public ALE	0	interface_contact_5a	27	4	3	0	1
+Public ALE	0	interface_contact_5a	27	4	4	0	1
+Public ALE	0	interface_contact_5a	27	6	4	1	1
+Public ALE	0	interface_contact_5a	27	11	8	0	1
+Public ALE	0	interface_contact_5a	27	13	9	0	1
+Public ALE	0	interface_contact_5a	27	15	10	0	1
+Public ALE	0	interface_contact_5a	27	16	13	1	1
+Public ALE	0	interface_contact_5a	28	0	0	0	4
+Public ALE	0	interface_contact_5a	28	1	1	0	1
+Public ALE	0	interface_contact_5a	28	2	0	0	1
+Public ALE	0	interface_contact_5a	28	2	2	0	2
+Public ALE	0	interface_contact_5a	28	4	3	0	1
+Public ALE	0	interface_contact_5a	28	5	2	0	1
+Public ALE	0	interface_contact_5a	28	5	3	0	1
+Public ALE	0	interface_contact_5a	28	5	4	1	2
+Public ALE	0	interface_contact_5a	28	6	2	1	1
+Public ALE	0	interface_contact_5a	28	9	7	1	1
+Public ALE	0	interface_contact_5a	28	11	5	0	1
+Public ALE	0	interface_contact_5a	28	21	15	1	1
+Public ALE	0	interface_contact_5a	29	0	0	0	7
+Public ALE	0	interface_contact_5a	29	3	2	0	1
+Public ALE	0	interface_contact_5a	29	4	2	0	1
+Public ALE	0	interface_contact_5a	29	4	3	0	1
+Public ALE	0	interface_contact_5a	29	4	3	1	1
+Public ALE	0	interface_contact_5a	29	5	4	0	1
+Public ALE	0	interface_contact_5a	29	25	17	1	1
+Public ALE	0	interface_contact_5a	30	0	0	0	5
+Public ALE	0	interface_contact_5a	30	2	1	0	1
+Public ALE	0	interface_contact_5a	30	3	1	0	1
+Public ALE	0	interface_contact_5a	30	3	2	0	1
+Public ALE	0	interface_contact_5a	30	6	5	1	1
+Public ALE	0	interface_contact_5a	31	0	0	0	2
+Public ALE	0	interface_contact_5a	31	1	1	0	1
+Public ALE	0	interface_contact_5a	31	3	1	1	1
+Public ALE	0	interface_contact_5a	31	4	1	1	1
+Public ALE	0	interface_contact_5a	31	4	3	0	1
+Public ALE	0	interface_contact_5a	31	5	4	0	1
+Public ALE	0	interface_contact_5a	31	13	6	1	1
+Public ALE	0	interface_contact_5a	32	0	0	0	4
+Public ALE	0	interface_contact_5a	32	1	0	0	1
+Public ALE	0	interface_contact_5a	32	1	1	0	2
+Public ALE	0	interface_contact_5a	32	2	2	0	1
+Public ALE	0	interface_contact_5a	32	3	1	0	1
+Public ALE	0	interface_contact_5a	32	3	3	0	1
+Public ALE	0	interface_contact_5a	32	3	3	1	1
+Public ALE	0	interface_contact_5a	32	4	1	1	1
+Public ALE	0	interface_contact_5a	32	6	5	1	1
+Public ALE	0	interface_contact_5a	32	8	6	0	2
+Public ALE	0	interface_contact_5a	32	8	6	1	1
+Public ALE	0	interface_contact_5a	32	15	12	0	1
+Public ALE	0	interface_contact_5a	33	0	0	0	2
+Public ALE	0	interface_contact_5a	33	5	1	0	1
+Public ALE	0	interface_contact_5a	33	5	2	0	1
+Public ALE	0	interface_contact_5a	33	7	4	0	1
+Public ALE	0	interface_contact_5a	33	7	5	0	1
+Public ALE	0	interface_contact_5a	33	7	7	0	1
+Public ALE	0	interface_contact_5a	33	9	6	1	1
+Public ALE	0	interface_contact_5a	33	11	3	0	1
+Public ALE	0	interface_contact_5a	33	14	11	1	1
+Public ALE	0	interface_contact_5a	34	0	0	0	5
+Public ALE	0	interface_contact_5a	34	3	2	0	1
+Public ALE	0	interface_contact_5a	34	4	2	0	1
+Public ALE	0	interface_contact_5a	34	5	4	0	1
+Public ALE	0	interface_contact_5a	34	7	5	0	1
+Public ALE	0	interface_contact_5a	34	8	4	0	1
+Public ALE	0	interface_contact_5a	34	11	8	0	1
+Public ALE	0	interface_contact_5a	34	14	8	0	1
+Public ALE	0	interface_contact_5a	34	17	10	1	1
+Public ALE	0	interface_contact_5a	34	23	14	0	1
+Public ALE	0	interface_contact_5a	35	0	0	0	4
+Public ALE	0	interface_contact_5a	35	2	0	0	1
+Public ALE	0	interface_contact_5a	35	2	1	0	2
+Public ALE	0	interface_contact_5a	35	5	4	0	1
+Public ALE	0	interface_contact_5a	35	6	2	0	1
+Public ALE	0	interface_contact_5a	35	8	5	0	1
+Public ALE	0	interface_contact_5a	35	10	6	0	1
+Public ALE	0	interface_contact_5a	35	18	11	0	1
+Public ALE	0	interface_contact_5a	36	0	0	0	6
+Public ALE	0	interface_contact_5a	36	3	3	0	1
+Public ALE	0	interface_contact_5a	36	9	6	0	1
+Public ALE	0	interface_contact_5a	36	13	5	0	1
+Public ALE	0	interface_contact_5a	36	13	7	1	1
+Public ALE	0	interface_contact_5a	37	0	0	0	1
+Public ALE	0	interface_contact_5a	37	3	0	1	1
+Public ALE	0	interface_contact_5a	37	4	4	0	1
+Public ALE	0	interface_contact_5a	37	5	2	0	1
+Public ALE	0	interface_contact_5a	37	7	4	0	1
+Public ALE	0	interface_contact_5a	37	7	4	1	1
+Public ALE	0	interface_contact_5a	37	10	4	1	1
+Public ALE	0	interface_contact_5a	37	10	6	0	1
+Public ALE	0	interface_contact_5a	37	13	7	0	1
+Public ALE	0	interface_contact_5a	37	14	7	1	1
+Public ALE	0	interface_contact_5a	38	0	0	0	1
+Public ALE	0	interface_contact_5a	38	3	1	0	1
+Public ALE	0	interface_contact_5a	38	5	3	0	1
+Public ALE	0	interface_contact_5a	38	5	5	0	1
+Public ALE	0	interface_contact_5a	38	8	7	1	1
+Public ALE	0	interface_contact_5a	38	11	4	0	1
+Public ALE	0	interface_contact_5a	38	12	6	0	1
+Public ALE	0	interface_contact_5a	38	18	13	0	1
+Public ALE	0	interface_contact_5a	39	0	0	0	2
+Public ALE	0	interface_contact_5a	39	3	1	1	1
+Public ALE	0	interface_contact_5a	39	5	1	0	1
+Public ALE	0	interface_contact_5a	39	6	4	1	1
+Public ALE	0	interface_contact_5a	39	11	5	1	1
+Public ALE	0	interface_contact_5a	39	12	6	0	1
+Public ALE	0	interface_contact_5a	40	0	0	0	2
+Public ALE	0	interface_contact_5a	40	1	1	0	1
+Public ALE	0	interface_contact_5a	40	2	1	0	1
+Public ALE	0	interface_contact_5a	40	4	2	0	1
+Public ALE	0	interface_contact_5a	40	5	3	0	1
+Public ALE	0	interface_contact_5a	40	5	4	0	1
+Public ALE	0	interface_contact_5a	40	6	3	0	1
+Public ALE	0	interface_contact_5a	40	7	3	0	1
+Public ALE	0	interface_contact_5a	40	8	5	0	1
+Public ALE	0	interface_contact_5a	40	19	9	0	1
+Public ALE	0	interface_contact_5a	41	3	1	0	2
+Public ALE	0	interface_contact_5a	41	4	1	0	1
+Public ALE	0	interface_contact_5a	41	4	3	0	1
+Public ALE	0	interface_contact_5a	41	5	2	0	1
+Public ALE	0	interface_contact_5a	41	8	3	0	2
+Public ALE	0	interface_contact_5a	41	8	4	0	2
+Public ALE	0	interface_contact_5a	41	27	12	1	1
+Public ALE	0	interface_contact_5a	42	0	0	0	2
+Public ALE	0	interface_contact_5a	42	8	3	0	1
+Public ALE	0	interface_contact_5a	42	25	13	1	1
+Public ALE	0	interface_contact_5a	43	0	0	0	2
+Public ALE	0	interface_contact_5a	43	2	1	0	1
+Public ALE	0	interface_contact_5a	43	5	4	0	1
+Public ALE	0	interface_contact_5a	43	6	1	0	1
+Public ALE	0	interface_contact_5a	43	8	0	1	1
+Public ALE	0	interface_contact_5a	43	8	1	0	1
+Public ALE	0	interface_contact_5a	43	13	4	0	1
+Public ALE	0	interface_contact_5a	43	13	5	0	1
+Public ALE	0	interface_contact_5a	43	16	8	0	1
+Public ALE	0	interface_contact_5a	44	3	1	0	1
+Public ALE	0	interface_contact_5a	44	6	3	0	1
+Public ALE	0	interface_contact_5a	44	7	3	0	2
+Public ALE	0	interface_contact_5a	44	11	4	0	1
+Public ALE	0	interface_contact_5a	44	19	8	1	1
+Public ALE	0	interface_contact_5a	44	29	13	0	1
+Public ALE	0	interface_contact_5a	45	0	0	0	2
+Public ALE	0	interface_contact_5a	45	1	1	0	1
+Public ALE	0	interface_contact_5a	45	11	5	0	1
+Public ALE	0	interface_contact_5a	45	13	4	0	1
+Public ALE	0	interface_contact_5a	45	14	9	1	1
+Public ALE	0	interface_contact_5a	45	20	10	0	1
+Public ALE	0	interface_contact_5a	46	0	0	0	2
+Public ALE	0	interface_contact_5a	46	2	1	0	1
+Public ALE	0	interface_contact_5a	46	3	2	1	1
+Public ALE	0	interface_contact_5a	46	4	2	0	1
+Public ALE	0	interface_contact_5a	46	7	2	0	1
+Public ALE	0	interface_contact_5a	46	8	4	0	1
+Public ALE	0	interface_contact_5a	46	11	5	0	1
+Public ALE	0	interface_contact_5a	46	12	6	0	1
+Public ALE	0	interface_contact_5a	47	0	0	0	3
+Public ALE	0	interface_contact_5a	47	12	1	0	1
+Public ALE	0	interface_contact_5a	47	15	6	0	1
+Public ALE	0	interface_contact_5a	47	25	9	0	1
+Public ALE	0	interface_contact_5a	48	0	0	0	3
+Public ALE	0	interface_contact_5a	48	1	0	0	1
+Public ALE	0	interface_contact_5a	48	6	2	0	1
+Public ALE	0	interface_contact_5a	48	9	3	0	1
+Public ALE	0	interface_contact_5a	48	11	3	0	1
+Public ALE	0	interface_contact_5a	48	13	7	1	1
+Public ALE	0	interface_contact_5a	49	0	0	0	1
+Public ALE	0	interface_contact_5a	49	5	1	0	1
+Public ALE	0	interface_contact_5a	49	7	3	0	1
+Public ALE	0	interface_contact_5a	49	37	17	1	1
+Public ALE	0	interface_contact_5a	50	0	0	0	1
+Public ALE	0	interface_contact_5a	50	6	3	1	1
+Public ALE	0	interface_contact_5a	50	32	15	1	1
+Public ALE	0	interface_contact_5a	51	0	0	0	1
+Public ALE	0	interface_contact_5a	51	9	3	0	1
+Public ALE	0	interface_contact_5a	51	12	5	1	1
+Public ALE	0	interface_contact_5a	52	0	0	0	1
+Public ALE	0	interface_contact_5a	52	5	2	0	1
+Public ALE	0	interface_contact_5a	52	9	3	0	1
+Public ALE	0	interface_contact_5a	53	10	4	0	1
+Public ALE	0	interface_contact_5a	53	12	1	1	1
+Public ALE	0	interface_contact_5a	53	15	6	0	1
+Public ALE	0	interface_contact_5a	53	31	12	1	1
+Public ALE	0	interface_contact_5a	54	2	0	0	1
+Public ALE	0	interface_contact_5a	54	3	0	0	1
+Public ALE	0	interface_contact_5a	54	3	2	0	1
+Public ALE	0	interface_contact_5a	54	9	4	0	1
+Public ALE	0	interface_contact_5a	56	0	0	0	1
+Public ALE	0	interface_contact_5a	56	9	2	0	1
+Public ALE	0	interface_contact_5a	57	0	0	0	1
+Public ALE	0	interface_contact_5a	57	3	0	0	1
+Public ALE	0	interface_contact_5a	57	8	3	0	1
+Public ALE	0	interface_contact_5a	57	18	3	0	1
+Public ALE	0	interface_contact_5a	57	34	13	1	1
+Public ALE	0	interface_contact_5a	58	0	0	0	3
+Public ALE	0	interface_contact_5a	58	2	1	1	1
+Public ALE	0	interface_contact_5a	58	7	3	0	1
+Public ALE	0	interface_contact_5a	58	8	1	0	1
+Public ALE	0	interface_contact_5a	58	13	5	0	1
+Public ALE	0	interface_contact_5a	58	16	5	0	1
+Public ALE	0	interface_contact_5a	58	16	6	1	1
+Public ALE	0	interface_contact_5a	58	24	9	1	1
+Public ALE	0	interface_contact_5a	58	27	6	0	1
+Public ALE	0	interface_contact_5a	59	20	9	0	1
+Public ALE	0	interface_contact_5a	60	0	0	0	2
+Public ALE	0	interface_contact_5a	61	0	0	0	2
+Public ALE	0	interface_contact_5a	61	17	7	0	1
+Public ALE	0	interface_contact_5a	61	19	8	0	1
+Public ALE	0	interface_contact_5a	62	15	4	0	1
+Public ALE	0	interface_contact_5a	62	34	8	0	1
+Public ALE	0	interface_contact_5a	62	34	12	1	1
+Public ALE	0	interface_contact_5a	64	39	10	0	1
+Public ALE	0	interface_contact_5a	64	39	13	0	1
+Public ALE	0	interface_contact_5a	64	39	15	0	1
+Public ALE	0	interface_contact_5a	66	0	0	0	6
+Public ALE	0	interface_contact_5a	66	12	6	0	1
+Public ALE	0	interface_contact_5a	66	15	3	0	1
+Public ALE	0	interface_contact_5a	66	15	6	0	1
+Public ALE	0	interface_contact_5a	67	0	0	0	1
+Public ALE	0	interface_contact_5a	69	0	0	0	1
+Public ALE	0	interface_contact_5a	69	21	7	0	1
+Public ALE	0	interface_contact_5a	70	9	2	0	1
+Public ALE	0	interface_contact_5a	70	9	3	0	1
+Public ALE	0	interface_contact_5a	70	21	7	1	1
+Public ALE	0	interface_contact_5a	71	27	9	0	1
+Public ALE	0	interface_contact_5a	72	10	3	1	1
+Public ALE	0	interface_contact_5a	74	0	0	0	1
+Public ALE	0	interface_contact_5a	76	15	2	0	1
+Public ALE	0	interface_contact_5a	83	0	0	0	1
+Public ALE	0	interface_contact_5a	88	0	0	0	1
+Public ALE	0	interface_contact_5a	89	0	0	0	1
+Public ALE	0	interface_contact_5a	90	22	3	1	1
+Public ALE	0	interface_contact_5a	90	31	5	0	1
+Public ALE	0	interface_contact_5a	90	31	9	0	1
+Public ALE	0	interface_contact_5a	90	31	10	0	1
+Public ALE	0	interface_contact_5a	92	0	0	0	1
+Public ALE	0	interface_contact_5a	92	30	7	0	1
+Public ALE	0	interface_contact_5a	123	0	0	0	1
+Public ALE	0	interface_contact_5a	125	0	0	0	1
+Public ALE	0	interface_near_8a	20	0	0	0	12
+Public ALE	0	interface_near_8a	20	2	2	0	1
+Public ALE	0	interface_near_8a	20	3	3	0	1
+Public ALE	0	interface_near_8a	20	3	3	1	1
+Public ALE	0	interface_near_8a	20	4	4	0	2
+Public ALE	0	interface_near_8a	20	4	4	1	1
+Public ALE	0	interface_near_8a	20	5	5	0	5
+Public ALE	0	interface_near_8a	20	6	6	0	1
+Public ALE	0	interface_near_8a	20	7	7	0	2
+Public ALE	0	interface_near_8a	20	7	7	1	1
+Public ALE	0	interface_near_8a	20	8	8	1	1
+Public ALE	0	interface_near_8a	20	9	9	0	2
+Public ALE	0	interface_near_8a	20	9	9	1	1
+Public ALE	0	interface_near_8a	20	10	10	0	2
+Public ALE	0	interface_near_8a	20	10	10	1	1
+Public ALE	0	interface_near_8a	20	11	11	1	2
+Public ALE	0	interface_near_8a	20	15	15	0	1
+Public ALE	0	interface_near_8a	20	17	17	1	1
+Public ALE	0	interface_near_8a	21	0	0	0	6
+Public ALE	0	interface_near_8a	21	1	1	0	1
+Public ALE	0	interface_near_8a	21	4	3	1	1
+Public ALE	0	interface_near_8a	21	4	4	0	1
+Public ALE	0	interface_near_8a	21	5	5	1	2
+Public ALE	0	interface_near_8a	21	6	6	0	1
+Public ALE	0	interface_near_8a	21	7	6	1	1
+Public ALE	0	interface_near_8a	21	8	8	0	1
+Public ALE	0	interface_near_8a	21	9	8	0	1
+Public ALE	0	interface_near_8a	21	10	9	0	1
+Public ALE	0	interface_near_8a	21	11	10	0	1
+Public ALE	0	interface_near_8a	21	11	10	1	1
+Public ALE	0	interface_near_8a	21	14	13	1	2
+Public ALE	0	interface_near_8a	22	0	0	0	12
+Public ALE	0	interface_near_8a	22	2	2	0	5
+Public ALE	0	interface_near_8a	22	3	3	0	1
+Public ALE	0	interface_near_8a	22	5	4	1	1
+Public ALE	0	interface_near_8a	22	6	6	0	1
+Public ALE	0	interface_near_8a	22	7	5	0	1
+Public ALE	0	interface_near_8a	22	7	6	0	2
+Public ALE	0	interface_near_8a	22	7	6	1	1
+Public ALE	0	interface_near_8a	22	7	7	1	2
+Public ALE	0	interface_near_8a	22	9	7	1	1
+Public ALE	0	interface_near_8a	22	11	10	1	1
+Public ALE	0	interface_near_8a	22	13	12	0	1
+Public ALE	0	interface_near_8a	22	14	12	1	1
+Public ALE	0	interface_near_8a	22	14	13	1	1
+Public ALE	0	interface_near_8a	22	17	16	1	1
+Public ALE	0	interface_near_8a	22	18	17	1	1
+Public ALE	0	interface_near_8a	22	19	17	1	2
+Public ALE	0	interface_near_8a	23	0	0	0	6
+Public ALE	0	interface_near_8a	23	3	2	0	1
+Public ALE	0	interface_near_8a	23	3	3	1	1
+Public ALE	0	interface_near_8a	23	4	3	0	1
+Public ALE	0	interface_near_8a	23	6	5	0	3
+Public ALE	0	interface_near_8a	23	7	5	0	1
+Public ALE	0	interface_near_8a	23	7	7	0	1
+Public ALE	0	interface_near_8a	23	8	7	0	2
+Public ALE	0	interface_near_8a	23	9	8	0	1
+Public ALE	0	interface_near_8a	23	10	9	1	1
+Public ALE	0	interface_near_8a	23	18	16	0	1
+Public ALE	0	interface_near_8a	24	0	0	0	4
+Public ALE	0	interface_near_8a	24	1	1	0	1
+Public ALE	0	interface_near_8a	24	4	2	0	1
+Public ALE	0	interface_near_8a	24	4	3	0	1
+Public ALE	0	interface_near_8a	24	4	3	1	1
+Public ALE	0	interface_near_8a	24	5	5	0	1
+Public ALE	0	interface_near_8a	24	7	6	0	1
+Public ALE	0	interface_near_8a	24	8	6	0	1
+Public ALE	0	interface_near_8a	24	9	8	0	1
+Public ALE	0	interface_near_8a	24	10	6	0	1
+Public ALE	0	interface_near_8a	24	10	8	0	1
+Public ALE	0	interface_near_8a	24	12	12	1	1
+Public ALE	0	interface_near_8a	24	14	12	1	1
+Public ALE	0	interface_near_8a	24	16	14	0	1
+Public ALE	0	interface_near_8a	24	20	18	1	1
+Public ALE	0	interface_near_8a	24	22	18	1	1
+Public ALE	0	interface_near_8a	25	0	0	0	4
+Public ALE	0	interface_near_8a	25	2	1	0	3
+Public ALE	0	interface_near_8a	25	2	2	0	2
+Public ALE	0	interface_near_8a	25	2	2	1	1
+Public ALE	0	interface_near_8a	25	4	2	0	1
+Public ALE	0	interface_near_8a	25	5	3	0	1
+Public ALE	0	interface_near_8a	25	5	4	0	2
+Public ALE	0	interface_near_8a	25	5	5	0	2
+Public ALE	0	interface_near_8a	25	5	5	1	1
+Public ALE	0	interface_near_8a	25	7	4	0	1
+Public ALE	0	interface_near_8a	25	10	9	0	1
+Public ALE	0	interface_near_8a	25	11	10	0	1
+Public ALE	0	interface_near_8a	25	12	8	0	1
+Public ALE	0	interface_near_8a	25	12	9	0	2
+Public ALE	0	interface_near_8a	25	14	10	1	1
+Public ALE	0	interface_near_8a	25	16	13	1	1
+Public ALE	0	interface_near_8a	25	20	16	1	1
+Public ALE	0	interface_near_8a	25	25	20	1	1
+Public ALE	0	interface_near_8a	26	0	0	0	7
+Public ALE	0	interface_near_8a	26	1	1	1	1
+Public ALE	0	interface_near_8a	26	5	3	0	1
+Public ALE	0	interface_near_8a	26	9	6	1	1
+Public ALE	0	interface_near_8a	26	9	9	0	1
+Public ALE	0	interface_near_8a	26	10	6	0	1
+Public ALE	0	interface_near_8a	26	10	8	1	1
+Public ALE	0	interface_near_8a	26	13	11	0	1
+Public ALE	0	interface_near_8a	26	16	13	1	1
+Public ALE	0	interface_near_8a	26	16	15	0	1
+Public ALE	0	interface_near_8a	26	19	14	1	2
+Public ALE	0	interface_near_8a	26	19	15	0	1
+Public ALE	0	interface_near_8a	26	21	17	1	1
+Public ALE	0	interface_near_8a	27	0	0	0	5
+Public ALE	0	interface_near_8a	27	3	2	0	1
+Public ALE	0	interface_near_8a	27	3	3	0	2
+Public ALE	0	interface_near_8a	27	6	5	0	1
+Public ALE	0	interface_near_8a	27	6	6	0	1
+Public ALE	0	interface_near_8a	27	7	6	0	1
+Public ALE	0	interface_near_8a	27	9	6	1	1
+Public ALE	0	interface_near_8a	27	10	7	0	1
+Public ALE	0	interface_near_8a	27	12	8	0	1
+Public ALE	0	interface_near_8a	27	12	8	1	1
+Public ALE	0	interface_near_8a	27	15	10	0	1
+Public ALE	0	interface_near_8a	27	15	11	0	1
+Public ALE	0	interface_near_8a	27	16	11	0	1
+Public ALE	0	interface_near_8a	27	24	18	1	1
+Public ALE	0	interface_near_8a	28	0	0	0	3
+Public ALE	0	interface_near_8a	28	2	2	1	1
+Public ALE	0	interface_near_8a	28	3	2	0	2
+Public ALE	0	interface_near_8a	28	4	3	0	1
+Public ALE	0	interface_near_8a	28	5	2	0	1
+Public ALE	0	interface_near_8a	28	11	7	1	1
+Public ALE	0	interface_near_8a	28	11	9	1	1
+Public ALE	0	interface_near_8a	28	13	11	1	1
+Public ALE	0	interface_near_8a	28	14	10	1	2
+Public ALE	0	interface_near_8a	28	14	11	1	1
+Public ALE	0	interface_near_8a	28	15	11	0	1
+Public ALE	0	interface_near_8a	28	21	13	0	1
+Public ALE	0	interface_near_8a	28	25	17	1	1
+Public ALE	0	interface_near_8a	29	0	0	0	7
+Public ALE	0	interface_near_8a	29	4	3	0	1
+Public ALE	0	interface_near_8a	29	6	3	0	1
+Public ALE	0	interface_near_8a	29	8	5	0	1
+Public ALE	0	interface_near_8a	29	8	6	0	1
+Public ALE	0	interface_near_8a	29	12	10	1	1
+Public ALE	0	interface_near_8a	29	26	18	1	1
+Public ALE	0	interface_near_8a	30	0	0	0	4
+Public ALE	0	interface_near_8a	30	2	1	0	1
+Public ALE	0	interface_near_8a	30	4	2	0	1
+Public ALE	0	interface_near_8a	30	7	4	0	1
+Public ALE	0	interface_near_8a	30	9	5	0	1
+Public ALE	0	interface_near_8a	30	9	6	1	1
+Public ALE	0	interface_near_8a	31	0	0	0	2
+Public ALE	0	interface_near_8a	31	5	4	1	1
+Public ALE	0	interface_near_8a	31	6	5	1	1
+Public ALE	0	interface_near_8a	31	7	2	1	1
+Public ALE	0	interface_near_8a	31	9	5	1	1
+Public ALE	0	interface_near_8a	31	10	6	0	1
+Public ALE	0	interface_near_8a	31	22	12	1	1
+Public ALE	0	interface_near_8a	32	0	0	0	3
+Public ALE	0	interface_near_8a	32	1	0	0	1
+Public ALE	0	interface_near_8a	32	2	0	0	1
+Public ALE	0	interface_near_8a	32	4	3	0	1
+Public ALE	0	interface_near_8a	32	5	3	1	2
+Public ALE	0	interface_near_8a	32	5	4	1	1
+Public ALE	0	interface_near_8a	32	7	5	1	1
+Public ALE	0	interface_near_8a	32	8	5	1	2
+Public ALE	0	interface_near_8a	32	8	6	1	1
+Public ALE	0	interface_near_8a	32	18	11	1	1
+Public ALE	0	interface_near_8a	32	18	13	0	1
+Public ALE	0	interface_near_8a	32	18	14	0	1
+Public ALE	0	interface_near_8a	32	28	18	1	1
+Public ALE	0	interface_near_8a	33	0	0	0	1
+Public ALE	0	interface_near_8a	33	4	3	0	1
+Public ALE	0	interface_near_8a	33	7	2	0	1
+Public ALE	0	interface_near_8a	33	7	4	0	1
+Public ALE	0	interface_near_8a	33	11	9	0	1
+Public ALE	0	interface_near_8a	33	14	8	0	1
+Public ALE	0	interface_near_8a	33	14	9	0	1
+Public ALE	0	interface_near_8a	33	15	10	1	1
+Public ALE	0	interface_near_8a	33	23	12	0	1
+Public ALE	0	interface_near_8a	33	26	15	1	1
+Public ALE	0	interface_near_8a	34	0	0	0	5
+Public ALE	0	interface_near_8a	34	3	2	0	1
+Public ALE	0	interface_near_8a	34	9	6	0	1
+Public ALE	0	interface_near_8a	34	10	5	0	1
+Public ALE	0	interface_near_8a	34	10	9	0	1
+Public ALE	0	interface_near_8a	34	13	10	0	1
+Public ALE	0	interface_near_8a	34	14	9	0	1
+Public ALE	0	interface_near_8a	34	19	9	0	1
+Public ALE	0	interface_near_8a	34	24	15	1	1
+Public ALE	0	interface_near_8a	34	30	18	1	1
+Public ALE	0	interface_near_8a	35	0	0	0	4
+Public ALE	0	interface_near_8a	35	4	1	1	1
+Public ALE	0	interface_near_8a	35	8	3	0	1
+Public ALE	0	interface_near_8a	35	8	6	1	1
+Public ALE	0	interface_near_8a	35	12	7	0	1
+Public ALE	0	interface_near_8a	35	13	7	0	1
+Public ALE	0	interface_near_8a	35	13	7	1	1
+Public ALE	0	interface_near_8a	35	16	8	0	1
+Public ALE	0	interface_near_8a	35	22	13	0	1
+Public ALE	0	interface_near_8a	36	0	0	0	6
+Public ALE	0	interface_near_8a	36	8	4	0	1
+Public ALE	0	interface_near_8a	36	12	8	0	1
+Public ALE	0	interface_near_8a	36	18	10	1	1
+Public ALE	0	interface_near_8a	36	23	11	0	1
+Public ALE	0	interface_near_8a	37	0	0	0	1
+Public ALE	0	interface_near_8a	37	7	3	1	1
+Public ALE	0	interface_near_8a	37	10	5	0	1
+Public ALE	0	interface_near_8a	37	14	8	0	1
+Public ALE	0	interface_near_8a	37	15	7	0	1
+Public ALE	0	interface_near_8a	37	18	11	0	1
+Public ALE	0	interface_near_8a	37	20	9	1	1
+Public ALE	0	interface_near_8a	37	20	10	1	1
+Public ALE	0	interface_near_8a	37	24	12	1	1
+Public ALE	0	interface_near_8a	37	26	12	0	1
+Public ALE	0	interface_near_8a	38	0	0	0	1
+Public ALE	0	interface_near_8a	38	6	4	0	1
+Public ALE	0	interface_near_8a	38	10	6	1	1
+Public ALE	0	interface_near_8a	38	10	7	1	1
+Public ALE	0	interface_near_8a	38	17	11	1	1
+Public ALE	0	interface_near_8a	38	18	7	0	1
+Public ALE	0	interface_near_8a	38	19	10	0	1
+Public ALE	0	interface_near_8a	38	25	16	1	1
+Public ALE	0	interface_near_8a	39	0	0	0	2
+Public ALE	0	interface_near_8a	39	4	1	1	1
+Public ALE	0	interface_near_8a	39	13	7	1	1
+Public ALE	0	interface_near_8a	39	16	7	1	1
+Public ALE	0	interface_near_8a	39	21	10	1	1
+Public ALE	0	interface_near_8a	39	25	14	1	1
+Public ALE	0	interface_near_8a	40	0	0	0	2
+Public ALE	0	interface_near_8a	40	2	2	0	1
+Public ALE	0	interface_near_8a	40	4	1	0	1
+Public ALE	0	interface_near_8a	40	7	3	0	1
+Public ALE	0	interface_near_8a	40	8	6	0	1
+Public ALE	0	interface_near_8a	40	9	4	1	1
+Public ALE	0	interface_near_8a	40	11	5	0	1
+Public ALE	0	interface_near_8a	40	20	10	1	1
+Public ALE	0	interface_near_8a	40	21	9	0	1
+Public ALE	0	interface_near_8a	40	28	16	1	1
+Public ALE	0	interface_near_8a	41	5	3	0	1
+Public ALE	0	interface_near_8a	41	6	1	1	1
+Public ALE	0	interface_near_8a	41	8	5	0	1
+Public ALE	0	interface_near_8a	41	10	3	0	1
+Public ALE	0	interface_near_8a	41	10	4	0	1
+Public ALE	0	interface_near_8a	41	11	4	0	1
+Public ALE	0	interface_near_8a	41	14	5	0	1
+Public ALE	0	interface_near_8a	41	14	7	0	1
+Public ALE	0	interface_near_8a	41	21	9	1	1
+Public ALE	0	interface_near_8a	41	40	19	1	1
+Public ALE	0	interface_near_8a	42	0	0	0	2
+Public ALE	0	interface_near_8a	42	11	6	0	1
+Public ALE	0	interface_near_8a	42	41	20	1	1
+Public ALE	0	interface_near_8a	43	0	0	0	2
+Public ALE	0	interface_near_8a	43	8	5	0	1
+Public ALE	0	interface_near_8a	43	11	3	0	1
+Public ALE	0	interface_near_8a	43	12	1	1	1
+Public ALE	0	interface_near_8a	43	13	8	0	1
+Public ALE	0	interface_near_8a	43	17	6	0	1
+Public ALE	0	interface_near_8a	43	17	6	1	1
+Public ALE	0	interface_near_8a	43	17	8	0	1
+Public ALE	0	interface_near_8a	43	27	12	0	1
+Public ALE	0	interface_near_8a	44	5	2	1	1
+Public ALE	0	interface_near_8a	44	8	3	0	1
+Public ALE	0	interface_near_8a	44	10	5	1	1
+Public ALE	0	interface_near_8a	44	11	4	0	1
+Public ALE	0	interface_near_8a	44	17	7	1	1
+Public ALE	0	interface_near_8a	44	34	15	1	1
+Public ALE	0	interface_near_8a	44	36	14	1	1
+Public ALE	0	interface_near_8a	45	0	0	0	2
+Public ALE	0	interface_near_8a	45	7	4	0	1
+Public ALE	0	interface_near_8a	45	17	8	1	1
+Public ALE	0	interface_near_8a	45	20	9	0	1
+Public ALE	0	interface_near_8a	45	24	15	1	1
+Public ALE	0	interface_near_8a	45	27	14	0	1
+Public ALE	0	interface_near_8a	46	0	0	0	2
+Public ALE	0	interface_near_8a	46	4	2	0	1
+Public ALE	0	interface_near_8a	46	6	3	0	1
+Public ALE	0	interface_near_8a	46	9	5	1	1
+Public ALE	0	interface_near_8a	46	18	6	1	1
+Public ALE	0	interface_near_8a	46	18	13	0	1
+Public ALE	0	interface_near_8a	46	19	8	0	1
+Public ALE	0	interface_near_8a	46	20	11	0	1
+Public ALE	0	interface_near_8a	47	0	0	0	3
+Public ALE	0	interface_near_8a	47	25	9	0	1
+Public ALE	0	interface_near_8a	47	26	8	1	1
+Public ALE	0	interface_near_8a	47	37	14	0	1
+Public ALE	0	interface_near_8a	48	0	0	0	2
+Public ALE	0	interface_near_8a	48	5	1	0	1
+Public ALE	0	interface_near_8a	48	6	2	0	1
+Public ALE	0	interface_near_8a	48	10	3	0	1
+Public ALE	0	interface_near_8a	48	13	4	1	1
+Public ALE	0	interface_near_8a	48	16	5	0	1
+Public ALE	0	interface_near_8a	48	28	12	1	1
+Public ALE	0	interface_near_8a	49	0	0	0	1
+Public ALE	0	interface_near_8a	49	18	7	0	1
+Public ALE	0	interface_near_8a	49	23	10	0	1
+Public ALE	0	interface_near_8a	49	49	20	1	1
+Public ALE	0	interface_near_8a	50	0	0	0	1
+Public ALE	0	interface_near_8a	50	21	10	1	1
+Public ALE	0	interface_near_8a	50	38	18	1	1
+Public ALE	0	interface_near_8a	51	0	0	0	1
+Public ALE	0	interface_near_8a	51	14	5	1	1
+Public ALE	0	interface_near_8a	51	26	11	1	1
+Public ALE	0	interface_near_8a	52	0	0	0	1
+Public ALE	0	interface_near_8a	52	8	2	1	1
+Public ALE	0	interface_near_8a	52	15	6	0	1
+Public ALE	0	interface_near_8a	53	11	5	0	1
+Public ALE	0	interface_near_8a	53	24	8	1	1
+Public ALE	0	interface_near_8a	53	26	8	1	1
+Public ALE	0	interface_near_8a	53	42	16	1	1
+Public ALE	0	interface_near_8a	54	7	2	0	1
+Public ALE	0	interface_near_8a	54	11	4	0	1
+Public ALE	0	interface_near_8a	54	11	5	0	1
+Public ALE	0	interface_near_8a	54	19	8	0	1
+Public ALE	0	interface_near_8a	56	2	0	0	1
+Public ALE	0	interface_near_8a	56	21	7	0	1
+Public ALE	0	interface_near_8a	57	0	0	0	1
+Public ALE	0	interface_near_8a	57	12	3	0	1
+Public ALE	0	interface_near_8a	57	20	6	0	1
+Public ALE	0	interface_near_8a	57	26	5	0	1
+Public ALE	0	interface_near_8a	57	50	18	1	1
+Public ALE	0	interface_near_8a	58	0	0	0	3
+Public ALE	0	interface_near_8a	58	7	2	1	1
+Public ALE	0	interface_near_8a	58	11	1	0	1
+Public ALE	0	interface_near_8a	58	13	4	0	1
+Public ALE	0	interface_near_8a	58	20	6	0	1
+Public ALE	0	interface_near_8a	58	26	5	0	1
+Public ALE	0	interface_near_8a	58	26	12	1	1
+Public ALE	0	interface_near_8a	58	41	15	1	1
+Public ALE	0	interface_near_8a	58	43	12	1	1
+Public ALE	0	interface_near_8a	59	30	12	0	1
+Public ALE	0	interface_near_8a	60	0	0	0	1
+Public ALE	0	interface_near_8a	60	2	1	0	1
+Public ALE	0	interface_near_8a	61	0	0	0	2
+Public ALE	0	interface_near_8a	61	28	10	0	1
+Public ALE	0	interface_near_8a	61	39	16	0	1
+Public ALE	0	interface_near_8a	62	28	8	1	1
+Public ALE	0	interface_near_8a	62	48	15	0	1
+Public ALE	0	interface_near_8a	62	48	17	1	1
+Public ALE	0	interface_near_8a	64	59	18	1	2
+Public ALE	0	interface_near_8a	64	59	19	0	1
+Public ALE	0	interface_near_8a	66	0	0	0	6
+Public ALE	0	interface_near_8a	66	21	8	0	1
+Public ALE	0	interface_near_8a	66	27	8	0	1
+Public ALE	0	interface_near_8a	66	27	10	1	1
+Public ALE	0	interface_near_8a	67	0	0	0	1
+Public ALE	0	interface_near_8a	69	0	0	0	1
+Public ALE	0	interface_near_8a	69	31	8	0	1
+Public ALE	0	interface_near_8a	70	20	4	0	1
+Public ALE	0	interface_near_8a	70	20	8	0	1
+Public ALE	0	interface_near_8a	70	40	12	1	1
+Public ALE	0	interface_near_8a	71	43	12	0	1
+Public ALE	0	interface_near_8a	72	15	5	1	1
+Public ALE	0	interface_near_8a	74	0	0	0	1
+Public ALE	0	interface_near_8a	76	27	5	0	1
+Public ALE	0	interface_near_8a	83	0	0	0	1
+Public ALE	0	interface_near_8a	88	0	0	0	1
+Public ALE	0	interface_near_8a	89	0	0	0	1
+Public ALE	0	interface_near_8a	90	44	8	1	1
+Public ALE	0	interface_near_8a	90	48	10	0	1
+Public ALE	0	interface_near_8a	90	48	11	0	1
+Public ALE	0	interface_near_8a	90	48	13	0	1
+Public ALE	0	interface_near_8a	92	2	0	0	1
+Public ALE	0	interface_near_8a	92	54	11	1	1
+Public ALE	0	interface_near_8a	123	0	0	0	1
+Public ALE	0	interface_near_8a	125	0	0	0	1
+Public ALE	0	metal_adjacent_interface_10a	20	0	0	0	35
+Public ALE	0	metal_adjacent_interface_10a	20	1	1	0	3
+Public ALE	0	metal_adjacent_interface_10a	21	0	0	0	17
+Public ALE	0	metal_adjacent_interface_10a	21	1	1	0	1
+Public ALE	0	metal_adjacent_interface_10a	21	2	1	0	1
+Public ALE	0	metal_adjacent_interface_10a	21	2	2	0	1
+Public ALE	0	metal_adjacent_interface_10a	22	0	0	0	33
+Public ALE	0	metal_adjacent_interface_10a	22	0	0	1	1
+Public ALE	0	metal_adjacent_interface_10a	22	2	2	0	1
+Public ALE	0	metal_adjacent_interface_10a	23	0	0	0	18
+Public ALE	0	metal_adjacent_interface_10a	23	1	1	0	1
+Public ALE	0	metal_adjacent_interface_10a	24	0	0	0	17
+Public ALE	0	metal_adjacent_interface_10a	24	1	1	0	1
+Public ALE	0	metal_adjacent_interface_10a	24	6	5	0	1
+Public ALE	0	metal_adjacent_interface_10a	25	0	0	0	26
+Public ALE	0	metal_adjacent_interface_10a	25	16	13	0	1
+Public ALE	0	metal_adjacent_interface_10a	26	0	0	0	15
+Public ALE	0	metal_adjacent_interface_10a	26	0	0	1	1
+Public ALE	0	metal_adjacent_interface_10a	26	2	2	0	1
+Public ALE	0	metal_adjacent_interface_10a	26	3	3	0	1
+Public ALE	0	metal_adjacent_interface_10a	26	4	3	1	1
+Public ALE	0	metal_adjacent_interface_10a	26	5	3	0	1
+Public ALE	0	metal_adjacent_interface_10a	27	0	0	0	19
+Public ALE	0	metal_adjacent_interface_10a	28	0	0	0	10
+Public ALE	0	metal_adjacent_interface_10a	28	1	0	0	1
+Public ALE	0	metal_adjacent_interface_10a	28	1	1	0	3
+Public ALE	0	metal_adjacent_interface_10a	28	1	1	1	1
+Public ALE	0	metal_adjacent_interface_10a	28	3	2	0	1
+Public ALE	0	metal_adjacent_interface_10a	28	3	3	0	1
+Public ALE	0	metal_adjacent_interface_10a	29	0	0	0	11
+Public ALE	0	metal_adjacent_interface_10a	29	1	1	0	1
+Public ALE	0	metal_adjacent_interface_10a	29	2	1	0	1
+Public ALE	0	metal_adjacent_interface_10a	30	0	0	0	7
+Public ALE	0	metal_adjacent_interface_10a	30	1	1	1	1
+Public ALE	0	metal_adjacent_interface_10a	30	2	2	0	1
+Public ALE	0	metal_adjacent_interface_10a	31	0	0	0	6
+Public ALE	0	metal_adjacent_interface_10a	31	0	0	1	1
+Public ALE	0	metal_adjacent_interface_10a	31	2	1	0	1
+Public ALE	0	metal_adjacent_interface_10a	32	0	0	0	13
+Public ALE	0	metal_adjacent_interface_10a	32	1	1	0	1
+Public ALE	0	metal_adjacent_interface_10a	32	3	2	0	1
+Public ALE	0	metal_adjacent_interface_10a	32	3	2	1	1
+Public ALE	0	metal_adjacent_interface_10a	32	3	3	0	1
+Public ALE	0	metal_adjacent_interface_10a	33	0	0	0	8
+Public ALE	0	metal_adjacent_interface_10a	33	2	2	1	1
+Public ALE	0	metal_adjacent_interface_10a	33	3	2	0	1
+Public ALE	0	metal_adjacent_interface_10a	34	0	0	0	13
+Public ALE	0	metal_adjacent_interface_10a	34	2	1	0	1
+Public ALE	0	metal_adjacent_interface_10a	35	0	0	0	12
+Public ALE	0	metal_adjacent_interface_10a	36	0	0	0	9
+Public ALE	0	metal_adjacent_interface_10a	36	4	1	0	1
+Public ALE	0	metal_adjacent_interface_10a	37	0	0	0	6
+Public ALE	0	metal_adjacent_interface_10a	37	1	0	0	2
+Public ALE	0	metal_adjacent_interface_10a	37	5	3	0	1
+Public ALE	0	metal_adjacent_interface_10a	37	9	5	0	1
+Public ALE	0	metal_adjacent_interface_10a	38	0	0	0	7
+Public ALE	0	metal_adjacent_interface_10a	38	3	2	1	1
+Public ALE	0	metal_adjacent_interface_10a	39	0	0	0	5
+Public ALE	0	metal_adjacent_interface_10a	39	2	1	0	1
+Public ALE	0	metal_adjacent_interface_10a	39	3	2	0	1
+Public ALE	0	metal_adjacent_interface_10a	40	0	0	0	9
+Public ALE	0	metal_adjacent_interface_10a	40	1	1	0	1
+Public ALE	0	metal_adjacent_interface_10a	40	2	1	0	1
+Public ALE	0	metal_adjacent_interface_10a	41	0	0	0	8
+Public ALE	0	metal_adjacent_interface_10a	41	3	0	0	1
+Public ALE	0	metal_adjacent_interface_10a	41	3	1	0	1
+Public ALE	0	metal_adjacent_interface_10a	42	0	0	0	3
+Public ALE	0	metal_adjacent_interface_10a	42	1	1	0	1
+Public ALE	0	metal_adjacent_interface_10a	43	0	0	0	8
+Public ALE	0	metal_adjacent_interface_10a	43	4	2	0	2
+Public ALE	0	metal_adjacent_interface_10a	44	0	0	0	3
+Public ALE	0	metal_adjacent_interface_10a	44	1	0	0	1
+Public ALE	0	metal_adjacent_interface_10a	44	1	1	0	1
+Public ALE	0	metal_adjacent_interface_10a	44	2	2	0	1
+Public ALE	0	metal_adjacent_interface_10a	44	3	1	0	1
+Public ALE	0	metal_adjacent_interface_10a	45	0	0	0	4
+Public ALE	0	metal_adjacent_interface_10a	45	1	1	0	2
+Public ALE	0	metal_adjacent_interface_10a	45	6	6	1	1
+Public ALE	0	metal_adjacent_interface_10a	46	0	0	0	7
+Public ALE	0	metal_adjacent_interface_10a	46	1	0	0	2
+Public ALE	0	metal_adjacent_interface_10a	47	0	0	0	6
+Public ALE	0	metal_adjacent_interface_10a	48	0	0	0	8
+Public ALE	0	metal_adjacent_interface_10a	49	0	0	0	3
+Public ALE	0	metal_adjacent_interface_10a	49	16	5	0	1
+Public ALE	0	metal_adjacent_interface_10a	50	0	0	0	3
+Public ALE	0	metal_adjacent_interface_10a	51	0	0	0	3
+Public ALE	0	metal_adjacent_interface_10a	52	0	0	0	3
+Public ALE	0	metal_adjacent_interface_10a	53	0	0	0	4
+Public ALE	0	metal_adjacent_interface_10a	54	0	0	0	2
+Public ALE	0	metal_adjacent_interface_10a	54	1	0	0	1
+Public ALE	0	metal_adjacent_interface_10a	54	1	1	0	1
+Public ALE	0	metal_adjacent_interface_10a	56	0	0	0	2
+Public ALE	0	metal_adjacent_interface_10a	57	0	0	0	4
+Public ALE	0	metal_adjacent_interface_10a	57	2	0	0	1
+Public ALE	0	metal_adjacent_interface_10a	58	0	0	0	9
+Public ALE	0	metal_adjacent_interface_10a	58	4	0	0	1
+Public ALE	0	metal_adjacent_interface_10a	58	17	4	1	1
+Public ALE	0	metal_adjacent_interface_10a	59	5	1	0	1
+Public ALE	0	metal_adjacent_interface_10a	60	0	0	0	2
+Public ALE	0	metal_adjacent_interface_10a	61	0	0	0	4
+Public ALE	0	metal_adjacent_interface_10a	62	0	0	0	3
+Public ALE	0	metal_adjacent_interface_10a	64	0	0	0	3
+Public ALE	0	metal_adjacent_interface_10a	66	0	0	0	9
+Public ALE	0	metal_adjacent_interface_10a	67	0	0	0	1
+Public ALE	0	metal_adjacent_interface_10a	69	0	0	0	2
+Public ALE	0	metal_adjacent_interface_10a	70	0	0	0	3
+Public ALE	0	metal_adjacent_interface_10a	71	3	0	0	1
+Public ALE	0	metal_adjacent_interface_10a	72	0	0	0	1
+Public ALE	0	metal_adjacent_interface_10a	74	0	0	0	1
+Public ALE	0	metal_adjacent_interface_10a	76	0	0	0	1
+Public ALE	0	metal_adjacent_interface_10a	83	0	0	0	1
+Public ALE	0	metal_adjacent_interface_10a	88	0	0	0	1
+Public ALE	0	metal_adjacent_interface_10a	89	0	0	0	1
+Public ALE	0	metal_adjacent_interface_10a	90	0	0	0	4
+Public ALE	0	metal_adjacent_interface_10a	92	0	0	0	1
+Public ALE	0	metal_adjacent_interface_10a	92	12	3	0	1
+Public ALE	0	metal_adjacent_interface_10a	123	0	0	0	1
+Public ALE	0	metal_adjacent_interface_10a	125	0	0	0	1
+Public ALE	0	metal_adjacent_interface_8a	20	0	0	0	36
+Public ALE	0	metal_adjacent_interface_8a	20	1	1	0	2
+Public ALE	0	metal_adjacent_interface_8a	21	0	0	0	18
+Public ALE	0	metal_adjacent_interface_8a	21	1	0	0	1
+Public ALE	0	metal_adjacent_interface_8a	21	1	1	0	1
+Public ALE	0	metal_adjacent_interface_8a	22	0	0	0	34
+Public ALE	0	metal_adjacent_interface_8a	22	2	2	0	1
+Public ALE	0	metal_adjacent_interface_8a	23	0	0	0	18
+Public ALE	0	metal_adjacent_interface_8a	23	1	1	0	1
+Public ALE	0	metal_adjacent_interface_8a	24	0	0	0	17
+Public ALE	0	metal_adjacent_interface_8a	24	1	1	0	1
+Public ALE	0	metal_adjacent_interface_8a	24	3	2	0	1
+Public ALE	0	metal_adjacent_interface_8a	25	0	0	0	26
+Public ALE	0	metal_adjacent_interface_8a	25	11	8	0	1
+Public ALE	0	metal_adjacent_interface_8a	26	0	0	0	16
+Public ALE	0	metal_adjacent_interface_8a	26	2	1	0	1
+Public ALE	0	metal_adjacent_interface_8a	26	2	2	0	1
+Public ALE	0	metal_adjacent_interface_8a	26	3	3	0	1
+Public ALE	0	metal_adjacent_interface_8a	26	3	3	1	1
+Public ALE	0	metal_adjacent_interface_8a	27	0	0	0	19
+Public ALE	0	metal_adjacent_interface_8a	28	0	0	0	13
+Public ALE	0	metal_adjacent_interface_8a	28	0	0	1	1
+Public ALE	0	metal_adjacent_interface_8a	28	1	0	0	1
+Public ALE	0	metal_adjacent_interface_8a	28	2	2	0	2
+Public ALE	0	metal_adjacent_interface_8a	29	0	0	0	12
+Public ALE	0	metal_adjacent_interface_8a	29	2	1	0	1
+Public ALE	0	metal_adjacent_interface_8a	30	0	0	0	8
+Public ALE	0	metal_adjacent_interface_8a	30	2	2	0	1
+Public ALE	0	metal_adjacent_interface_8a	31	0	0	0	8
+Public ALE	0	metal_adjacent_interface_8a	32	0	0	0	14
+Public ALE	0	metal_adjacent_interface_8a	32	2	1	0	1
+Public ALE	0	metal_adjacent_interface_8a	32	2	2	0	2
+Public ALE	0	metal_adjacent_interface_8a	33	0	0	0	8
+Public ALE	0	metal_adjacent_interface_8a	33	1	1	1	1
+Public ALE	0	metal_adjacent_interface_8a	33	2	2	0	1
+Public ALE	0	metal_adjacent_interface_8a	34	0	0	0	13
+Public ALE	0	metal_adjacent_interface_8a	34	1	0	0	1
+Public ALE	0	metal_adjacent_interface_8a	35	0	0	0	12
+Public ALE	0	metal_adjacent_interface_8a	36	0	0	0	9
+Public ALE	0	metal_adjacent_interface_8a	36	4	1	0	1
+Public ALE	0	metal_adjacent_interface_8a	37	0	0	0	6
+Public ALE	0	metal_adjacent_interface_8a	37	1	0	0	2
+Public ALE	0	metal_adjacent_interface_8a	37	2	0	0	1
+Public ALE	0	metal_adjacent_interface_8a	37	5	2	0	1
+Public ALE	0	metal_adjacent_interface_8a	38	0	0	0	8
+Public ALE	0	metal_adjacent_interface_8a	39	0	0	0	5
+Public ALE	0	metal_adjacent_interface_8a	39	2	1	0	2
+Public ALE	0	metal_adjacent_interface_8a	40	0	0	0	10
+Public ALE	0	metal_adjacent_interface_8a	40	1	1	0	1
+Public ALE	0	metal_adjacent_interface_8a	41	0	0	0	8
+Public ALE	0	metal_adjacent_interface_8a	41	2	0	0	1
+Public ALE	0	metal_adjacent_interface_8a	41	2	1	0	1
+Public ALE	0	metal_adjacent_interface_8a	42	0	0	0	3
+Public ALE	0	metal_adjacent_interface_8a	42	1	1	0	1
+Public ALE	0	metal_adjacent_interface_8a	43	0	0	0	8
+Public ALE	0	metal_adjacent_interface_8a	43	4	2	0	2
+Public ALE	0	metal_adjacent_interface_8a	44	0	0	0	4
+Public ALE	0	metal_adjacent_interface_8a	44	1	0	0	2
+Public ALE	0	metal_adjacent_interface_8a	44	1	1	0	1
+Public ALE	0	metal_adjacent_interface_8a	45	0	0	0	5
+Public ALE	0	metal_adjacent_interface_8a	45	1	1	0	1
+Public ALE	0	metal_adjacent_interface_8a	45	3	3	1	1
+Public ALE	0	metal_adjacent_interface_8a	46	0	0	0	8
+Public ALE	0	metal_adjacent_interface_8a	46	1	0	0	1
+Public ALE	0	metal_adjacent_interface_8a	47	0	0	0	6
+Public ALE	0	metal_adjacent_interface_8a	48	0	0	0	8
+Public ALE	0	metal_adjacent_interface_8a	49	0	0	0	3
+Public ALE	0	metal_adjacent_interface_8a	49	11	3	0	1
+Public ALE	0	metal_adjacent_interface_8a	50	0	0	0	3
+Public ALE	0	metal_adjacent_interface_8a	51	0	0	0	3
+Public ALE	0	metal_adjacent_interface_8a	52	0	0	0	3
+Public ALE	0	metal_adjacent_interface_8a	53	0	0	0	4
+Public ALE	0	metal_adjacent_interface_8a	54	0	0	0	4
+Public ALE	0	metal_adjacent_interface_8a	56	0	0	0	2
+Public ALE	0	metal_adjacent_interface_8a	57	0	0	0	4
+Public ALE	0	metal_adjacent_interface_8a	57	1	0	0	1
+Public ALE	0	metal_adjacent_interface_8a	58	0	0	0	9
+Public ALE	0	metal_adjacent_interface_8a	58	4	0	0	1
+Public ALE	0	metal_adjacent_interface_8a	58	13	4	1	1
+Public ALE	0	metal_adjacent_interface_8a	59	3	1	0	1
+Public ALE	0	metal_adjacent_interface_8a	60	0	0	0	2
+Public ALE	0	metal_adjacent_interface_8a	61	0	0	0	4
+Public ALE	0	metal_adjacent_interface_8a	62	0	0	0	3
+Public ALE	0	metal_adjacent_interface_8a	64	0	0	0	3
+Public ALE	0	metal_adjacent_interface_8a	66	0	0	0	9
+Public ALE	0	metal_adjacent_interface_8a	67	0	0	0	1
+Public ALE	0	metal_adjacent_interface_8a	69	0	0	0	2
+Public ALE	0	metal_adjacent_interface_8a	70	0	0	0	3
+Public ALE	0	metal_adjacent_interface_8a	71	2	0	0	1
+Public ALE	0	metal_adjacent_interface_8a	72	0	0	0	1
+Public ALE	0	metal_adjacent_interface_8a	74	0	0	0	1
+Public ALE	0	metal_adjacent_interface_8a	76	0	0	0	1
+Public ALE	0	metal_adjacent_interface_8a	83	0	0	0	1
+Public ALE	0	metal_adjacent_interface_8a	88	0	0	0	1
+Public ALE	0	metal_adjacent_interface_8a	89	0	0	0	1
+Public ALE	0	metal_adjacent_interface_8a	90	0	0	0	4
+Public ALE	0	metal_adjacent_interface_8a	92	0	0	0	1
+Public ALE	0	metal_adjacent_interface_8a	92	8	3	0	1
+Public ALE	0	metal_adjacent_interface_8a	123	0	0	0	1
+Public ALE	0	metal_adjacent_interface_8a	125	0	0	0	1
+Public ALE	0	transition_metal_near_8a	20	0	0	0	29
+Public ALE	0	transition_metal_near_8a	20	1	1	0	4
+Public ALE	0	transition_metal_near_8a	20	2	2	0	2
+Public ALE	0	transition_metal_near_8a	20	4	4	0	1
+Public ALE	0	transition_metal_near_8a	20	5	5	1	1
+Public ALE	0	transition_metal_near_8a	20	8	8	1	1
+Public ALE	0	transition_metal_near_8a	21	0	0	0	12
+Public ALE	0	transition_metal_near_8a	21	1	1	0	1
+Public ALE	0	transition_metal_near_8a	21	1	1	1	1
+Public ALE	0	transition_metal_near_8a	21	2	2	0	3
+Public ALE	0	transition_metal_near_8a	21	3	2	0	1
+Public ALE	0	transition_metal_near_8a	21	4	4	0	1
+Public ALE	0	transition_metal_near_8a	21	6	5	0	1
+Public ALE	0	transition_metal_near_8a	22	0	0	0	26
+Public ALE	0	transition_metal_near_8a	22	1	1	0	2
+Public ALE	0	transition_metal_near_8a	22	2	1	0	1
+Public ALE	0	transition_metal_near_8a	22	2	2	0	2
+Public ALE	0	transition_metal_near_8a	22	3	3	0	1
+Public ALE	0	transition_metal_near_8a	22	4	4	0	1
+Public ALE	0	transition_metal_near_8a	22	6	5	0	1
+Public ALE	0	transition_metal_near_8a	22	19	17	1	1
+Public ALE	0	transition_metal_near_8a	23	0	0	0	16
+Public ALE	0	transition_metal_near_8a	23	1	1	0	2
+Public ALE	0	transition_metal_near_8a	23	5	4	0	1
+Public ALE	0	transition_metal_near_8a	24	0	0	0	12
+Public ALE	0	transition_metal_near_8a	24	1	0	0	2
+Public ALE	0	transition_metal_near_8a	24	1	1	0	1
+Public ALE	0	transition_metal_near_8a	24	2	2	0	1
+Public ALE	0	transition_metal_near_8a	24	3	2	0	1
+Public ALE	0	transition_metal_near_8a	24	3	3	0	1
+Public ALE	0	transition_metal_near_8a	24	4	3	0	1
+Public ALE	0	transition_metal_near_8a	25	0	0	0	24
+Public ALE	0	transition_metal_near_8a	25	1	0	0	2
+Public ALE	0	transition_metal_near_8a	25	15	12	0	1
+Public ALE	0	transition_metal_near_8a	26	0	0	0	14
+Public ALE	0	transition_metal_near_8a	26	1	1	0	1
+Public ALE	0	transition_metal_near_8a	26	2	2	0	1
+Public ALE	0	transition_metal_near_8a	26	3	3	0	1
+Public ALE	0	transition_metal_near_8a	26	4	4	0	1
+Public ALE	0	transition_metal_near_8a	26	5	5	1	1
+Public ALE	0	transition_metal_near_8a	26	7	4	1	1
+Public ALE	0	transition_metal_near_8a	27	0	0	0	16
+Public ALE	0	transition_metal_near_8a	27	1	1	0	1
+Public ALE	0	transition_metal_near_8a	27	2	2	0	1
+Public ALE	0	transition_metal_near_8a	27	3	3	0	1
+Public ALE	0	transition_metal_near_8a	28	0	0	0	9
+Public ALE	0	transition_metal_near_8a	28	1	0	0	1
+Public ALE	0	transition_metal_near_8a	28	1	1	0	1
+Public ALE	0	transition_metal_near_8a	28	2	1	0	1
+Public ALE	0	transition_metal_near_8a	28	2	2	1	1
+Public ALE	0	transition_metal_near_8a	28	3	3	0	1
+Public ALE	0	transition_metal_near_8a	28	6	5	0	1
+Public ALE	0	transition_metal_near_8a	28	8	6	1	1
+Public ALE	0	transition_metal_near_8a	28	8	8	0	1
+Public ALE	0	transition_metal_near_8a	29	0	0	0	7
+Public ALE	0	transition_metal_near_8a	29	2	1	0	1
+Public ALE	0	transition_metal_near_8a	29	2	2	0	3
+Public ALE	0	transition_metal_near_8a	29	3	1	0	1
+Public ALE	0	transition_metal_near_8a	29	5	4	0	1
+Public ALE	0	transition_metal_near_8a	30	0	0	0	8
+Public ALE	0	transition_metal_near_8a	30	6	3	0	1
+Public ALE	0	transition_metal_near_8a	31	0	0	0	4
+Public ALE	0	transition_metal_near_8a	31	2	2	0	1
+Public ALE	0	transition_metal_near_8a	31	3	2	0	1
+Public ALE	0	transition_metal_near_8a	31	4	4	0	1
+Public ALE	0	transition_metal_near_8a	31	5	3	1	1
+Public ALE	0	transition_metal_near_8a	32	0	0	0	12
+Public ALE	0	transition_metal_near_8a	32	1	1	0	1
+Public ALE	0	transition_metal_near_8a	32	3	2	0	1
+Public ALE	0	transition_metal_near_8a	32	5	4	0	2
+Public ALE	0	transition_metal_near_8a	32	5	4	1	1
+Public ALE	0	transition_metal_near_8a	33	0	0	0	7
+Public ALE	0	transition_metal_near_8a	33	3	2	0	1
+Public ALE	0	transition_metal_near_8a	33	3	3	1	1
+Public ALE	0	transition_metal_near_8a	33	7	3	0	1
+Public ALE	0	transition_metal_near_8a	34	0	0	0	9
+Public ALE	0	transition_metal_near_8a	34	1	0	0	1
+Public ALE	0	transition_metal_near_8a	34	2	2	0	2
+Public ALE	0	transition_metal_near_8a	34	3	1	0	1
+Public ALE	0	transition_metal_near_8a	34	4	3	0	1
+Public ALE	0	transition_metal_near_8a	35	0	0	0	9
+Public ALE	0	transition_metal_near_8a	35	2	1	0	1
+Public ALE	0	transition_metal_near_8a	35	2	2	0	1
+Public ALE	0	transition_metal_near_8a	35	3	1	0	1
+Public ALE	0	transition_metal_near_8a	36	0	0	0	5
+Public ALE	0	transition_metal_near_8a	36	1	0	0	1
+Public ALE	0	transition_metal_near_8a	36	1	1	0	1
+Public ALE	0	transition_metal_near_8a	36	2	2	0	1
+Public ALE	0	transition_metal_near_8a	36	3	2	0	1
+Public ALE	0	transition_metal_near_8a	36	4	1	0	1
+Public ALE	0	transition_metal_near_8a	37	0	0	0	5
+Public ALE	0	transition_metal_near_8a	37	1	0	0	2
+Public ALE	0	transition_metal_near_8a	37	3	0	0	1
+Public ALE	0	transition_metal_near_8a	37	3	1	0	1
+Public ALE	0	transition_metal_near_8a	37	11	4	0	1
+Public ALE	0	transition_metal_near_8a	38	0	0	0	6
+Public ALE	0	transition_metal_near_8a	38	4	4	0	1
+Public ALE	0	transition_metal_near_8a	38	9	5	0	1
+Public ALE	0	transition_metal_near_8a	39	0	0	0	3
+Public ALE	0	transition_metal_near_8a	39	1	0	0	1
+Public ALE	0	transition_metal_near_8a	39	4	1	0	1
+Public ALE	0	transition_metal_near_8a	39	4	3	0	1
+Public ALE	0	transition_metal_near_8a	39	8	3	0	1
+Public ALE	0	transition_metal_near_8a	40	0	0	0	6
+Public ALE	0	transition_metal_near_8a	40	1	1	0	2
+Public ALE	0	transition_metal_near_8a	40	2	1	0	2
+Public ALE	0	transition_metal_near_8a	40	3	1	0	1
+Public ALE	0	transition_metal_near_8a	41	0	0	0	5
+Public ALE	0	transition_metal_near_8a	41	1	0	0	2
+Public ALE	0	transition_metal_near_8a	41	3	0	0	1
+Public ALE	0	transition_metal_near_8a	41	3	2	0	2
+Public ALE	0	transition_metal_near_8a	42	0	0	0	2
+Public ALE	0	transition_metal_near_8a	42	1	0	0	1
+Public ALE	0	transition_metal_near_8a	42	4	3	0	1
+Public ALE	0	transition_metal_near_8a	43	0	0	0	6
+Public ALE	0	transition_metal_near_8a	43	3	1	0	1
+Public ALE	0	transition_metal_near_8a	43	3	2	0	1
+Public ALE	0	transition_metal_near_8a	43	6	3	0	1
+Public ALE	0	transition_metal_near_8a	43	6	4	0	1
+Public ALE	0	transition_metal_near_8a	44	0	0	0	3
+Public ALE	0	transition_metal_near_8a	44	3	1	0	1
+Public ALE	0	transition_metal_near_8a	44	4	2	0	1
+Public ALE	0	transition_metal_near_8a	44	6	4	0	1
+Public ALE	0	transition_metal_near_8a	44	7	3	0	1
+Public ALE	0	transition_metal_near_8a	45	0	0	0	2
+Public ALE	0	transition_metal_near_8a	45	1	0	0	1
+Public ALE	0	transition_metal_near_8a	45	1	1	0	1
+Public ALE	0	transition_metal_near_8a	45	2	1	0	1
+Public ALE	0	transition_metal_near_8a	45	6	3	1	1
+Public ALE	0	transition_metal_near_8a	45	6	5	1	1
+Public ALE	0	transition_metal_near_8a	46	0	0	0	5
+Public ALE	0	transition_metal_near_8a	46	1	0	0	1
+Public ALE	0	transition_metal_near_8a	46	3	0	0	1
+Public ALE	0	transition_metal_near_8a	46	3	3	1	1
+Public ALE	0	transition_metal_near_8a	46	10	3	0	1
+Public ALE	0	transition_metal_near_8a	47	0	0	0	4
+Public ALE	0	transition_metal_near_8a	47	1	1	0	1
+Public ALE	0	transition_metal_near_8a	47	3	2	0	1
+Public ALE	0	transition_metal_near_8a	48	0	0	0	5
+Public ALE	0	transition_metal_near_8a	48	1	1	0	1
+Public ALE	0	transition_metal_near_8a	48	5	1	0	1
+Public ALE	0	transition_metal_near_8a	48	9	1	0	1
+Public ALE	0	transition_metal_near_8a	49	0	0	0	3
+Public ALE	0	transition_metal_near_8a	49	13	4	0	1
+Public ALE	0	transition_metal_near_8a	50	0	0	0	3
+Public ALE	0	transition_metal_near_8a	51	0	0	0	3
+Public ALE	0	transition_metal_near_8a	52	0	0	0	3
+Public ALE	0	transition_metal_near_8a	53	0	0	0	4
+Public ALE	0	transition_metal_near_8a	54	0	0	0	1
+Public ALE	0	transition_metal_near_8a	54	1	0	0	1
+Public ALE	0	transition_metal_near_8a	54	1	1	0	1
+Public ALE	0	transition_metal_near_8a	54	6	3	0	1
+Public ALE	0	transition_metal_near_8a	56	0	0	0	2
+Public ALE	0	transition_metal_near_8a	57	0	0	0	3
+Public ALE	0	transition_metal_near_8a	57	2	0	0	2
+Public ALE	0	transition_metal_near_8a	58	0	0	0	7
+Public ALE	0	transition_metal_near_8a	58	0	0	1	1
+Public ALE	0	transition_metal_near_8a	58	1	0	0	1
+Public ALE	0	transition_metal_near_8a	58	4	0	0	1
+Public ALE	0	transition_metal_near_8a	58	37	14	1	1
+Public ALE	0	transition_metal_near_8a	59	6	1	0	1
+Public ALE	0	transition_metal_near_8a	60	0	0	0	2
+Public ALE	0	transition_metal_near_8a	61	0	0	0	2
+Public ALE	0	transition_metal_near_8a	61	3	0	0	1
+Public ALE	0	transition_metal_near_8a	61	8	3	0	1
+Public ALE	0	transition_metal_near_8a	62	0	0	0	3
+Public ALE	0	transition_metal_near_8a	64	0	0	0	3
+Public ALE	0	transition_metal_near_8a	66	0	0	0	6
+Public ALE	0	transition_metal_near_8a	66	2	1	0	1
+Public ALE	0	transition_metal_near_8a	66	5	0	0	2
+Public ALE	0	transition_metal_near_8a	67	0	0	0	1
+Public ALE	0	transition_metal_near_8a	69	0	0	0	2
+Public ALE	0	transition_metal_near_8a	70	0	0	0	3
+Public ALE	0	transition_metal_near_8a	71	6	1	0	1
+Public ALE	0	transition_metal_near_8a	72	0	0	0	1
+Public ALE	0	transition_metal_near_8a	74	6	2	0	1
+Public ALE	0	transition_metal_near_8a	76	0	0	0	1
+Public ALE	0	transition_metal_near_8a	83	0	0	0	1
+Public ALE	0	transition_metal_near_8a	88	8	1	1	1
+Public ALE	0	transition_metal_near_8a	89	0	0	0	1
+Public ALE	0	transition_metal_near_8a	90	0	0	0	4
+Public ALE	0	transition_metal_near_8a	92	0	0	0	1
+Public ALE	0	transition_metal_near_8a	92	27	7	1	1
+Public ALE	0	transition_metal_near_8a	123	0	0	0	1
+Public ALE	0	transition_metal_near_8a	125	0	0	0	1
+Public ALE	1	direct_transition_contact_3a	20	0	0	0	1
+Public ALE	1	direct_transition_contact_3a	21	0	0	0	2
+Public ALE	1	direct_transition_contact_3a	22	0	0	0	3
+Public ALE	1	direct_transition_contact_3a	23	0	0	0	2
+Public ALE	1	direct_transition_contact_3a	24	0	0	0	6
+Public ALE	1	direct_transition_contact_3a	25	0	0	0	5
+Public ALE	1	direct_transition_contact_3a	26	0	0	0	2
+Public ALE	1	direct_transition_contact_3a	29	0	0	0	3
+Public ALE	1	direct_transition_contact_3a	30	0	0	0	6
+Public ALE	1	direct_transition_contact_3a	32	0	0	0	1
+Public ALE	1	direct_transition_contact_3a	33	0	0	0	2
+Public ALE	1	direct_transition_contact_3a	35	0	0	0	3
+Public ALE	1	direct_transition_contact_3a	36	0	0	0	1
+Public ALE	1	direct_transition_contact_3a	40	0	0	0	3
+Public ALE	1	direct_transition_contact_3a	41	0	0	0	4
+Public ALE	1	direct_transition_contact_3a	45	0	0	0	4
+Public ALE	1	direct_transition_contact_3a	49	0	0	0	3
+Public ALE	1	direct_transition_contact_3a	52	0	0	0	4
+Public ALE	1	direct_transition_contact_3a	53	0	0	0	1
+Public ALE	1	direct_transition_contact_3a	54	0	0	0	3
+Public ALE	1	direct_transition_contact_3a	68	0	0	0	1
+Public ALE	1	direct_transition_contact_3a	75	0	0	0	2
+Public ALE	1	direct_transition_contact_3a	78	0	0	0	3
+Public ALE	1	direct_transition_contact_3a	82	0	0	0	1
+Public ALE	1	direct_transition_contact_3a	83	0	0	0	1
+Public ALE	1	interface_contact_5a	20	0	0	1	1
+Public ALE	1	interface_contact_5a	21	0	0	0	2
+Public ALE	1	interface_contact_5a	22	4	4	0	1
+Public ALE	1	interface_contact_5a	22	6	5	0	1
+Public ALE	1	interface_contact_5a	22	14	14	0	1
+Public ALE	1	interface_contact_5a	23	0	0	0	1
+Public ALE	1	interface_contact_5a	23	2	2	0	1
+Public ALE	1	interface_contact_5a	24	0	0	0	1
+Public ALE	1	interface_contact_5a	24	4	4	0	1
+Public ALE	1	interface_contact_5a	24	4	4	1	1
+Public ALE	1	interface_contact_5a	24	7	4	0	1
+Public ALE	1	interface_contact_5a	24	7	5	0	1
+Public ALE	1	interface_contact_5a	24	11	9	0	1
+Public ALE	1	interface_contact_5a	25	2	2	1	1
+Public ALE	1	interface_contact_5a	25	5	4	0	1
+Public ALE	1	interface_contact_5a	25	5	5	1	1
+Public ALE	1	interface_contact_5a	25	7	5	0	1
+Public ALE	1	interface_contact_5a	25	7	7	0	1
+Public ALE	1	interface_contact_5a	26	1	0	1	1
+Public ALE	1	interface_contact_5a	26	1	1	0	1
+Public ALE	1	interface_contact_5a	29	1	0	0	1
+Public ALE	1	interface_contact_5a	29	5	2	0	1
+Public ALE	1	interface_contact_5a	29	5	3	0	1
+Public ALE	1	interface_contact_5a	30	0	0	0	2
+Public ALE	1	interface_contact_5a	30	1	1	0	3
+Public ALE	1	interface_contact_5a	30	4	3	0	1
+Public ALE	1	interface_contact_5a	32	8	5	0	1
+Public ALE	1	interface_contact_5a	33	0	0	0	1
+Public ALE	1	interface_contact_5a	33	8	5	1	1
+Public ALE	1	interface_contact_5a	35	5	2	0	1
+Public ALE	1	interface_contact_5a	35	5	3	0	1
+Public ALE	1	interface_contact_5a	35	9	6	1	1
+Public ALE	1	interface_contact_5a	36	12	7	1	1
+Public ALE	1	interface_contact_5a	40	4	0	0	1
+Public ALE	1	interface_contact_5a	40	4	3	0	1
+Public ALE	1	interface_contact_5a	40	4	4	0	1
+Public ALE	1	interface_contact_5a	41	6	2	1	1
+Public ALE	1	interface_contact_5a	41	6	3	1	2
+Public ALE	1	interface_contact_5a	41	8	7	1	1
+Public ALE	1	interface_contact_5a	45	12	4	0	1
+Public ALE	1	interface_contact_5a	45	12	5	1	1
+Public ALE	1	interface_contact_5a	45	12	6	0	1
+Public ALE	1	interface_contact_5a	45	12	8	0	1
+Public ALE	1	interface_contact_5a	49	13	4	0	1
+Public ALE	1	interface_contact_5a	49	13	5	1	2
+Public ALE	1	interface_contact_5a	52	13	6	0	1
+Public ALE	1	interface_contact_5a	52	13	7	0	3
+Public ALE	1	interface_contact_5a	53	3	2	0	1
+Public ALE	1	interface_contact_5a	54	13	4	0	1
+Public ALE	1	interface_contact_5a	54	13	7	0	1
+Public ALE	1	interface_contact_5a	54	13	8	1	1
+Public ALE	1	interface_contact_5a	68	11	3	1	1
+Public ALE	1	interface_contact_5a	75	11	5	1	1
+Public ALE	1	interface_contact_5a	75	12	4	1	1
+Public ALE	1	interface_contact_5a	78	12	0	1	1
+Public ALE	1	interface_contact_5a	78	12	3	1	1
+Public ALE	1	interface_contact_5a	78	12	5	0	1
+Public ALE	1	interface_contact_5a	82	14	6	0	1
+Public ALE	1	interface_contact_5a	83	14	5	0	1
+Public ALE	1	interface_near_8a	20	1	1	1	1
+Public ALE	1	interface_near_8a	21	1	1	0	1
+Public ALE	1	interface_near_8a	21	2	2	0	1
+Public ALE	1	interface_near_8a	22	8	6	0	1
+Public ALE	1	interface_near_8a	22	9	9	0	1
+Public ALE	1	interface_near_8a	22	15	15	1	1
+Public ALE	1	interface_near_8a	23	1	0	0	1
+Public ALE	1	interface_near_8a	23	5	5	1	1
+Public ALE	1	interface_near_8a	24	0	0	1	1
+Public ALE	1	interface_near_8a	24	5	5	1	1
+Public ALE	1	interface_near_8a	24	6	6	1	1
+Public ALE	1	interface_near_8a	24	11	8	0	1
+Public ALE	1	interface_near_8a	24	11	9	0	1
+Public ALE	1	interface_near_8a	24	14	11	1	1
+Public ALE	1	interface_near_8a	25	5	3	1	1
+Public ALE	1	interface_near_8a	25	9	7	0	1
+Public ALE	1	interface_near_8a	25	9	8	1	1
+Public ALE	1	interface_near_8a	25	12	9	0	1
+Public ALE	1	interface_near_8a	25	12	11	0	1
+Public ALE	1	interface_near_8a	26	2	1	1	1
+Public ALE	1	interface_near_8a	26	2	2	1	1
+Public ALE	1	interface_near_8a	29	5	3	0	1
+Public ALE	1	interface_near_8a	29	10	5	0	1
+Public ALE	1	interface_near_8a	29	10	8	0	1
+Public ALE	1	interface_near_8a	30	1	1	0	2
+Public ALE	1	interface_near_8a	30	4	2	1	1
+Public ALE	1	interface_near_8a	30	4	3	0	1
+Public ALE	1	interface_near_8a	30	4	4	1	1
+Public ALE	1	interface_near_8a	30	13	7	0	1
+Public ALE	1	interface_near_8a	32	12	7	1	1
+Public ALE	1	interface_near_8a	33	1	1	0	1
+Public ALE	1	interface_near_8a	33	11	7	1	1
+Public ALE	1	interface_near_8a	35	12	7	1	1
+Public ALE	1	interface_near_8a	35	12	8	0	1
+Public ALE	1	interface_near_8a	35	15	7	1	1
+Public ALE	1	interface_near_8a	36	19	9	1	1
+Public ALE	1	interface_near_8a	40	11	5	0	1
+Public ALE	1	interface_near_8a	40	11	6	0	1
+Public ALE	1	interface_near_8a	40	11	7	0	1
+Public ALE	1	interface_near_8a	41	8	3	1	2
+Public ALE	1	interface_near_8a	41	8	4	1	1
+Public ALE	1	interface_near_8a	41	10	9	1	1
+Public ALE	1	interface_near_8a	45	20	6	0	1
+Public ALE	1	interface_near_8a	45	20	7	1	1
+Public ALE	1	interface_near_8a	45	20	8	0	1
+Public ALE	1	interface_near_8a	45	20	12	0	1
+Public ALE	1	interface_near_8a	49	20	7	1	1
+Public ALE	1	interface_near_8a	49	20	8	1	1
+Public ALE	1	interface_near_8a	49	20	10	1	1
+Public ALE	1	interface_near_8a	52	21	6	0	1
+Public ALE	1	interface_near_8a	52	21	9	0	1
+Public ALE	1	interface_near_8a	52	21	10	1	1
+Public ALE	1	interface_near_8a	52	21	11	0	1
+Public ALE	1	interface_near_8a	53	6	3	0	1
+Public ALE	1	interface_near_8a	54	19	7	0	1
+Public ALE	1	interface_near_8a	54	19	8	1	1
+Public ALE	1	interface_near_8a	54	19	12	1	1
+Public ALE	1	interface_near_8a	68	18	4	1	1
+Public ALE	1	interface_near_8a	75	19	5	1	1
+Public ALE	1	interface_near_8a	75	19	8	1	1
+Public ALE	1	interface_near_8a	78	19	4	1	1
+Public ALE	1	interface_near_8a	78	19	6	1	1
+Public ALE	1	interface_near_8a	78	19	7	1	1
+Public ALE	1	interface_near_8a	82	21	6	0	1
+Public ALE	1	interface_near_8a	83	24	7	1	1
+Public ALE	1	metal_adjacent_interface_10a	20	0	0	0	1
+Public ALE	1	metal_adjacent_interface_10a	21	0	0	0	2
+Public ALE	1	metal_adjacent_interface_10a	22	0	0	0	3
+Public ALE	1	metal_adjacent_interface_10a	23	0	0	0	2
+Public ALE	1	metal_adjacent_interface_10a	24	0	0	0	6
+Public ALE	1	metal_adjacent_interface_10a	25	0	0	0	5
+Public ALE	1	metal_adjacent_interface_10a	26	0	0	0	2
+Public ALE	1	metal_adjacent_interface_10a	29	0	0	0	3
+Public ALE	1	metal_adjacent_interface_10a	30	0	0	0	6
+Public ALE	1	metal_adjacent_interface_10a	32	0	0	0	1
+Public ALE	1	metal_adjacent_interface_10a	33	0	0	0	2
+Public ALE	1	metal_adjacent_interface_10a	35	0	0	0	3
+Public ALE	1	metal_adjacent_interface_10a	36	0	0	0	1
+Public ALE	1	metal_adjacent_interface_10a	40	0	0	0	3
+Public ALE	1	metal_adjacent_interface_10a	41	0	0	0	4
+Public ALE	1	metal_adjacent_interface_10a	45	0	0	0	4
+Public ALE	1	metal_adjacent_interface_10a	49	0	0	0	3
+Public ALE	1	metal_adjacent_interface_10a	52	0	0	0	4
+Public ALE	1	metal_adjacent_interface_10a	53	0	0	0	1
+Public ALE	1	metal_adjacent_interface_10a	54	0	0	0	3
+Public ALE	1	metal_adjacent_interface_10a	68	0	0	0	1
+Public ALE	1	metal_adjacent_interface_10a	75	0	0	0	2
+Public ALE	1	metal_adjacent_interface_10a	78	0	0	0	3
+Public ALE	1	metal_adjacent_interface_10a	82	0	0	0	1
+Public ALE	1	metal_adjacent_interface_10a	83	0	0	0	1
+Public ALE	1	metal_adjacent_interface_8a	20	0	0	0	1
+Public ALE	1	metal_adjacent_interface_8a	21	0	0	0	2
+Public ALE	1	metal_adjacent_interface_8a	22	0	0	0	3
+Public ALE	1	metal_adjacent_interface_8a	23	0	0	0	2
+Public ALE	1	metal_adjacent_interface_8a	24	0	0	0	6
+Public ALE	1	metal_adjacent_interface_8a	25	0	0	0	5
+Public ALE	1	metal_adjacent_interface_8a	26	0	0	0	2
+Public ALE	1	metal_adjacent_interface_8a	29	0	0	0	3
+Public ALE	1	metal_adjacent_interface_8a	30	0	0	0	6
+Public ALE	1	metal_adjacent_interface_8a	32	0	0	0	1
+Public ALE	1	metal_adjacent_interface_8a	33	0	0	0	2
+Public ALE	1	metal_adjacent_interface_8a	35	0	0	0	3
+Public ALE	1	metal_adjacent_interface_8a	36	0	0	0	1
+Public ALE	1	metal_adjacent_interface_8a	40	0	0	0	3
+Public ALE	1	metal_adjacent_interface_8a	41	0	0	0	4
+Public ALE	1	metal_adjacent_interface_8a	45	0	0	0	4
+Public ALE	1	metal_adjacent_interface_8a	49	0	0	0	3
+Public ALE	1	metal_adjacent_interface_8a	52	0	0	0	4
+Public ALE	1	metal_adjacent_interface_8a	53	0	0	0	1
+Public ALE	1	metal_adjacent_interface_8a	54	0	0	0	3
+Public ALE	1	metal_adjacent_interface_8a	68	0	0	0	1
+Public ALE	1	metal_adjacent_interface_8a	75	0	0	0	2
+Public ALE	1	metal_adjacent_interface_8a	78	0	0	0	3
+Public ALE	1	metal_adjacent_interface_8a	82	0	0	0	1
+Public ALE	1	metal_adjacent_interface_8a	83	0	0	0	1
+Public ALE	1	transition_metal_near_8a	20	0	0	0	1
+Public ALE	1	transition_metal_near_8a	21	0	0	0	2
+Public ALE	1	transition_metal_near_8a	22	0	0	0	3
+Public ALE	1	transition_metal_near_8a	23	0	0	0	2
+Public ALE	1	transition_metal_near_8a	24	0	0	0	6
+Public ALE	1	transition_metal_near_8a	25	0	0	0	5
+Public ALE	1	transition_metal_near_8a	26	0	0	0	2
+Public ALE	1	transition_metal_near_8a	29	0	0	0	3
+Public ALE	1	transition_metal_near_8a	30	0	0	0	6
+Public ALE	1	transition_metal_near_8a	32	0	0	0	1
+Public ALE	1	transition_metal_near_8a	33	0	0	0	2
+Public ALE	1	transition_metal_near_8a	35	0	0	0	3
+Public ALE	1	transition_metal_near_8a	36	0	0	0	1
+Public ALE	1	transition_metal_near_8a	40	0	0	0	3
+Public ALE	1	transition_metal_near_8a	41	0	0	0	4
+Public ALE	1	transition_metal_near_8a	45	0	0	0	4
+Public ALE	1	transition_metal_near_8a	49	0	0	0	3
+Public ALE	1	transition_metal_near_8a	52	0	0	0	4
+Public ALE	1	transition_metal_near_8a	53	0	0	0	1
+Public ALE	1	transition_metal_near_8a	54	0	0	0	3
+Public ALE	1	transition_metal_near_8a	68	0	0	0	1
+Public ALE	1	transition_metal_near_8a	75	0	0	0	2
+Public ALE	1	transition_metal_near_8a	78	0	0	0	3
+Public ALE	1	transition_metal_near_8a	82	0	0	0	1
+Public ALE	1	transition_metal_near_8a	83	0	0	0	1

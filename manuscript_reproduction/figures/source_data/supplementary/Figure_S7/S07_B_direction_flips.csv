@@ -1,0 +1,13 @@
+dataType,contrast,n,n_sign_flip,fraction_sign_flip
+mrna,gluconate,18,1,0.0555555555555556
+mrna,glycerol,18,1,0.0555555555555556
+mrna,highMg,18,2,0.111111111111111
+mrna,highNa,18,1,0.0555555555555556
+mrna,lactate,18,6,0.333333333333333
+mrna,lowMg,18,1,0.0555555555555556
+protein,gluconate,18,1,0.0555555555555556
+protein,glycerol,18,6,0.333333333333333
+protein,highMg,18,6,0.333333333333333
+protein,highNa,18,0,0
+protein,lactate,18,2,0.111111111111111
+protein,lowMg,18,4,0.222222222222222

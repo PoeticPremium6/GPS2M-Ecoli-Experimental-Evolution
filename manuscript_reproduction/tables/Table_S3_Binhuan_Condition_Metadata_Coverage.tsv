@@ -1,0 +1,28 @@
+cohort_unit	metadata_classification	count	denominator	percent	interpretation
+Public primary source records	Antibiotics_cell_wall_synthesis	576	3228	17.84	descriptive metadata coverage; not a verified selection assignment
+Public primary source records	Carbon_source_utilization	158	3228	4.89	descriptive metadata coverage; not a verified selection assignment
+Public primary source records	Gene_deletion	76	3228	2.35	descriptive metadata coverage; not a verified selection assignment
+Public primary source records	Glycerol_utilization	4	3228	0.12	descriptive metadata coverage; not a verified selection assignment
+Public primary source records	Growth_rate_optimization	499	3228	15.46	descriptive metadata coverage; not a verified selection assignment
+Public primary source records	High_Temperature	483	3228	14.96	descriptive metadata coverage; not a verified selection assignment
+Public primary source records	Organic_acid	29	3228	0.90	descriptive metadata coverage; not a verified selection assignment
+Public primary source records	Osmotic_stress	1055	3228	32.68	descriptive metadata coverage; not a verified selection assignment
+Public primary source records	ROS	12	3228	0.37	descriptive metadata coverage; not a verified selection assignment
+Public primary source records	Solvent_stress	284	3228	8.80	descriptive metadata coverage; not a verified selection assignment
+Public primary source records	Unclear	31	3228	0.96	descriptive metadata coverage; not a verified selection assignment
+Public primary source records	pH	21	3228	0.65	descriptive metadata coverage; not a verified selection assignment
+Public primary source records	Metal_stress	0	3228	0.00	descriptive metadata coverage; not a verified selection assignment
+Public-ALE structural-site strata	Antibiotics_cell_wall_synthesis	83	553	15.01	descriptive metadata coverage; not a verified selection assignment
+Public-ALE structural-site strata	Carbon_source_utilization	30	553	5.42	descriptive metadata coverage; not a verified selection assignment
+Public-ALE structural-site strata	Gene_deletion	15	553	2.71	descriptive metadata coverage; not a verified selection assignment
+Public-ALE structural-site strata	Glycerol_utilization	2	553	0.36	descriptive metadata coverage; not a verified selection assignment
+Public-ALE structural-site strata	Growth_rate_optimization	71	553	12.84	descriptive metadata coverage; not a verified selection assignment
+Public-ALE structural-site strata	High_Temperature	115	553	20.80	descriptive metadata coverage; not a verified selection assignment
+Public-ALE structural-site strata	Organic_acid	6	553	1.08	descriptive metadata coverage; not a verified selection assignment
+Public-ALE structural-site strata	Osmotic_stress	176	553	31.83	descriptive metadata coverage; not a verified selection assignment
+Public-ALE structural-site strata	ROS	0	553	0.00	descriptive metadata coverage; not a verified selection assignment
+Public-ALE structural-site strata	Solvent_stress	41	553	7.41	descriptive metadata coverage; not a verified selection assignment
+Public-ALE structural-site strata	Unclear	8	553	1.45	descriptive metadata coverage; not a verified selection assignment
+Public-ALE structural-site strata	pH	4	553	0.72	descriptive metadata coverage; not a verified selection assignment
+Public-ALE structural-site strata	MULTI_GROUP_AMBIGUOUS	2	553	0.36	descriptive metadata coverage; not a verified selection assignment
+Public-ALE structural-site strata	Metal_stress	0	553	0.00	descriptive metadata coverage; not a verified selection assignment

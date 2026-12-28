@@ -1,0 +1,5 @@
+condition_id,status,ATPM_zero_status,states
+anaerobic_formate_nitrate,infeasible,optimal,729
+anaerobic_formate_nitrate,optimal,not_needed,1539
+anaerobic_glucose_formate_nitrate,optimal,not_needed,2268
+anaerobic_glucose_nitrate,optimal,not_needed,2268

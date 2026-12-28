@@ -1,0 +1,15 @@
+platform,processing_method,short_label,available_n,median_abs_effect_shift,q25,q75
+GPL1246,raw_11g_log2_effect,Raw,34,0.0423841999999999,0.020078175,0.072763125
+GPL1246,loess040_mapped_log2_effect,LOWESS mapped,34,0.4789247,0.2447302,0.531036725
+GPL1246,loess040_all_log2_effect,LOWESS all,34,0.4498507,0.410278925,0.524431525
+GPL1246,floor10_loess040_mapped_log2_effect,Floor+mapped,34,0.4789035,0.272160025,0.531098925
+GPL1246,floor10_loess040_all_log2_effect,Floor+all,34,0.4355247,0.382294425,0.523759225
+GPL1246,floor10_loess040_all_filter40_log2_effect,Floor + ≥40,34,0.4498146,0.410233125,0.524377075
+GPL1246,floor10_loess040_all_filter70_log2_effect,Floor + ≥70,34,0.4355247,0.382294425,0.523759225
+GPL3051,raw_11g_log2_effect,Raw,68,0.0479523499999999,0.0226330999999999,0.0720843499999999
+GPL3051,loess040_mapped_log2_effect,LOWESS mapped,68,0.3385884,0.275149925,0.484373675
+GPL3051,loess040_all_log2_effect,LOWESS all,68,0.3107172,0.2417532,0.491352775
+GPL3051,floor10_loess040_mapped_log2_effect,Floor+mapped,68,0.33859555,0.272222825,0.48454065
+GPL3051,floor10_loess040_all_log2_effect,Floor+all,68,0.3106865,0.242445,0.488663925
+GPL3051,floor10_loess040_all_filter40_log2_effect,Floor + ≥40,66,0.32214455,0.2457387,0.493160775
+GPL3051,floor10_loess040_all_filter70_log2_effect,Floor + ≥70,59,0.3278185,0.2461586,0.52453355

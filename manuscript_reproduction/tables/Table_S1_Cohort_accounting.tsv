@@ -1,0 +1,31 @@
+scope	quantity	count	unit	source
+Source inventory	source_provenance	55987	rows	stage12b_aggregates.json
+Source inventory	ALE_source	45413	rows	stage12b_aggregates.json
+Source inventory	LTEE_source	10574	rows	stage12b_aggregates.json
+Source inventory	ALE_tiers	7392	rows	stage12b_aggregates.json
+Source inventory	ALE_analysis_units	4436	rows	stage12b_aggregates.json
+Source inventory	ALE_structural_cases	688	rows	stage12b_aggregates.json
+Source inventory	LTEE_population_sites	1363	rows	stage12b_aggregates.json
+ALE tiers	primary_candidate	3228	records	S3B_source_tiers.csv
+ALE strict links	primary_candidate	3228	records	S3B_source_tiers.csv
+ALE tiers	extended_sensitivity_candidate	1208	records	S3B_source_tiers.csv
+ALE strict links	extended_sensitivity_candidate	1208	records	S3B_source_tiers.csv
+ALE tiers	held_historical_or_unresolved	2956	records	S3B_source_tiers.csv
+ALE strict links	held_historical_or_unresolved	885	records	S3B_source_tiers.csv
+ALE primary structural	distinct_experiment_labels	31	count	stage2f_review.json
+ALE primary structural	distinct_source_records	568	count	stage2f_review.json
+ALE primary structural	multi_experiment_label_sites	3	count	stage2f_review.json
+ALE primary structural	multi_source_sites	13	count	stage2f_review.json
+ALE primary structural	site_count	553	count	stage2f_review.json
+ALE primary structural	site_experiment_links	556	count	stage2f_review.json
+LTEE	label_count	12	labels	F1_D_recorded_label_ranks.csv
+LTEE	top_five_links	1218	links	F1_D_recorded_label_ranks.csv
+LTEE	top_ten_links	1349	links	F1_D_recorded_label_ranks.csv
+LTEE	all_links	1363	links	F1_D_recorded_label_ranks.csv
+Public ALE	label_count	31	labels	F1_D_recorded_label_ranks.csv
+Public ALE	top_five_links	377	links	F1_D_recorded_label_ranks.csv
+Public ALE	top_ten_links	479	links	F1_D_recorded_label_ranks.csv
+Public ALE	all_links	556	links	F1_D_recorded_label_ranks.csv
+PDB inventory	Private only	70	entries	S3C_atlas_overlap.csv
+PDB inventory	Both annotations	558	entries	S3C_atlas_overlap.csv
+PDB inventory	Public/LTEE only	37	entries	S3C_atlas_overlap.csv

@@ -1,0 +1,58 @@
+{
+  "status": "PASS",
+  "source_sha256": {
+    "table_with_slopes.csv": "a720379265833a5d7b3a139d1506c939f19f44deb1cd9ae41eed3b6cdbba4956",
+    "Code 3 Fitness Estimates.ipynb": "080ef7ae29c7f7356bfc2e8d9cdbe477eb109c50091e0ca78ce842cd56138856",
+    "Code 4 Glucose fitness effects.ipynb": "4649a1b8b5b420b98a7b839c4682b160d8f8591e638639ae41cbe169989822f7",
+    "Table_S11_RpoB_experimental_context.tsv": "dac755cea3472dde9299076b8be479f5fedb1abbf8a9432af5047b14335fe501",
+    "reference_uniprot.json": "ce6cba2a01c418790739bea276626a3a0a514bcaaf6dc79967d050d9d0d5839f"
+  },
+  "notebook_md5": {
+    "code3": "dfde37619ed39ee2c67700469d50e78e",
+    "code4": "eada9d036f5b09875db4ac8cd1816aba"
+  },
+  "study_doi": "10.1038/s41467-023-41882-7",
+  "data_doi": "10.5281/zenodo.8144064",
+  "python": "3.12.16",
+  "numpy": "2.3.5",
+  "pandas": "2.2.3",
+  "full_rows": 51855,
+  "deposited_label_position_range": [
+    519,
+    608
+  ],
+  "notebook_max_position": 600,
+  "stop_rows": 691,
+  "stop_read_cutoff": 919.600000000001,
+  "read_and_stop_filtered_rows": 3175,
+  "notebook_selected_rows": 1670,
+  "synonymous_sequence_rows": 186,
+  "synonymous_amino_acid_labels": 80,
+  "recomputed_stock_slopes": 3340,
+  "max_abs_slope_difference": 4.97733454973533e-08,
+  "max_abs_mse_difference": 4.8553693124563286e-08,
+  "rounded_archived_thresholds": {
+    "A": [
+      -0.01662,
+      0.01055
+    ],
+    "B": [
+      -0.01706,
+      0.01298
+    ]
+  },
+  "notebook_class_counts": {
+    "A": {
+      "above": 833,
+      "within": 462,
+      "below": 375
+    },
+    "B": {
+      "above": 815,
+      "within": 500,
+      "below": 355
+    }
+  },
+  "classification": "author rule, not a new significance test",
+  "scope": "Targeted five alleles from Table S11; two library stocks. Synonymous sequence backgrounds are not independent biological replicates. No new mutation fitness CI, p value, FDR or metal mechanism inferred. Sensitivity bounds descriptive."
+}

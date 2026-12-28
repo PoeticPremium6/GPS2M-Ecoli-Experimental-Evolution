@@ -1,0 +1,13 @@
+dataType,contrast,available_n,unavailable_n,significance_gained_n,significance_lost_n
+mrna,gluconate,17,1,0,0
+mrna,glycerol,16,2,0,1
+mrna,highMg,17,1,0,0
+mrna,highNa,16,2,0,1
+mrna,lactate,16,2,2,0
+mrna,lowMg,12,6,0,1
+protein,gluconate,13,5,1,0
+protein,glycerol,15,3,1,1
+protein,highMg,14,4,0,1
+protein,highNa,16,2,2,0
+protein,lactate,15,3,8,0
+protein,lowMg,16,2,0,0

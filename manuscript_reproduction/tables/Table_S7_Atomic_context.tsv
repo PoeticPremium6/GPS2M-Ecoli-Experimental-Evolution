@@ -1,0 +1,11 @@
+gene	mutation	uniprot_accession	uniprot_position	pdb_id	auth_chain	pdb_residue	SIFTS_exact_chain_coordinate	PDB_wildtype_AA	mutation_wildtype_AA	wildtype_AA_check	coordinate_verified	metal_atoms_in_PDB	nearest_metal_element	nearest_metal_ligand	nearest_metal_chain	nearest_metal_distance_A	nearest_same_chain_distance_A	nearest_other_chain_distance_A	within_3A	within_5A	within_8A	within_10A	biological_causality_proven	transition_metal_near_8a	metal_adjacent_interface_10a	interface_near_8a	SIFTS_exact_available	chemical_context
+acpP	acpP-E49K(GAA>AAA)	P0A6A8	49	2FAD	A	48	exact	E	E	match	True	8	Zn	ZN	A	2.2057	2.2057	7.6232	True	True	True	True	False	1	0	0	1	Zn acetate in crystallization solution
+guaD	guaD-H82Q(CAT>CAG)	P76641	82	6OHB	A	82	exact	H	H	match	True	4	Zn	ZN	A	2.0085	2.0085	34.7715	True	True	True	True	False	1	0	0	1	Active-site Zn in 6OHB
+paoB	paoB-E142A(GAA>GCA)	P77324	142	5G5G	B	142	exact	E	E	match	True	9	Fe	SF4	B	7.9045	7.9045	29.5569	False	False	True	True	False	1	1	1	1	Fe in a [4Fe-4S] cluster
+fucI	fucI-R363S(CGT>AGT)	P69922	363	1FUI	A	363	exact	R	R	match	True	5	Mn	MN	A	8.7071	8.7071	43.5514	False	False	False	True	False	0	1	1	1	Deposited Mn, outside 8 A
+rnt	rnt-N121S(AAT>AGT)	P30014	121	3V9W	D	121	exact	N	N	match	True	12	Mg	MG	H	6.8099	9.9348	6.8099	False	False	True	True	False	0	1	1	1	Deposited ion, physiological identity unresolved
+bioB	bioB-Y258C(TAC>TGC)	P12996	258	1R30	B	258	exact	Y	Y	match	True	12	Fe	FES	B	7.8113	7.8113	42.4073	False	False	True	True	False	1	0	0	1	Fe in a [2Fe-2S] cluster
+paoB	paoB-Y123D(TAC>GAC)	P77324	123	5G5G	B	123	exact	Y	Y	match	True	9	Fe	SF4	B	6.7804	6.7804	12.9075	False	False	True	True	False	1	0	1	1	Fe in a [4Fe-4S] cluster
+rnt	rnt-Q179P(CAG>CCG)	P30014	179	3V9W	D	179	exact	Q	Q	match	True	12	Co	CO	D	7.324	7.324	10.7632	False	False	True	True	False	1	0	0	1	Deposited ion, physiological identity unresolved
+rnt	rnt-A180T(GCG>ACG)	P30014	180	3V9W	D	180	exact	A	A	match	True	12	Co	CO	D	5.1531	5.1531	8.875	False	False	True	True	False	1	0	1	1	Deposited ion, physiological identity unresolved
+sodB	sodB-Y174H(TAT>CAT)	P0AGD3	174	2NYB	A	173	exact	Y	Y	match	True	4	Fe	FE2	A	7.4569	7.4569	17.5362	False	False	True	True	False	1	0	0	1	Deposited Fe, oxidation state not inferred

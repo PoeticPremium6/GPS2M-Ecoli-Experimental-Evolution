@@ -1,0 +1,53 @@
+{
+  "source": "Author-supplied HPC output of upstream/check_atlas_coverage.py",
+  "status": "COUNTS_COMPLETE",
+  "scope": "Atlas rows linked to frozen cohort site IDs; no controls recomputed",
+  "cohorts": {
+    "Public ALE": {
+      "sites": 553,
+      "missing_ids": 0,
+      "duplicate_ids": 0,
+      "sources": {
+        "annotated_target_coverage": {
+          "rows": 37,
+          "mapped": 37,
+          "interface_5": 4,
+          "interface_8": 9,
+          "metal_8": 3
+        },
+        "original_preferred_annotated": {
+          "rows": 516,
+          "mapped": 516,
+          "interface_5": 97,
+          "interface_8": 168,
+          "metal_8": 15
+        }
+      }
+    },
+    "LTEE": {
+      "sites": 1359,
+      "missing_ids": 0,
+      "duplicate_ids": 0,
+      "sources": {
+        "annotated_target_coverage": {
+          "rows": 88,
+          "mapped": 88,
+          "interface_5": 8,
+          "interface_8": 11,
+          "metal_8": 3
+        },
+        "original_preferred_annotated": {
+          "rows": 1271,
+          "mapped": 1271,
+          "interface_5": 192,
+          "interface_8": 326,
+          "metal_8": 34
+        }
+      }
+    }
+  },
+  "limitations": [
+    "Source labels do not establish physiological validity.",
+    "No source-specific matched expectations or sensitivity tests were computed."
+  ]
+}

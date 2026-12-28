@@ -1,0 +1,6 @@
+scenario_id,scenario_kind,capacity_pct,growth_ratio,mapped_flux,solver_status,interpretation_class,allele_specific_interpretation_allowed
+NAR_FUNCTIONAL_KNOCKOUT,capacity_proxy,0.0,0.915354663958,0,optimal,nitrate_reductase_pathway_capacity_sensitivity,False
+NAR_CAPACITY_25,capacity_proxy,25.0,0.936515997969,5,optimal,nitrate_reductase_pathway_capacity_sensitivity,False
+NAR_CAPACITY_50,capacity_proxy,50.0,0.957677331979,10,optimal,nitrate_reductase_pathway_capacity_sensitivity,False
+NAR_CAPACITY_75,capacity_proxy,75.0,0.97883866599,15,optimal,nitrate_reductase_pathway_capacity_sensitivity,False
+NAR_ANAEROBIC_NITRATE_REFERENCE,capacity_proxy,100.0,1.0,20,optimal,nitrate_reductase_pathway_capacity_sensitivity,False

@@ -1,0 +1,23 @@
+cohort	rpob	sample	nearest_partner	count
+LTEE	0	controls	amino_acid	6070
+LTEE	0	controls	nucleotide	571
+LTEE	0	controls	outside	20323
+LTEE	0	controls	unclassified	16
+LTEE	0	observed	amino_acid	303
+LTEE	0	observed	nucleotide	31
+LTEE	0	observed	outside	1015
+LTEE	1	controls	amino_acid	64
+LTEE	1	controls	outside	136
+LTEE	1	observed	amino_acid	3
+LTEE	1	observed	outside	7
+Public ALE	0	controls	amino_acid	2333
+Public ALE	0	controls	nucleotide	335
+Public ALE	0	controls	outside	7043
+Public ALE	0	controls	unclassified	9
+Public ALE	0	observed	amino_acid	128
+Public ALE	0	observed	nucleotide	13
+Public ALE	0	observed	outside	345
+Public ALE	1	controls	amino_acid	407
+Public ALE	1	controls	outside	933
+Public ALE	1	observed	amino_acid	36
+Public ALE	1	observed	outside	31

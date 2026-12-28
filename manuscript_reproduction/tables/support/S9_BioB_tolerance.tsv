@@ -1,0 +1,16 @@
+condition_id	solver_feasibility_tolerance	perturbation	baseline_status	baseline_growth	KO_status	KO_growth	KO_growth_fraction	solver_note	fraction_display
+aerobic_glucose_reference	1e-07	whole_gene_KO	optimal	0.821797933593643	optimal	-3.29875805738431e-11	-4.01407441237916e-11	NA	0
+aerobic_glucose_reference	1e-08	whole_gene_KO	optimal	0.82179793359366	optimal	-3.29875805738431e-11	-4.01407441237908e-11	NA	0
+aerobic_glucose_reference	1e-09	whole_gene_KO	optimal	0.821797933593645	optimal	-3.29875805738431e-11	-4.01407441237915e-11	NA	0
+anaerobic_glucose	1e-07	whole_gene_KO	optimal	0.157539816937601	optimal	2.09330782929162e-16	1.32874842054739e-15	NA	0
+anaerobic_glucose	1e-08	whole_gene_KO	optimal	0.157539816937596	optimal	-2.26197289071229e-16	-1.43581028255751e-15	NA	0
+anaerobic_glucose	1e-09	whole_gene_KO	optimal	0.157539816937596	optimal	-2.26197289071229e-16	-1.43581028255751e-15	NA	0
+anaerobic_glucose_nitrate	1e-07	whole_gene_KO	optimal	0.68420590994429	optimal	0	0	NA	0
+anaerobic_glucose_nitrate	1e-08	whole_gene_KO	optimal	0.684205909944279	optimal	0	0	NA	0
+anaerobic_glucose_nitrate	1e-09	whole_gene_KO	optimal	0.684205909944284	optimal	0	0	NA	0
+anaerobic_glucose_formate_nitrate	1e-07	whole_gene_KO	optimal	0.741777329151267	optimal	0	0	NA	0
+anaerobic_glucose_formate_nitrate	1e-08	whole_gene_KO	optimal	0.741777329151244	optimal	0	0	NA	0
+anaerobic_glucose_formate_nitrate	1e-09	whole_gene_KO	optimal	0.741777329151244	optimal	0	0	NA	0
+anaerobic_formate_nitrate	1e-07	whole_gene_KO	optimal	0.0154867773333083	optimal	0.0154867773333092	1.00000000000005	NA	1
+anaerobic_formate_nitrate	1e-08	whole_gene_KO	optimal	0.0154867548186559	optimal	0	0	NA	0
+anaerobic_formate_nitrate	1e-09	whole_gene_KO	optimal	0.0154867548186564	optimal	0	0	NA	0

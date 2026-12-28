@@ -1,0 +1,66 @@
+{
+  "commit": "d7a1242ad22cc3d855c010c1f2ef194568ba9283",
+  "source": "https://raw.githubusercontent.com/EdwardCatoiu/Alleleome/d7a1242ad22cc3d855c010c1f2ef194568ba9283/Datasets/DatasetS5/DatasetS5-ALE_and_LTEE_mutations.xlsx",
+  "public_sha256": "952979086f9316c92b778a34136e5676907577655bd51011d95d049aeef8d730",
+  "openpyxl": "3.1.5",
+  "public_profile": {
+    "sheets": {
+      "Description": {
+        "populated_rows": 10,
+        "populated_cells": 31,
+        "columns": 6,
+        "ordered_values_sha256": "5b2a4d6b852329afef13ccc39128894c7810c7dcebfa06ba2d9c1ac7dbd2aa80"
+      },
+      "DataS5A_ALE_mutations": {
+        "populated_rows": 45415,
+        "populated_cells": 1134575,
+        "data_rows": 45413,
+        "columns": 29,
+        "ordered_values_sha256": "770c94fd969f5d7bfb952455b13698b16d3dc3e34e32d614bb1f8eb98e58c5f8"
+      },
+      "DataS5B_LTEE_mutations": {
+        "populated_rows": 10576,
+        "populated_cells": 274952,
+        "data_rows": 10574,
+        "columns": 26,
+        "ordered_values_sha256": "1e550433157dac7538e7c6fd1f0a530a7d7bdf824b279bfe67445955a18a7d07"
+      }
+    },
+    "ALE_flags": {
+      "pub": 7392,
+      "priv": 38021
+    }
+  },
+  "method": "For each populated row in workbook order, SHA-256 over UTF-8 compact JSON [Excel row number, array of native cell values] plus LF. Include null positions in populated rows. Read cached values. Exclude formatting, formulas as expressions, document properties and empty rows.",
+  "scope": "Dataset S5 only. This check does not recreate GPS-2M tiers, condition annotations or structure mappings.",
+  "archived_sha256": "938f855545821fadc71a55850475bd88bb91c098bbbbb2ed2608da7a765929e1",
+  "archived_profile": {
+    "sheets": {
+      "Description": {
+        "populated_rows": 10,
+        "populated_cells": 31,
+        "columns": 6,
+        "ordered_values_sha256": "5b2a4d6b852329afef13ccc39128894c7810c7dcebfa06ba2d9c1ac7dbd2aa80"
+      },
+      "DataS5A_ALE_mutations": {
+        "populated_rows": 45415,
+        "populated_cells": 1134575,
+        "data_rows": 45413,
+        "columns": 29,
+        "ordered_values_sha256": "770c94fd969f5d7bfb952455b13698b16d3dc3e34e32d614bb1f8eb98e58c5f8"
+      },
+      "DataS5B_LTEE_mutations": {
+        "populated_rows": 10576,
+        "populated_cells": 274952,
+        "data_rows": 10574,
+        "columns": 26,
+        "ordered_values_sha256": "1e550433157dac7538e7c6fd1f0a530a7d7bdf824b279bfe67445955a18a7d07"
+      }
+    },
+    "ALE_flags": {
+      "pub": 7392,
+      "priv": 38021
+    }
+  },
+  "ordered_values_equal": true
+}

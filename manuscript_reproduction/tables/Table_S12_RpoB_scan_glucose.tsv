@@ -1,0 +1,10 @@
+allele	status	stock	cluster	aa_change	qualifying_sequence_backgrounds	glucose_reads_total	glucose_stop_99_cutoff	MSE_both_le_0p1	slope	mse	notebook_lower	notebook_upper	notebook_IQR_class	untrimmed_lower	untrimmed_upper	untrimmed_class	PAM_only_IQR_class	MSE_both_IQR_class	outside_central_95pct_threshold_resamples
+E546V	exact_PAM_matched_glucose	A	A83T,C135G	E546V,T563T	25	1402163	919.6	True	0.147045857	0.010578543	-0.0166320801598	0.0105694138918	above	-0.0328338326583	0.0280183878105	above	above	above	True
+E546V	exact_PAM_matched_glucose	B	A83T,C135G	E546V,T563T	25	1402163	919.6	True	0.137471642	0.019165433	-0.0170729161983	0.012977752737	above	-0.0306564798991	0.0263915553235	above	above	above	True
+I572F	exact_PAM_matched_glucose	A	A160T,C135G	I572F,T563T	2	30910	919.6	True	-0.052247361	0.02274167	-0.0166320801598	0.0105694138918	below	-0.0328338326583	0.0280183878105	below	below	below	True
+I572F	exact_PAM_matched_glucose	B	A160T,C135G	I572F,T563T	2	30910	919.6	True	-0.053641316	0.010003118	-0.0170729161983	0.012977752737	below	-0.0306564798991	0.0263915553235	below	below	below	True
+I572L	exact_PAM_matched_glucose	A	A160C,C135G	I572L,T563T	1	8096	919.6	True	0.016290466	0.013007103	-0.0166320801598	0.0105694138918	above	-0.0328338326583	0.0280183878105	within	above	above	True
+I572L	exact_PAM_matched_glucose	B	A160C,C135G	I572L,T563T	1	8096	919.6	True	0.023865325	0.001936503	-0.0170729161983	0.012977752737	above	-0.0306564798991	0.0263915553235	within	above	above	True
+I572N	exact_PAM_matched_glucose	A	T161A,C135G	I572N,T563T	8	111660	919.6	True	0.031593432	0.003684123	-0.0166320801598	0.0105694138918	above	-0.0328338326583	0.0280183878105	above	above	above	True
+I572N	exact_PAM_matched_glucose	B	T161A,C135G	I572N,T563T	8	111660	919.6	True	0.029552643	0.001901099	-0.0170729161983	0.012977752737	above	-0.0306564798991	0.0263915553235	above	above	above	True
+I966S	outside_assayed_region				0														

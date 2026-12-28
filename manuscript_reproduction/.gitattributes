@@ -1,0 +1,2 @@
+# Matplotlib SVG exports contain whitespace in path data.
+*.svg whitespace=-trailing-space

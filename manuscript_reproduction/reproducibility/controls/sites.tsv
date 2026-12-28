@@ -1,0 +1,1913 @@
+cohort	site_key	protein	pdb	chain	residue_number	insertion	assembly	aa	aa_group	decile	partner	direct_transition_contact_3a	interface_contact_5a	interface_near_8a	metal_adjacent_interface_10a	metal_adjacent_interface_8a	transition_metal_near_8a
+LTEE	P00363|281|6B58|C|280	P00363	6B58	C	280		repair	K	positive	5	outside	0	0	0	0	0	0
+LTEE	P00363|395|6B58|C|394	P00363	6B58	C	394		repair	N	polar	7	outside	0	0	0	0	0	0
+LTEE	P00363|553|6B58|C|552	P00363	6B58	C	552		repair	L	hydrophobic	10	outside	0	0	0	0	0	0
+LTEE	P00452|233|8VHU|A|233	P00452	8VHU	A	233		original	S	polar	4	amino_acid	0	0	1	0	0	0
+LTEE	P00452|427|8VHU|A|427	P00452	8VHU	A	427		original	D	negative	6	outside	0	0	0	0	0	0
+LTEE	P00452|431|8VHU|A|431	P00452	8VHU	A	431		original	A	hydrophobic	6	outside	0	0	0	0	0	0
+LTEE	P00452|531|8VHU|A|531	P00452	8VHU	A	531		original	Y	aromatic	8	outside	0	0	0	0	0	0
+LTEE	P00490|347|2AZD|A|346	P00490	2AZD	A	346		original	T	polar	5	outside	0	0	0	0	0	0
+LTEE	P00490|483|2AZD|A|482	P00490	2AZD	A	482		original	Q	polar	7	outside	0	0	0	0	0	0
+LTEE	P00490|649|2AZD|A|648	P00490	2AZD	A	648		original	L	hydrophobic	9	outside	0	0	0	0	0	0
+LTEE	P00490|779|2AZD|A|778	P00490	2AZD	A	778		original	F	aromatic	10	outside	0	0	0	0	0	0
+LTEE	P00582|861|2KFZ|A|861	P00582	2KFZ	A	861		original	I	hydrophobic	9	outside	0	0	0	0	0	0
+LTEE	P00634|219|3TG0|D|197	P00634	3TG0	D	197		repair	N	polar	5	outside	0	0	0	0	0	0
+LTEE	P00634|403|3TG0|D|381	P00634	3TG0	D	381		repair	T	polar	9	amino_acid	0	1	1	0	0	0
+LTEE	P00634|413|3TG0|D|391	P00634	3TG0	D	391		repair	N	polar	9	amino_acid	0	0	1	0	0	0
+LTEE	P00722|20|4V45|A|19	P00722	4V45	A	19		original	P	special	1	amino_acid	0	0	1	0	0	0
+LTEE	P00722|31|4V45|A|30	P00722	4V45	A	30		original	H	positive	1	outside	0	0	0	0	0	0
+LTEE	P00722|577|4V45|A|576	P00722	4V45	A	576		original	I	hydrophobic	6	outside	0	0	0	0	0	0
+LTEE	P00722|87|4V45|A|86	P00722	4V45	A	86		original	V	hydrophobic	1	outside	0	0	0	0	0	0
+LTEE	P00722|992|4V45|A|991	P00722	4V45	A	991		original	M	hydrophobic	10	outside	0	0	0	0	0	0
+LTEE	P00805|194|6EOK|C|172	P00805	6EOK	C	172		original	K	positive	5	amino_acid	0	1	1	0	0	0
+LTEE	P00805|342|6EOK|C|320	P00805	6EOK	C	320		original	Q	polar	10	outside	0	0	0	0	0	0
+LTEE	P00811|122|2HDS|A|106	P00811	2HDS	A	106		original	L	hydrophobic	3	outside	0	0	0	0	0	0
+LTEE	P00811|207|2HDS|A|191	P00811	2HDS	A	191		original	V	hydrophobic	6	outside	0	0	0	0	0	0
+LTEE	P00811|228|2HDS|A|212	P00811	2HDS	A	212		original	S	polar	6	outside	0	0	0	0	0	0
+LTEE	P00811|239|2HDS|A|223	P00811	2HDS	A	223		original	V	hydrophobic	7	outside	0	0	0	0	0	0
+LTEE	P00811|250|2HDS|A|234	P00811	2HDS	A	234		original	V	hydrophobic	7	outside	0	0	0	0	0	0
+LTEE	P00811|264|2HDS|A|248	P00811	2HDS	A	248		original	L	hydrophobic	7	outside	0	0	0	0	0	0
+LTEE	P00811|335|2HDS|A|319	P00811	2HDS	A	319		original	T	polar	9	outside	0	0	0	0	0	0
+LTEE	P00861|334|1KNW|A|334	P00861	1KNW	A	334		original	E	negative	8	outside	0	0	0	0	0	0
+LTEE	P00861|364|1KNW|A|364	P00861	1KNW	A	364		original	V	hydrophobic	9	amino_acid	0	0	1	0	0	0
+LTEE	P00861|3|1KNW|A|3	P00861	1KNW	A	3		original	H	positive	1	outside	0	0	0	0	0	0
+LTEE	P00864|155|1JQN|A|155	P00864	1JQN	A	155		original	N	polar	2	outside	0	0	0	0	0	0
+LTEE	P00864|225|1JQN|A|225	P00864	1JQN	A	225		original	N	polar	3	outside	0	0	0	0	0	0
+LTEE	P00864|370|1JQN|A|370	P00864	1JQN	A	370		original	I	hydrophobic	5	amino_acid	0	1	1	0	0	0
+LTEE	P00864|435|1JQN|A|435	P00864	1JQN	A	435		original	N	polar	5	amino_acid	0	0	1	0	0	0
+LTEE	P00864|440|1JQN|A|440	P00864	1JQN	A	440		original	L	hydrophobic	5	amino_acid	0	1	1	0	0	0
+LTEE	P00864|468|1JQN|A|468	P00864	1JQN	A	468		original	S	polar	6	outside	0	0	0	0	0	0
+LTEE	P00864|470|1JQN|A|470	P00864	1JQN	A	470		original	A	hydrophobic	6	outside	0	0	0	0	0	0
+LTEE	P00903|78|8RP6|AAA|78	P00903	8RP6	AAA	78		original	V	hydrophobic	5	outside	0	0	0	0	0	1
+LTEE	P00957|197|3HXY|A|196	P00957	3HXY	A	196		original	P	special	5	outside	0	0	0	0	0	0
+LTEE	P00957|201|3HXY|A|200	P00957	3HXY	A	200		original	P	special	5	outside	0	0	0	0	0	0
+LTEE	P00957|320|3HXY|A|319	P00957	3HXY	A	319		original	H	positive	8	outside	0	0	0	0	0	0
+LTEE	P00959|143|3H99|A|142	P00959	3H99	A	142		original	K	positive	3	outside	0	0	0	0	0	0
+LTEE	P00959|182|3H99|A|181	P00959	3H99	A	181		original	T	polar	4	outside	0	0	0	0	0	0
+LTEE	P00959|351|3H99|A|350	P00959	3H99	A	350		original	F	aromatic	7	outside	0	0	0	0	0	0
+LTEE	P00959|369|3H99|A|368	P00959	3H99	A	368		original	D	negative	7	outside	0	0	0	0	0	0
+LTEE	P00959|421|3H99|A|420	P00959	3H99	A	420		original	T	polar	8	outside	0	0	0	0	0	0
+LTEE	P00959|422|3H99|A|421	P00959	3H99	A	421		original	F	aromatic	8	outside	0	0	0	0	0	0
+LTEE	P00959|487|3H99|A|486	P00959	3H99	A	486		original	V	hydrophobic	9	outside	0	0	0	0	0	0
+LTEE	P00960|13|7YSE|B|13	P00960	7YSE	B	13		original	I	hydrophobic	1	amino_acid	0	1	1	0	0	0
+LTEE	P00961|643|7YSE|D|643	P00961	7YSE	D	643		original	E	negative	10	outside	0	0	0	0	0	0
+LTEE	P00968|1003|1JDB|K|1002	P00968	1JDB	K	1002		original	D	negative	10	outside	0	0	0	0	0	0
+LTEE	P00968|1048|1JDB|K|1047	P00968	1JDB	K	1047		original	F	aromatic	10	outside	0	0	0	0	0	0
+LTEE	P00968|1070|1JDB|K|1069	P00968	1JDB	K	1069		original	A	hydrophobic	10	outside	0	0	0	0	0	0
+LTEE	P00968|321|1JDB|K|320	P00968	1JDB	K	320		original	K	positive	4	outside	0	0	0	0	0	0
+LTEE	P00968|389|1JDB|K|388	P00968	1JDB	K	388		original	R	positive	4	amino_acid	0	1	1	0	0	0
+LTEE	P00968|802|1JDB|K|801	P00968	1JDB	K	801		original	S	polar	8	outside	0	0	0	0	0	0
+LTEE	P00968|937|1JDB|K|936	P00968	1JDB	K	936		original	S	polar	9	outside	0	0	0	0	0	0
+LTEE	P02358|63|9Q87|F|63	P02358	9Q87	F	63		original	N	polar	7	amino_acid	0	0	1	0	0	0
+LTEE	P02359|78|8UX8|L|78	P02359	8UX8	L	78		original	R	positive	6	nucleotide	0	1	1	0	0	0
+LTEE	P02413|17|7O1C|BL|17	P02413	7O1C	BL	17		original	K	positive	2	nucleotide	0	1	1	0	0	0
+LTEE	P02413|74|7O1C|BL|74	P02413	7O1C	BL	74		original	T	polar	6	nucleotide	0	0	1	0	0	0
+LTEE	P02920|168|2CFQ|A|168	P02920	2CFQ	A	168		original	F	aromatic	5	outside	0	0	0	0	0	0
+LTEE	P02920|373|2CFQ|A|373	P02920	2CFQ	A	373		original	Y	aromatic	9	outside	0	0	0	0	0	0
+LTEE	P02920|63|2CFQ|A|63	P02920	2CFQ	A	63		original	F	aromatic	2	outside	0	0	0	0	0	0
+LTEE	P02930|161|2WMZ|A|139	P02930	2WMZ	A	139		original	Q	polar	4	outside	0	0	0	0	0	0
+LTEE	P02930|174|2WMZ|A|152	P02930	2WMZ	A	152		original	T	polar	4	amino_acid	0	1	1	0	0	0
+LTEE	P02930|179|2WMZ|A|157	P02930	2WMZ	A	157		original	A	hydrophobic	4	amino_acid	0	0	1	0	0	0
+LTEE	P02930|183|2WMZ|A|161	P02930	2WMZ	A	161		original	Y	aromatic	4	amino_acid	0	0	1	0	0	0
+LTEE	P02930|384|2WMZ|A|362	P02930	2WMZ	A	362		original	Y	aromatic	9	amino_acid	0	0	1	0	0	0
+LTEE	P02943|106|1AF6|A|81	P02943	1AF6	A	81		original	F	aromatic	2	amino_acid	0	1	1	0	0	0
+LTEE	P02943|158|1AF6|A|133	P02943	1AF6	A	133		original	D	negative	4	outside	0	0	0	0	0	0
+LTEE	P02943|170|1AF6|A|145	P02943	1AF6	A	145		original	R	positive	4	amino_acid	0	1	1	0	0	0
+LTEE	P02943|188|1AF6|A|163	P02943	1AF6	A	163		original	Y	aromatic	4	outside	0	0	0	0	0	0
+LTEE	P02943|241|1AF6|A|216	P02943	1AF6	A	216		original	T	polar	6	outside	0	0	0	0	0	0
+LTEE	P03018|181|2IS6|A|181	P03018	2IS6	A	181		original	C	sulfur	3	outside	0	0	0	0	0	0
+LTEE	P03018|228|2IS6|A|228	P03018	2IS6	A	228		original	I	hydrophobic	4	outside	0	0	0	0	0	0
+LTEE	P03018|628|2IS6|A|628	P03018	2IS6	A	628		original	R	positive	10	outside	0	0	0	0	0	0
+LTEE	P03018|641|2IS6|A|641	P03018	2IS6	A	641		original	V	hydrophobic	10	outside	0	0	0	0	0	0
+LTEE	P03023|130|1TLF|A|130	P03023	1TLF	A	130		original	D	negative	3	outside	0	0	0	0	0	0
+LTEE	P03023|238|1TLF|A|238	P03023	1TLF	A	238		original	V	hydrophobic	7	outside	0	0	0	0	0	0
+LTEE	P03023|294|1TLF|A|294	P03023	1TLF	A	294		original	R	positive	8	outside	0	0	0	0	0	0
+LTEE	P03819|291|8BXG|A|291	P03819	8BXG	A	291		original	E	negative	6	outside	0	0	0	0	0	0
+LTEE	P03819|493|8BXG|A|493	P03819	8BXG	A	493		original	I	hydrophobic	9	amino_acid	0	0	1	0	0	0
+LTEE	P03819|532|8BXG|A|532	P03819	8BXG	A	532		original	S	polar	10	amino_acid	0	1	1	0	0	0
+LTEE	P03959|162|7ZRK|A|162	P03959	7ZRK	A	162		original	T	polar	3	outside	0	0	0	0	0	0
+LTEE	P03959|264|7ZRK|A|264	P03959	7ZRK	A	264		original	T	polar	5	outside	0	0	0	0	0	0
+LTEE	P03959|331|7ZRK|A|331	P03959	7ZRK	A	331		original	V	hydrophobic	6	amino_acid	0	1	1	0	0	0
+LTEE	P03959|527|7ZRK|A|527	P03959	7ZRK	A	527		original	F	aromatic	10	amino_acid	0	0	1	0	0	0
+LTEE	P03959|530|7ZRK|A|530	P03959	7ZRK	A	530		original	L	hydrophobic	10	amino_acid	0	1	1	0	0	0
+LTEE	P03960|110|7BGY|B|110	P03960	7BGY	B	110		original	R	positive	2	outside	0	0	0	0	0	0
+LTEE	P03960|251|7BGY|B|251	P03960	7BGY	B	251		original	S	polar	4	outside	0	0	0	0	0	0
+LTEE	P03960|353|7BGY|B|353	P03960	7BGY	B	353		original	V	hydrophobic	6	outside	0	0	0	0	0	0
+LTEE	P03960|41|7BGY|B|41	P03960	7BGY	B	41		original	I	hydrophobic	1	amino_acid	0	1	1	0	0	0
+LTEE	P03960|428|7BGY|B|428	P03960	7BGY	B	428		original	A	hydrophobic	7	outside	0	0	0	0	0	0
+LTEE	P04079|164|1GPM|A|164	P04079	1GPM	A	164		original	P	special	4	outside	0	0	0	0	0	0
+LTEE	P04079|450|1GPM|A|450	P04079	1GPM	A	450		original	V	hydrophobic	9	amino_acid	0	0	1	0	0	0
+LTEE	P04395|148|1DIZ|A|148	P04395	1DIZ	A	148		original	D	negative	6	outside	0	0	0	0	0	0
+LTEE	P04395|5|1DIZ|A|5	P04395	1DIZ	A	5		original	N	polar	1	outside	0	0	0	0	0	0
+LTEE	P04395|90|1DIZ|A|90	P04395	1DIZ	A	90		original	I	hydrophobic	4	outside	0	0	0	0	0	0
+LTEE	P04425|194|1GSA|A|194	P04425	1GSA	A	194		original	Y	aromatic	7	amino_acid	0	1	1	0	0	0
+LTEE	P04425|280|1GSA|A|280	P04425	1GSA	A	280		original	T	polar	9	outside	0	0	0	0	0	0
+LTEE	P04425|41|1GSA|A|41	P04425	1GSA	A	41		original	G	special	2	amino_acid	0	1	1	0	0	0
+LTEE	P04805|392|8I9I|A|392	P04805	8I9I	A	392		original	R	positive	9	outside	0	0	0	0	0	0
+LTEE	P04825|25|4XN8|A|25	P04825	4XN8	A	25		original	L	hydrophobic	1	outside	0	0	0	0	0	0
+LTEE	P04825|367|4XN8|A|367	P04825	4XN8	A	367		original	D	negative	5	outside	0	0	0	0	0	0
+LTEE	P04825|402|4XN8|A|402	P04825	4XN8	A	402		original	K	positive	5	outside	0	0	0	0	0	0
+LTEE	P04825|518|4XN8|A|518	P04825	4XN8	A	518		original	T	polar	6	outside	0	0	0	0	0	0
+LTEE	P04951|182|3K8D|A|182	P04951	3K8D	A	182		original	L	hydrophobic	8	outside	0	0	0	0	0	0
+LTEE	P04995|39|2QXF|A|39	P04995	2QXF	A	39		original	E	negative	1	outside	0	0	0	0	0	0
+LTEE	P05020|95|2Z26|A|94	P05020	2Z26	A	94		original	N	polar	3	outside	0	0	0	0	0	0
+LTEE	P05050|107|3I3Q|A|107	P05050	3I3Q	A	107		original	A	hydrophobic	5	outside	0	0	0	0	0	0
+LTEE	P05050|193|3I3Q|A|193	P05050	3I3Q	A	193		original	K	positive	9	outside	0	0	0	0	0	0
+LTEE	P05100|28|1NKU|A|28	P05100	1NKU	A	28		original	S	polar	2	outside	0	0	0	0	0	0
+LTEE	P05458|129|1Q2L|A|129	P05458	1Q2L	A	129		original	F	aromatic	2	outside	0	0	0	0	0	0
+LTEE	P05458|249|1Q2L|A|249	P05458	1Q2L	A	249		original	A	hydrophobic	3	outside	0	0	0	0	0	0
+LTEE	P05458|325|1Q2L|A|325	P05458	1Q2L	A	325		original	D	negative	4	outside	0	0	0	0	0	0
+LTEE	P05458|391|1Q2L|A|391	P05458	1Q2L	A	391		original	E	negative	4	outside	0	0	0	0	0	0
+LTEE	P05458|491|1Q2L|A|491	P05458	1Q2L	A	491		original	K	positive	5	outside	0	0	0	0	0	0
+LTEE	P05458|632|1Q2L|A|632	P05458	1Q2L	A	632		original	D	negative	7	outside	0	0	0	0	0	0
+LTEE	P05458|737|1Q2L|A|737	P05458	1Q2L	A	737		original	V	hydrophobic	8	outside	0	0	0	0	0	0
+LTEE	P05458|827|1Q2L|A|827	P05458	1Q2L	A	827		original	F	aromatic	9	outside	0	0	0	0	0	0
+LTEE	P05458|876|1Q2L|A|876	P05458	1Q2L	A	876		original	L	hydrophobic	10	outside	0	0	0	0	0	0
+LTEE	P05523|139|1K82|A|138	P05523	1K82	A	138		original	N	polar	6	outside	0	0	0	0	0	0
+LTEE	P05523|30|1K82|A|29	P05523	1K82	A	29		original	N	polar	2	nucleotide	0	0	1	0	0	0
+LTEE	P05793|189|3ULK|A|189	P05793	3ULK	A	189		original	A	hydrophobic	4	outside	0	0	0	0	0	0
+LTEE	P05793|30|3ULK|A|30	P05793	3ULK	A	30		original	D	negative	1	amino_acid	0	0	1	0	0	0
+LTEE	P05793|405|3ULK|A|405	P05793	3ULK	A	405		original	R	positive	9	outside	0	0	0	0	0	0
+LTEE	P05852|205|4WQ5|B|205	P05852	4WQ5	B	205		repair	P	special	7	outside	0	0	0	0	0	0
+LTEE	P05852|207|4WQ5|B|207	P05852	4WQ5	B	207		repair	L	hydrophobic	7	outside	0	0	0	0	0	0
+LTEE	P05852|295|4WQ5|B|295	P05852	4WQ5	B	295		repair	P	special	9	outside	0	0	0	0	0	0
+LTEE	P06129|155|3M8D|A|135	P06129	3M8D	A	135		original	E	negative	3	outside	0	0	0	0	0	0
+LTEE	P06134|115|1U8B|A|115	P06134	1U8B	A	115		original	H	positive	9	nucleotide	0	1	1	0	0	0
+LTEE	P06134|23|1U8B|A|23	P06134	1U8B	A	23		original	A	hydrophobic	2	outside	0	0	0	0	0	0
+LTEE	P06134|95|1U8B|A|95	P06134	1U8B	A	95		original	E	negative	7	outside	0	0	0	0	0	0
+LTEE	P06611|18|4R9U|C|18	P06611	4R9U	C	18		original	P	special	1	outside	0	0	0	0	0	0
+LTEE	P06611|95|4R9U|C|95	P06611	4R9U	C	95		original	T	polar	4	amino_acid	0	0	1	0	0	0
+LTEE	P06612|127|9GDA|F|127	P06612	9GDA	F	127		original	I	hydrophobic	2	outside	0	0	0	0	0	0
+LTEE	P06612|200|9GDA|F|200	P06612	9GDA	F	200		original	A	hydrophobic	3	outside	0	0	0	0	0	0
+LTEE	P06612|25|9GDA|F|25	P06612	9GDA	F	25		original	Y	aromatic	1	nucleotide	0	0	1	0	0	0
+LTEE	P06612|314|9GDA|F|314	P06612	9GDA	F	314		original	A	hydrophobic	4	outside	0	0	0	0	0	0
+LTEE	P06612|33|9GDA|F|33	P06612	9GDA	F	33		original	H	positive	1	outside	0	0	0	0	0	0
+LTEE	P06612|34|9GDA|F|34	P06612	9GDA	F	34		original	I	hydrophobic	1	outside	0	0	0	0	0	0
+LTEE	P06612|379|9GDA|F|379	P06612	9GDA	F	379		original	S	polar	5	outside	0	0	0	0	0	0
+LTEE	P06612|509|9GDA|F|509	P06612	9GDA	F	509		original	Y	aromatic	6	outside	0	0	0	0	0	0
+LTEE	P06612|534|9GDA|F|534	P06612	9GDA	F	534		original	F	aromatic	7	outside	0	0	0	0	0	0
+LTEE	P06612|652|9GDA|F|652	P06612	9GDA	F	652		original	E	negative	8	outside	0	0	0	0	0	0
+LTEE	P06612|671|9GDA|F|671	P06612	9GDA	F	671		original	S	polar	8	outside	0	0	0	0	0	0
+LTEE	P06612|680|9GDA|F|680	P06612	9GDA	F	680		original	L	hydrophobic	8	outside	0	0	0	0	0	0
+LTEE	P06612|6|9GDA|F|6	P06612	9GDA	F	6		original	V	hydrophobic	1	outside	0	0	0	0	0	0
+LTEE	P06612|773|9GDA|F|773	P06612	9GDA	F	773		original	R	positive	9	nucleotide	0	1	1	0	0	0
+LTEE	P06612|77|9GDA|F|77	P06612	9GDA	F	77		original	H	positive	1	outside	0	0	0	0	0	0
+LTEE	P06612|792|9GDA|F|792	P06612	9GDA	F	792		original	T	polar	10	nucleotide	0	1	1	0	0	0
+LTEE	P06721|13|4ITX|B|13	P06721	4ITX	B	13		original	A	hydrophobic	1	amino_acid	0	0	1	0	0	0
+LTEE	P06721|199|4ITX|B|199	P06721	4ITX	B	199		original	F	aromatic	5	outside	0	0	0	0	0	0
+LTEE	P06971|140|1FI1|A|107	P06971	1FI1	A	107		original	N	polar	2	outside	0	0	0	0	0	0
+LTEE	P06971|182|1FI1|A|149	P06971	1FI1	A	149		original	L	hydrophobic	2	outside	0	0	0	0	0	0
+LTEE	P06971|245|1FI1|A|212	P06971	1FI1	A	212		original	R	positive	3	outside	0	0	0	0	0	0
+LTEE	P06971|277|1FI1|A|244	P06971	1FI1	A	244		original	Y	aromatic	4	outside	0	0	0	0	0	0
+LTEE	P06971|366|1FI1|A|333	P06971	1FI1	A	333		original	A	hydrophobic	5	outside	0	0	0	0	0	0
+LTEE	P06971|623|1FI1|A|601	P06971	1FI1	A	601		original	Y	aromatic	9	outside	0	0	0	0	0	0
+LTEE	P06999|115|3UMO|A|115	P06999	3UMO	A	115		original	E	negative	4	outside	0	0	0	0	0	0
+LTEE	P06999|236|3UMO|A|236	P06999	3UMO	A	236		original	E	negative	8	outside	0	0	0	0	0	0
+LTEE	P07003|140|3EYA|A|140	P07003	3EYA	A	140		original	V	hydrophobic	3	amino_acid	0	1	1	0	0	0
+LTEE	P07003|383|3EYA|A|383	P07003	3EYA	A	383		original	P	special	8	outside	0	0	0	0	0	0
+LTEE	P07003|396|3EYA|A|396	P07003	3EYA	A	396		original	K	positive	8	outside	0	0	0	0	0	0
+LTEE	P07003|89|3EYA|A|89	P07003	3EYA	A	89		original	H	positive	2	outside	0	0	0	0	0	0
+LTEE	P07014|179|2WDQ|B|179	P07014	2WDQ	B	179		original	Y	aromatic	8	outside	0	0	0	0	0	0
+LTEE	P07014|221|2WDQ|B|221	P07014	2WDQ	B	221		original	N	polar	10	amino_acid	0	1	1	1	1	1
+LTEE	P07014|66|2WDQ|B|66	P07014	2WDQ	B	66		original	N	polar	3	amino_acid	0	1	1	0	0	0
+LTEE	P07024|109|1HPU|A|109	P07024	1HPU	A	109		original	Y	aromatic	2	outside	0	0	0	0	0	0
+LTEE	P07024|207|1HPU|A|207	P07024	1HPU	A	207		original	E	negative	4	outside	0	0	0	0	0	0
+LTEE	P07024|221|1HPU|A|221	P07024	1HPU	A	221		original	Y	aromatic	4	outside	0	0	0	0	0	0
+LTEE	P07024|517|1HPU|A|517	P07024	1HPU	A	517		original	N	polar	10	outside	0	0	0	0	0	0
+LTEE	P07102|89|4TSR|A|67	P07102	4TSR	A	67		original	V	hydrophobic	2	outside	0	0	0	0	0	0
+LTEE	P07363|168|1FFW|B|168	P07363	1FFW	B	168		original	K	positive	2	amino_acid	0	1	1	0	0	0
+LTEE	P07395|469|6P24|D|469	P07395	6P24	D	469		original	Y	aromatic	6	outside	0	0	0	0	0	0
+LTEE	P07649|123|2NQP|A|123	P07649	2NQP	A	123		repair	Y	aromatic	5	amino_acid	0	1	1	0	0	0
+LTEE	P07649|186|2NQP|A|186	P07649	2NQP	A	186		repair	H	positive	7	amino_acid	0	1	1	0	0	0
+LTEE	P07649|216|2NQP|A|216	P07649	2NQP	A	216		repair	A	hydrophobic	8	outside	0	0	0	0	0	0
+LTEE	P07813|124|3ZGZ|A|124	P07813	3ZGZ	A	124		original	E	negative	2	outside	0	0	0	0	0	0
+LTEE	P07822|144|1EFD|N|144	P07822	1EFD	N	144		original	L	hydrophobic	5	outside	0	0	0	0	0	0
+LTEE	P07822|266|1EFD|N|266	P07822	1EFD	N	266		original	F	aromatic	9	outside	0	0	0	0	0	0
+LTEE	P08142|196|6LPI|B|196	P08142	6LPI	B	196		repair	F	aromatic	4	outside	0	0	0	0	0	0
+LTEE	P08142|295|6LPI|B|295	P08142	6LPI	B	295		repair	E	negative	6	outside	0	0	0	0	0	0
+LTEE	P08142|55|6LPI|B|55	P08142	6LPI	B	55		repair	I	hydrophobic	1	outside	0	0	0	0	0	0
+LTEE	P08191|156|8BY3|A|135	P08191	8BY3	A	135		original	N	polar	9	amino_acid	0	0	1	0	0	0
+LTEE	P08192|296|1W78|A|296	P08192	1W78	A	296		original	S	polar	8	outside	0	0	0	0	0	0
+LTEE	P08192|78|1W78|A|78	P08192	1W78	A	78		original	V	hydrophobic	2	outside	0	0	0	0	0	0
+LTEE	P08202|294|7CHL|A|293	P08202	7CHL	A	293		original	Q	polar	6	outside	0	0	0	0	0	0
+LTEE	P08312|287|6P24|C|287	P08312	6P24	C	287		original	P	special	9	amino_acid	0	1	1	0	0	0
+LTEE	P08337|89|3A6V|A|89	P08337	3A6V	A	89		original	R	positive	7	outside	0	0	0	0	0	0
+LTEE	P08394|218|1W36|B|218	P08394	1W36	B	218		original	L	hydrophobic	2	amino_acid	0	0	1	0	0	0
+LTEE	P08394|368|1W36|B|368	P08394	1W36	B	368		original	E	negative	4	outside	0	0	0	0	0	0
+LTEE	P08394|517|1W36|B|517	P08394	1W36	B	517		original	T	polar	5	outside	0	0	0	0	0	0
+LTEE	P08394|534|1W36|B|534	P08394	1W36	B	534		original	Q	polar	5	outside	0	0	0	0	0	0
+LTEE	P08394|602|1W36|B|602	P08394	1W36	B	602		original	A	hydrophobic	6	amino_acid	0	0	1	0	0	0
+LTEE	P08394|809|1W36|B|809	P08394	1W36	B	809		original	S	polar	7	outside	0	0	0	0	0	0
+LTEE	P08394|819|1W36|B|819	P08394	1W36	B	819		original	P	special	7	outside	0	0	0	0	0	0
+LTEE	P08394|858|1W36|B|858	P08394	1W36	B	858		original	E	negative	8	outside	0	0	0	0	0	0
+LTEE	P08394|897|1W36|B|897	P08394	1W36	B	897		original	P	special	8	amino_acid	0	0	1	0	0	0
+LTEE	P08622|136|1EXK|A|6	P08622	1EXK	A	6		original	I	hydrophobic	1	outside	0	0	0	0	0	0
+LTEE	P08622|142|1EXK|A|12	P08622	1EXK	A	12		original	E	negative	2	outside	0	0	0	0	0	0
+LTEE	P08622|196|1EXK|A|66	P08622	1EXK	A	66		original	P	special	9	outside	0	0	0	0	0	1
+LTEE	P08660|109|2J0W|A|109	P08660	2J0W	A	109		original	A	hydrophobic	3	outside	0	0	0	0	0	0
+LTEE	P08660|321|2J0W|A|321	P08660	2J0W	A	321		original	S	polar	8	amino_acid	0	1	1	0	0	0
+LTEE	P08660|3|2J0W|A|3	P08660	2J0W	A	3		original	E	negative	1	outside	0	0	0	0	0	0
+LTEE	P08839|418|2HWG|A|418	P08839	2HWG	A	418		original	K	positive	8	outside	0	0	0	0	0	0
+LTEE	P08839|94|2HWG|A|94	P08839	2HWG	A	94		original	K	positive	2	outside	0	0	0	0	0	0
+LTEE	P08997|488|3CV2|B|488	P08997	3CV2	B	488		repair	K	positive	10	outside	0	0	0	0	0	0
+LTEE	P09029|297|1B6S|B|297	P09029	1B6S	B	297		original	L	hydrophobic	9	amino_acid	0	1	1	0	0	0
+LTEE	P09029|34|1B6S|B|34	P09029	1B6S	B	34		original	A	hydrophobic	1	outside	0	0	0	0	0	0
+LTEE	P09147|115|1KVR|A|115	P09147	1KVR	A	115		original	N	polar	4	outside	0	0	0	0	0	0
+LTEE	P09147|312|1KVR|A|312	P09147	1KVR	A	312		original	W	aromatic	10	outside	0	0	0	0	0	0
+LTEE	P09147|46|1KVR|A|46	P09147	1KVR	A	46		original	R	positive	2	outside	0	0	0	0	0	0
+LTEE	P09148|118|1GUP|A|118	P09148	1GUP	A	118		original	T	polar	4	outside	0	0	0	0	0	0
+LTEE	P09148|148|1GUP|A|148	P09148	1GUP	A	148		original	V	hydrophobic	5	amino_acid	0	0	1	0	0	0
+LTEE	P09148|266|1GUP|A|266	P09148	1GUP	A	266		original	Y	aromatic	8	outside	0	0	0	0	0	0
+LTEE	P09148|34|1GUP|A|34	P09148	1GUP	A	34		original	Q	polar	1	amino_acid	0	1	1	1	0	0
+LTEE	P09152|147|1R27|A|146	P09152	1R27	A	146		original	K	positive	1	outside	0	0	0	0	0	0
+LTEE	P09152|232|1R27|A|231	P09152	1R27	A	231		original	W	aromatic	2	outside	0	0	0	0	0	0
+LTEE	P09152|260|1R27|A|259	P09152	1R27	A	259		original	T	polar	2	outside	0	0	0	0	0	0
+LTEE	P09152|429|1R27|A|428	P09152	1R27	A	428		original	E	negative	4	outside	0	0	0	0	0	0
+LTEE	P09152|457|1R27|A|456	P09152	1R27	A	456		original	P	special	4	outside	0	0	0	0	0	0
+LTEE	P09152|473|1R27|A|472	P09152	1R27	A	472		original	T	polar	4	outside	0	0	0	0	0	0
+LTEE	P09152|506|1R27|A|505	P09152	1R27	A	505		original	A	hydrophobic	4	outside	0	0	0	0	0	0
+LTEE	P09152|73|1R27|A|72	P09152	1R27	A	72		original	T	polar	1	amino_acid	0	1	1	0	0	0
+LTEE	P09152|771|1R27|A|770	P09152	1R27	A	770		original	T	polar	7	outside	0	0	0	0	0	0
+LTEE	P0A6C1|208|8RLY|D|208	P0A6C1	8RLY	D	208		repair	G	special	8	outside	0	0	0	0	0	0
+LTEE	P0A6C1|55|8RLY|D|55	P0A6C1	8RLY	D	55		repair	A	hydrophobic	2	outside	0	0	0	0	0	0
+LTEE	P0A6D0|116|1XXA|C|116	P0A6D0	1XXA	C	116		original	G	special	5	amino_acid	0	0	1	0	0	0
+LTEE	P0A6D0|133|1XXA|C|133	P0A6D0	1XXA	C	133		original	T	polar	8	amino_acid	0	1	1	0	0	0
+LTEE	P0A6F1|232|1CE8|B|232	P0A6F1	1CE8	B	232		original	N	polar	7	outside	0	0	0	0	0	0
+LTEE	P0A6F1|39|1CE8|B|39	P0A6F1	1CE8	B	39		original	Y	aromatic	2	amino_acid	0	0	1	0	0	0
+LTEE	P0A6F1|73|1CE8|B|73	P0A6F1	1CE8	B	73		original	S	polar	2	outside	0	0	0	0	0	0
+LTEE	P0A6F3|197|3EZW|A|196	P0A6F3	3EZW	A	196		original	T	polar	4	outside	0	0	0	0	0	0
+LTEE	P0A6F3|88|3EZW|A|87	P0A6F3	3EZW	A	87		original	I	hydrophobic	2	outside	0	0	0	0	0	0
+LTEE	P0A6F5|207|8QXU|H|207	P0A6F5	8QXU	H	207		original	K	positive	4	outside	0	0	0	0	0	0
+LTEE	P0A6H1|134|6WRF|C|134	P0A6H1	6WRF	C	134		original	R	positive	3	amino_acid	0	1	1	0	0	0
+LTEE	P0A6H1|235|6WRF|C|235	P0A6H1	6WRF	C	235		original	F	aromatic	5	amino_acid	0	1	1	0	0	0
+LTEE	P0A6H1|237|6WRF|C|237	P0A6H1	6WRF	C	237		original	Q	polar	5	amino_acid	0	0	1	0	0	0
+LTEE	P0A6H1|242|6WRF|C|242	P0A6H1	6WRF	C	242		original	K	positive	6	outside	0	0	0	0	0	0
+LTEE	P0A6H1|323|6WRF|C|323	P0A6H1	6WRF	C	323		original	I	hydrophobic	8	outside	0	0	0	0	0	0
+LTEE	P0A6H1|93|6WRF|C|93	P0A6H1	6WRF	C	93		original	Y	aromatic	1	amino_acid	0	1	1	0	0	0
+LTEE	P0A6H5|227|1DO0|A|227	P0A6H5	1DO0	A	227		original	E	negative	5	amino_acid	0	1	1	0	0	0
+LTEE	P0A6H5|289|1DO0|A|289	P0A6H5	1DO0	A	289		original	T	polar	7	outside	0	0	0	0	0	0
+LTEE	P0A6H5|340|1DO0|A|340	P0A6H5	1DO0	A	340		original	F	aromatic	8	outside	0	0	0	0	0	0
+LTEE	P0A6H5|350|1DO0|A|350	P0A6H5	1DO0	A	350		original	S	polar	8	amino_acid	0	0	1	0	0	0
+LTEE	P0A6H5|353|1DO0|A|353	P0A6H5	1DO0	A	353		original	V	hydrophobic	8	amino_acid	0	1	1	0	0	0
+LTEE	P0A6H5|380|1DO0|A|380	P0A6H5	1DO0	A	380		original	A	hydrophobic	9	outside	0	0	0	0	0	0
+LTEE	P0A6H5|394|1DO0|A|394	P0A6H5	1DO0	A	394		original	R	positive	9	amino_acid	0	1	1	0	0	0
+LTEE	P0A6H5|395|1DO0|A|395	P0A6H5	1DO0	A	395		original	L	hydrophobic	9	amino_acid	0	0	1	0	0	0
+LTEE	P0A6H5|44|1DO0|A|44	P0A6H5	1DO0	A	44		original	L	hydrophobic	2	amino_acid	0	1	1	0	0	0
+LTEE	P0A6H5|47|1DO0|A|47	P0A6H5	1DO0	A	47		original	E	negative	2	amino_acid	0	1	1	0	0	0
+LTEE	P0A6H5|51|1DO0|A|51	P0A6H5	1DO0	A	51		original	K	positive	2	amino_acid	0	1	1	0	0	0
+LTEE	P0A6H5|68|1DO0|A|68	P0A6H5	1DO0	A	68		original	R	positive	2	amino_acid	0	1	1	0	0	0
+LTEE	P0A6H5|69|1DO0|A|69	P0A6H5	1DO0	A	69		original	R	positive	2	amino_acid	0	1	1	0	0	0
+LTEE	P0A6H5|75|1DO0|A|75	P0A6H5	1DO0	A	75		original	N	polar	2	outside	0	0	0	0	0	0
+LTEE	P0A6I3|191|1ESN|A|191	P0A6I3	1ESN	A	191		original	V	hydrophobic	6	outside	0	0	0	0	0	0
+LTEE	P0A6I3|268|1ESN|A|268	P0A6I3	1ESN	A	268		original	E	negative	9	outside	0	0	0	0	0	0
+LTEE	P0A6I3|302|1ESN|A|302	P0A6I3	1ESN	A	302		original	T	polar	10	outside	0	0	0	0	0	0
+LTEE	P0A6I3|39|1ESN|A|39	P0A6I3	1ESN	A	39		original	L	hydrophobic	2	outside	0	0	0	0	0	0
+LTEE	P0A6I6|68|6CCK|A|68	P0A6I6	6CCK	A	68		original	V	hydrophobic	5	outside	0	0	0	0	0	0
+LTEE	P0A6K3|65|2AI8|A|64	P0A6K3	2AI8	A	64		original	E	negative	4	outside	0	0	0	0	0	0
+LTEE	P0A6L2|211|3DU0|A|211	P0A6L2	3DU0	A	211		original	A	hydrophobic	8	outside	0	0	0	0	0	0
+LTEE	P0A6L2|94|3DU0|A|94	P0A6L2	3DU0	A	94		original	D	negative	4	outside	0	0	0	0	0	0
+LTEE	P0A6L4|113|2WNN|B|113	P0A6L4	2WNN	B	113		original	F	aromatic	4	amino_acid	0	1	1	0	0	0
+LTEE	P0A6L4|209|2WNN|B|209	P0A6L4	2WNN	B	209		original	T	polar	8	outside	0	0	0	0	0	0
+LTEE	P0A6M4|134|1JKE|A|134	P0A6M4	1JKE	A	134		original	V	hydrophobic	10	amino_acid	0	1	1	0	0	0
+LTEE	P0A6M8|216|4V9O|BV|216	P0A6M8	4V9O	BV	216		original	N	polar	3	outside	0	0	0	0	0	0
+LTEE	P0A6M8|449|4V9O|BV|449	P0A6M8	4V9O	BV	449		original	T	polar	7	amino_acid	0	1	1	0	0	0
+LTEE	P0A6M8|81|4V9O|BV|81	P0A6M8	4V9O	BV	81		original	P	special	2	outside	0	0	0	0	0	0
+LTEE	P0A6P9|133|5OHG|B|133	P0A6P9	5OHG	B	133		original	H	positive	4	amino_acid	0	0	1	0	0	0
+LTEE	P0A6P9|387|5OHG|B|387	P0A6P9	5OHG	B	387		original	T	polar	9	outside	0	0	0	0	0	0
+LTEE	P0A6R0|172|6X7R|A|172	P0A6R0	6X7R	A	172		original	P	special	6	outside	0	0	0	0	0	0
+LTEE	P0A6R0|198|6X7R|A|198	P0A6R0	6X7R	A	198		original	N	polar	7	amino_acid	0	0	1	0	0	0
+LTEE	P0A6U8|12|3CX4|A|12	P0A6U8	3CX4	A	12		original	P	special	1	outside	0	0	0	0	0	0
+LTEE	P0A6U8|155|3CX4|A|155	P0A6U8	3CX4	A	155		original	K	positive	4	outside	0	0	0	0	0	0
+LTEE	P0A6U8|156|3CX4|A|156	P0A6U8	3CX4	A	156		original	S	polar	4	outside	0	0	0	0	0	0
+LTEE	P0A6U8|331|3CX4|A|331	P0A6U8	3CX4	A	331		original	D	negative	7	outside	0	0	0	0	0	0
+LTEE	P0A6V5|105|1GN0|A|105	P0A6V5	1GN0	A	105		original	A	hydrophobic	10	outside	0	0	0	0	0	0
+LTEE	P0A6W9|10|2D33|A|10	P0A6W9	2D33	A	10		original	A	hydrophobic	1	outside	0	0	0	0	0	0
+LTEE	P0A6W9|175|2D33|A|175	P0A6W9	2D33	A	175		original	K	positive	4	outside	0	0	0	0	0	0
+LTEE	P0A6W9|193|2D33|A|193	P0A6W9	2D33	A	193		original	V	hydrophobic	4	outside	0	0	0	0	0	0
+LTEE	P0A6W9|194|2D33|A|194	P0A6W9	2D33	A	194		original	I	hydrophobic	4	outside	0	0	0	0	0	0
+LTEE	P0A6W9|259|2D33|A|259	P0A6W9	2D33	A	259		original	Y	aromatic	5	amino_acid	0	0	1	0	0	0
+LTEE	P0A6W9|396|2D33|A|396	P0A6W9	2D33	A	396		original	E	negative	8	amino_acid	0	0	1	0	0	0
+LTEE	P0A6W9|434|2D33|A|434	P0A6W9	2D33	A	434		original	D	negative	9	outside	0	0	0	0	0	0
+LTEE	P0A6W9|487|2D33|A|487	P0A6W9	2D33	A	487		original	D	negative	10	outside	0	0	0	0	0	0
+LTEE	P0A6X3|6|9GU5|B|6	P0A6X3	9GU5	B	6		original	S	polar	1	amino_acid	0	1	1	0	0	0
+LTEE	P0A6Y1|50|2IIE|A|151	P0A6Y1	2IIE	A	151		original	S	polar	8	nucleotide	0	1	1	1	1	1
+LTEE	P0A6Y1|60|2IIE|A|161	P0A6Y1	2IIE	A	161		original	T	polar	8	nucleotide	0	0	1	0	0	0
+LTEE	P0A6Y5|196|1HW7|A|198	P0A6Y5	1HW7	A	198		original	K	positive	9	amino_acid	0	1	1	0	0	0
+LTEE	P0A6Y5|85|1HW7|A|87	P0A6Y5	1HW7	A	87		original	N	polar	4	amino_acid	0	1	1	0	0	0
+LTEE	P0A6Y8|551|4R5J|C|551	P0A6Y8	4R5J	C	551		original	E	negative	8	outside	0	0	0	0	0	0
+LTEE	P0A6Z3|560|1SF8|A|560	P0A6Z3	1SF8	A	560		original	K	positive	5	outside	0	0	0	0	0	0
+LTEE	P0A725|23|7PHJ|A|23	P0A725	7PHJ	A	23		original	K	positive	1	outside	0	0	0	0	0	0
+LTEE	P0A754|28|3EYW|A|1028	P0A754	3EYW	A	1028		original	E	negative	6	outside	0	0	0	0	0	0
+LTEE	P0A754|33|3EYW|A|1033	P0A754	3EYW	A	1033		original	R	positive	6	outside	0	0	0	0	0	0
+LTEE	P0A776|96|6VCL|B|96	P0A776	6VCL	B	96		original	K	positive	7	outside	0	0	0	0	0	0
+LTEE	P0A780|111|3IMQ|A|111	P0A780	3IMQ	A	111		original	A	hydrophobic	8	amino_acid	0	0	1	0	0	0
+LTEE	P0A786|204|3CSU|C|203	P0A786	3CSU	C	203		original	D	negative	7	outside	0	0	0	0	0	0
+LTEE	P0A796|189|1PFK|A|188	P0A796	1PFK	A	188		original	F	aromatic	6	outside	0	0	0	0	0	0
+LTEE	P0A796|263|1PFK|A|262	P0A796	1PFK	A	262		original	I	hydrophobic	9	amino_acid	0	1	1	0	0	0
+LTEE	P0A7B1|221|1XDP|A|221	P0A7B1	1XDP	A	221		original	N	polar	4	outside	0	0	0	0	0	0
+LTEE	P0A7B1|304|1XDP|A|304	P0A7B1	1XDP	A	304		original	P	special	5	outside	0	0	0	0	0	0
+LTEE	P0A7B1|409|1XDP|A|409	P0A7B1	1XDP	A	409		original	E	negative	6	outside	0	0	0	0	0	0
+LTEE	P0A7B1|420|1XDP|A|420	P0A7B1	1XDP	A	420		original	E	negative	7	amino_acid	0	1	1	0	0	0
+LTEE	P0A7B1|450|1XDP|A|450	P0A7B1	1XDP	A	450		original	V	hydrophobic	7	outside	0	0	0	0	0	0
+LTEE	P0A7B1|471|1XDP|A|471	P0A7B1	1XDP	A	471		original	Y	aromatic	7	outside	0	0	0	0	0	0
+LTEE	P0A7B1|637|1XDP|A|637	P0A7B1	1XDP	A	637		original	V	hydrophobic	10	outside	0	0	0	0	0	0
+LTEE	P0A7B1|79|1XDP|A|79	P0A7B1	1XDP	A	79		original	K	positive	2	outside	0	0	0	0	0	0
+LTEE	P0A7B5|285|2J5T|D|285	P0A7B5	2J5T	D	285		original	T	polar	8	outside	0	0	0	0	0	0
+LTEE	P0A7B5|317|2J5T|D|317	P0A7B5	2J5T	D	317		original	N	polar	9	outside	0	0	0	0	0	0
+LTEE	P0A7B5|329|2J5T|D|329	P0A7B5	2J5T	D	329		original	R	positive	9	amino_acid	0	0	1	0	0	0
+LTEE	P0A7D7|78|2GQS|A|78	P0A7D7	2GQS	A	78		original	E	negative	4	outside	0	0	0	0	0	0
+LTEE	P0A7E5|118|1S1M|B|118	P0A7E5	1S1M	B	118		original	H	positive	3	amino_acid	0	0	1	0	0	0
+LTEE	P0A7E5|315|1S1M|B|315	P0A7E5	1S1M	B	315		original	G	special	6	outside	0	0	0	0	0	0
+LTEE	P0A7E5|330|1S1M|B|330	P0A7E5	1S1M	B	330		original	S	polar	7	outside	0	0	0	0	0	0
+LTEE	P0A7F3|63|1Q95|G|63	P0A7F3	1Q95	G	63		original	N	polar	5	outside	0	0	0	0	0	0
+LTEE	P0A7F3|67|1Q95|G|67	P0A7F3	1Q95	G	67		original	S	polar	5	outside	0	0	0	0	0	0
+LTEE	P0A7F3|90|1Q95|G|90	P0A7F3	1Q95	G	90		original	E	negative	6	outside	0	0	0	0	0	0
+LTEE	P0A7G6|191|3CMV|A|1190	P0A7G6	3CMV	A	1190		original	I	hydrophobic	4	outside	0	0	0	0	0	0
+LTEE	P0A7G6|256|3CMV|A|1255	P0A7G6	3CMV	A	1255		original	F	aromatic	5	outside	0	0	0	0	0	0
+LTEE	P0A7I4|200|4V85|AW|200	P0A7I4	4V85	AW	200		original	T	polar	4	outside	0	0	0	0	0	0
+LTEE	P0A7I4|341|4V85|AW|341	P0A7I4	4V85	AW	341		original	V	hydrophobic	7	nucleotide	0	1	1	0	0	0
+LTEE	P0A7I4|461|4V85|AW|461	P0A7I4	4V85	AW	461		original	A	hydrophobic	9	outside	0	0	0	0	0	0
+LTEE	P0A7I7|143|2BZ0|B|143	P0A7I7	2BZ0	B	143		original	N	polar	9	outside	0	0	0	0	0	0
+LTEE	P0A7I7|169|2BZ0|B|169	P0A7I7	2BZ0	B	169		original	V	hydrophobic	10	outside	0	0	0	0	0	0
+LTEE	P0A7I7|41|2BZ0|B|41	P0A7I7	2BZ0	B	41		original	S	polar	3	outside	0	0	0	0	0	0
+LTEE	P0A7I7|96|2BZ0|B|96	P0A7I7	2BZ0	B	96		original	I	hydrophobic	6	outside	0	0	0	0	0	0
+LTEE	P0A7J0|138|1G57|B|138	P0A7J0	1G57	B	138		original	F	aromatic	7	amino_acid	0	1	1	0	0	0
+LTEE	P0A7J0|157|1G57|B|157	P0A7J0	1G57	B	157		original	T	polar	8	outside	0	0	0	0	0	0
+LTEE	P0A7K6|100|6ZTL|BQ|100	P0A7K6	6ZTL	BQ	100		original	L	hydrophobic	9	amino_acid	0	0	1	0	0	0
+LTEE	P0A7K6|86|6ZTL|BQ|86	P0A7K6	6ZTL	BQ	86		original	V	hydrophobic	8	outside	0	0	0	0	0	0
+LTEE	P0A7M2|42|6Q97|X|42	P0A7M2	6Q97	X	42		original	S	polar	6	outside	0	0	0	0	0	0
+LTEE	P0A7M9|33|6BY1|C0|33	P0A7M9	6BY1	C0	33		original	N	polar	7	amino_acid	0	1	1	1	0	0
+LTEE	P0A7R1|141|5WFK|H|141	P0A7R1	5WFK	H	141		original	K	positive	10	outside	0	0	0	0	0	0
+LTEE	P0A7S9|44|8IFC|M|44	P0A7S9	8IFC	M	44		original	K	positive	4	nucleotide	0	0	1	0	0	0
+LTEE	P0A7T3|55|6ZTL|AP|55	P0A7T3	6ZTL	AP	55		original	D	negative	7	outside	0	0	0	0	0	0
+LTEE	P0A7V0|93|9Q87|B|93	P0A7V0	9Q87	B	93		original	N	polar	4	outside	0	0	0	0	0	0
+LTEE	P0A7V3|80|8IFB|C|80	P0A7V3	8IFB	C	80		original	K	positive	4	outside	0	0	0	0	0	0
+LTEE	P0A7V8|50|8VWQ|I|50	P0A7V8	8VWQ	I	50		original	D	negative	3	amino_acid	0	1	1	0	0	0
+LTEE	P0A7Y4|4|7VSA|A|4	P0A7Y4	7VSA	A	4		original	Q	polar	1	outside	0	0	0	0	0	0
+LTEE	P0A7Z4|250|3K4G|A|250	P0A7Z4	3K4G	A	250		original	D	negative	1	outside	0	0	0	0	0	0
+LTEE	P0A7Z4|308|3K4G|A|308	P0A7Z4	3K4G	A	308		original	A	hydrophobic	8	outside	0	0	0	0	0	0
+LTEE	P0A805|173|1EK8|A|173	P0A805	1EK8	A	173		original	A	hydrophobic	10	outside	0	0	0	0	0	0
+LTEE	P0A817|141|1P7L|A|140	P0A817	1P7L	A	140		original	Y	aromatic	4	outside	0	0	0	0	0	0
+LTEE	P0A817|325|1P7L|A|324	P0A817	1P7L	A	324		original	Q	polar	9	outside	0	0	0	0	0	0
+LTEE	P0A823|166|4DAP|A|166	P0A823	4DAP	A	166		original	S	polar	8	outside	0	0	0	0	0	0
+LTEE	P0A823|8|4DAP|A|8	P0A823	4DAP	A	8		original	Q	polar	1	outside	0	0	0	0	0	0
+LTEE	P0A832|46|7ACJ|5|46	P0A832	7ACJ	5	46		original	A	hydrophobic	3	nucleotide	0	0	1	0	0	0
+LTEE	P0A853|141|5D8G|A|141	P0A853	5D8G	A	141		original	G	special	3	amino_acid	0	1	1	0	0	0
+LTEE	P0A853|142|5D8G|A|142	P0A853	5D8G	A	142		original	H	positive	3	amino_acid	0	1	1	0	0	0
+LTEE	P0A853|67|5D8G|A|67	P0A853	5D8G	A	67		original	M	hydrophobic	2	amino_acid	0	1	1	0	0	0
+LTEE	P0A855|336|2IVZ|A|337	P0A855	2IVZ	A	337		original	D	negative	8	amino_acid	0	1	1	0	0	0
+LTEE	P0A881|16|2OZ9|R|16	P0A881	2OZ9	R	16		original	H	positive	2	amino_acid	0	0	1	0	0	0
+LTEE	P0A881|53|2OZ9|R|53	P0A881	2OZ9	R	53		original	T	polar	5	amino_acid	0	1	1	0	0	0
+LTEE	P0A898|46|1XM5|A|1046	P0A898	1XM5	A	1046		original	V	hydrophobic	4	outside	0	0	0	0	0	0
+LTEE	P0A8D0|2|9FXK|A|2	P0A8D0	9FXK	A	2		original	H	positive	1	amino_acid	0	1	1	1	1	1
+LTEE	P0A8L1|247|9QOF|A|247	P0A8L1	9QOF	A	247		original	R	positive	6	amino_acid	0	1	1	0	0	0
+LTEE	P0A8L1|405|9QOF|A|405	P0A8L1	9QOF	A	405		original	N	polar	10	outside	0	0	0	0	0	0
+LTEE	P0A8M3|466|1KOG|A|466	P0A8M3	1KOG	A	466		original	I	hydrophobic	6	outside	0	0	0	0	0	0
+LTEE	P0A8M3|529|1KOG|A|529	P0A8M3	1KOG	A	529		original	F	aromatic	8	outside	0	0	0	0	0	0
+LTEE	P0A8T7|972|4IQZ|A|61	P0A8T7	4IQZ	A	61		original	K	positive	2	outside	0	0	0	0	0	0
+LTEE	P0A8U6|31|1CMC|A|30	P0A8U6	1CMC	A	30		original	L	hydrophobic	3	amino_acid	0	1	1	0	0	0
+LTEE	P0A8V2|1175|5UAH|C|1175	P0A8V2	5UAH	C	1175		original	N	polar	9	outside	0	0	0	0	0	0
+LTEE	P0A8V2|1177|5UAH|C|1177	P0A8V2	5UAH	C	1177		original	R	positive	9	outside	0	0	0	0	0	0
+LTEE	P0A8V2|119|5UAH|C|119	P0A8V2	5UAH	C	119		original	E	negative	1	amino_acid	0	0	1	0	0	0
+LTEE	P0A8V2|420|5UAH|C|420	P0A8V2	5UAH	C	420		original	L	hydrophobic	4	outside	0	0	0	0	0	0
+LTEE	P0A8V2|553|5UAH|C|553	P0A8V2	5UAH	C	553		original	T	polar	5	amino_acid	0	0	1	0	0	0
+LTEE	P0A8V2|735|5UAH|C|735	P0A8V2	5UAH	C	735		original	K	positive	6	outside	0	0	0	0	0	0
+LTEE	P0A8V2|773|5UAH|C|773	P0A8V2	5UAH	C	773		original	L	hydrophobic	6	amino_acid	0	1	1	0	0	0
+LTEE	P0A8V2|82|5UAH|C|82	P0A8V2	5UAH	C	82		original	V	hydrophobic	1	outside	0	0	0	0	0	0
+LTEE	P0A8V2|920|5UAH|C|920	P0A8V2	5UAH	C	920		original	V	hydrophobic	7	outside	0	0	0	0	0	0
+LTEE	P0A8V2|974|5UAH|C|974	P0A8V2	5UAH	C	974		original	R	positive	8	outside	0	0	0	0	0	0
+LTEE	P0A8W0|121|6ON4|A|121	P0A8W0	6ON4	A	121		original	I	hydrophobic	5	amino_acid	0	0	1	0	0	0
+LTEE	P0A903|70|3TGO|D|70	P0A903	3TGO	D	70		repair	T	polar	3	amino_acid	0	1	1	0	0	0
+LTEE	P0A910|95|9FZC|A|74	P0A910	9FZC	A	74		original	A	hydrophobic	5	outside	0	0	0	0	0	0
+LTEE	P0A921|172|1QD6|C|152	P0A921	1QD6	C	152		original	S	polar	6	outside	0	0	0	0	0	0
+LTEE	P0A921|277|1QD6|C|257	P0A921	1QD6	C	257		original	T	polar	10	outside	0	0	0	0	0	0
+LTEE	P0A940|268|2QDF|A|268	P0A940	2QDF	A	268		original	L	hydrophobic	8	outside	0	0	0	0	0	0
+LTEE	P0A940|297|2QDF|A|297	P0A940	2QDF	A	297		original	N	polar	9	outside	0	0	0	0	0	0
+LTEE	P0A940|329|2QDF|A|329	P0A940	2QDF	A	329		original	N	polar	10	outside	0	0	0	0	0	0
+LTEE	P0A951|112|6CY6|A|112	P0A951	6CY6	A	112		original	F	aromatic	7	amino_acid	0	1	1	0	0	0
+LTEE	P0A951|134|6CY6|A|134	P0A951	6CY6	A	134		original	I	hydrophobic	8	outside	0	0	0	0	0	0
+LTEE	P0A951|158|6CY6|A|158	P0A951	6CY6	A	158		original	N	polar	10	amino_acid	0	0	1	0	0	0
+LTEE	P0A953|362|7SZ9|A|362	P0A953	7SZ9	A	362		original	E	negative	9	outside	0	0	0	0	0	0
+LTEE	P0A953|372|7SZ9|A|372	P0A953	7SZ9	A	372		original	N	polar	10	outside	0	0	0	0	0	0
+LTEE	P0A953|374|7SZ9|A|374	P0A953	7SZ9	A	374		original	V	hydrophobic	10	outside	0	0	0	0	0	0
+LTEE	P0A988|223|8CIX|A|223	P0A988	8CIX	A	223		original	I	hydrophobic	7	outside	0	0	0	0	0	0
+LTEE	P0A988|225|8CIX|A|225	P0A988	8CIX	A	225		original	A	hydrophobic	7	outside	0	0	0	0	0	0
+LTEE	P0A993|173|2QVR|A|173	P0A993	2QVR	A	173		original	C	sulfur	6	outside	0	0	0	0	0	0
+LTEE	P0A993|74|2QVR|A|74	P0A993	2QVR	A	74		original	K	positive	3	outside	0	0	0	0	0	0
+LTEE	P0A993|87|2QVR|A|87	P0A993	2QVR	A	87		original	A	hydrophobic	3	outside	0	0	0	0	0	0
+LTEE	P0A998|42|4XGS|B|42	P0A998	4XGS	B	42		original	F	aromatic	3	outside	0	0	0	0	0	0
+LTEE	P0A998|74|4XGS|B|74	P0A998	4XGS	B	74		original	E	negative	5	amino_acid	0	1	1	0	0	0
+LTEE	P0A998|92|4XGS|B|92	P0A998	4XGS	B	92		original	K	positive	6	outside	0	0	0	0	0	0
+LTEE	P0A9B2|302|6IO4|A|301	P0A9B2	6IO4	A	301		original	N	polar	10	outside	0	0	0	0	0	0
+LTEE	P0A9C5|14|7W85|A|14	P0A9C5	7W85	A	14		original	E	negative	1	outside	0	0	0	0	0	0
+LTEE	P0A9C9|297|3D1R|A|297	P0A9C9	3D1R	A	297		original	K	positive	10	outside	0	0	0	0	0	0
+LTEE	P0A9C9|55|3D1R|A|55	P0A9C9	3D1R	A	55		original	I	hydrophobic	2	outside	0	0	0	0	0	0
+LTEE	P0A9C9|80|3D1R|A|80	P0A9C9	3D1R	A	80		original	V	hydrophobic	3	outside	0	0	0	0	0	0
+LTEE	P0A9F9|37|5FO5|A|37	P0A9F9	5FO5	A	37		original	F	aromatic	5	outside	0	0	0	0	0	0
+LTEE	P0A9F9|61|5FO5|A|61	P0A9F9	5FO5	A	61		original	Q	polar	7	amino_acid	0	1	1	0	0	0
+LTEE	P0A9G4|73|1Q05|B|73	P0A9G4	1Q05	B	73		original	P	special	6	outside	0	0	0	0	0	0
+LTEE	P0A9G6|21|1IGW|C|21	P0A9G6	1IGW	C	21		original	E	negative	1	outside	0	0	0	0	0	0
+LTEE	P0A9M2|28|8CAG|A|32	P0A9M2	8CAG	A	32		original	R	positive	2	outside	0	0	0	0	0	0
+LTEE	P0A9M5|136|1NUL|A|136	P0A9M5	1NUL	A	136		original	E	negative	9	amino_acid	0	1	1	0	0	0
+LTEE	P0A9M8|160|7T85|A|160	P0A9M8	7T85	A	160		original	G	special	8	outside	0	0	0	0	0	0
+LTEE	P0A9N4|113|8FSI|A|112	P0A9N4	8FSI	A	112		original	Y	aromatic	5	outside	0	0	0	0	0	0
+LTEE	P0A9N4|153|8FSI|A|152	P0A9N4	8FSI	A	152		original	F	aromatic	7	outside	0	0	0	0	0	0
+LTEE	P0A9N4|7|8FSI|A|6	P0A9N4	8FSI	A	6		original	I	hydrophobic	1	outside	0	0	0	0	0	0
+LTEE	P0A9N4|80|8FSI|A|79	P0A9N4	8FSI	A	79		original	E	negative	4	outside	0	0	0	0	0	1
+LTEE	P0A9N4|98|8FSI|A|97	P0A9N4	8FSI	A	97		original	E	negative	4	outside	0	0	0	0	0	0
+LTEE	P0A9Q1|29|1XHF|B|29	P0A9Q1	1XHF	B	29		original	D	negative	3	outside	0	0	0	0	0	0
+LTEE	P0A9Q1|3|1XHF|B|3	P0A9Q1	1XHF	B	3		original	T	polar	1	outside	0	0	0	0	0	0
+LTEE	P0A9Q1|42|1XHF|B|42	P0A9Q1	1XHF	B	42		original	I	hydrophobic	4	outside	0	0	0	0	0	0
+LTEE	P0A9Q1|84|1XHF|B|84	P0A9Q1	1XHF	B	84		original	D	negative	7	outside	0	0	0	0	0	0
+LTEE	P0A9Q1|93|1XHF|B|93	P0A9Q1	1XHF	B	93		original	L	hydrophobic	8	amino_acid	0	1	1	0	0	0
+LTEE	P0A9Q5|57|8UZ2|D|57	P0A9Q5	8UZ2	D	57		original	A	hydrophobic	2	outside	0	0	0	0	0	0
+LTEE	P0A9Q5|84|8UZ2|D|84	P0A9Q5	8UZ2	D	84		original	K	positive	3	amino_acid	0	0	1	0	0	0
+LTEE	P0A9Q5|89|8UZ2|D|89	P0A9Q5	8UZ2	D	89		original	K	positive	4	amino_acid	0	0	1	0	0	0
+LTEE	P0A9Q7|102|7BVP|A|102	P0A9Q7	7BVP	A	102		original	E	negative	2	amino_acid	0	1	1	0	0	0
+LTEE	P0A9Q7|214|7BVP|A|214	P0A9Q7	7BVP	A	214		original	A	hydrophobic	3	outside	0	0	0	0	0	0
+LTEE	P0A9Q7|233|7BVP|A|233	P0A9Q7	7BVP	A	233		original	S	polar	3	amino_acid	0	1	1	0	0	0
+LTEE	P0A9Q7|514|7BVP|A|514	P0A9Q7	7BVP	A	514		original	F	aromatic	6	outside	0	0	0	0	0	0
+LTEE	P0A9Q7|691|7BVP|A|691	P0A9Q7	7BVP	A	691		original	H	positive	8	outside	0	0	0	0	0	0
+LTEE	P0A9Q7|712|7BVP|A|712	P0A9Q7	7BVP	A	712		original	I	hydrophobic	9	outside	0	0	0	0	0	0
+LTEE	P0A9Q9|217|1T4B|A|217	P0A9Q9	1T4B	A	217		original	N	polar	6	amino_acid	0	0	1	0	0	0
+LTEE	P0A9Q9|259|1T4B|A|259	P0A9Q9	1T4B	A	259		original	I	hydrophobic	8	amino_acid	0	0	1	0	0	0
+LTEE	P0A9S3|64|4UEJ|A|64	P0A9S3	4UEJ	A	64		original	Y	aromatic	2	outside	0	0	0	0	0	0
+LTEE	P0A9S5|282|5ZXL|A|282	P0A9S5	5ZXL	A	282		original	Q	polar	8	amino_acid	0	0	1	0	0	0
+LTEE	P0A9S5|45|5ZXL|A|45	P0A9S5	5ZXL	A	45		original	Q	polar	2	outside	0	0	0	0	0	0
+LTEE	P0A9S5|51|5ZXL|A|51	P0A9S5	5ZXL	A	51		original	S	polar	2	outside	0	0	0	0	0	0
+LTEE	P0A9T8|86|9GE7|B|86	P0A9T8	9GE7	B	86		original	R	positive	4	amino_acid	0	1	1	0	0	0
+LTEE	P0A9U3|176|9NLF|Y|176	P0A9U3	9NLF	Y	176		original	I	hydrophobic	4	outside	0	0	0	0	0	0
+LTEE	P0A9U3|299|9NLF|Y|299	P0A9U3	9NLF	Y	299		original	A	hydrophobic	6	nucleotide	0	1	1	0	0	0
+LTEE	P0A9V1|119|4P32|A|119	P0A9V1	4P32	A	119		original	N	polar	6	outside	0	0	0	0	0	0
+LTEE	P0A9V1|208|4P32|A|208	P0A9V1	4P32	A	208		original	Y	aromatic	9	outside	0	0	0	0	0	0
+LTEE	P0A9V1|217|4P32|A|217	P0A9V1	4P32	A	217		original	A	hydrophobic	10	outside	0	0	0	0	0	0
+LTEE	P0AA10|40|4V7U|BJ|40	P0AA10	4V7U	BJ	40		original	H	positive	3	amino_acid	0	1	1	0	0	0
+LTEE	P0AA25|107|2EIR|A|106	P0AA25	2EIR	A	106		original	N	polar	10	outside	0	0	0	0	0	0
+LTEE	P0AAA7|117|9G97|A|117	P0AAA7	9G97	A	117		original	G	special	3	amino_acid	0	1	1	0	0	0
+LTEE	P0AAC8|10|1R94|A|10	P0AAC8	1R94	A	10		original	A	hydrophobic	2	outside	0	0	0	0	0	0
+LTEE	P0AAG0|176|8Z1Y|C|176	P0AAG0	8Z1Y	C	176		original	I	hydrophobic	6	outside	0	0	0	0	0	0
+LTEE	P0AAG0|228|8Z1Y|C|228	P0AAG0	8Z1Y	C	228		original	Y	aromatic	8	outside	0	0	0	0	0	0
+LTEE	P0AAI3|506|7WI4|A|506	P0AAI3	7WI4	A	506		original	Q	polar	8	amino_acid	0	1	1	0	0	0
+LTEE	P0AAI5|144|7L4L|A|143	P0AAI5	7L4L	A	143		original	A	hydrophobic	4	amino_acid	0	0	1	0	0	0
+LTEE	P0AAI5|148|7L4L|A|147	P0AAI5	7L4L	A	147		original	T	polar	4	amino_acid	0	1	1	0	0	0
+LTEE	P0AAI5|193|7L4L|A|192	P0AAI5	7L4L	A	192		original	K	positive	5	outside	0	0	0	0	0	0
+LTEE	P0AAI5|279|7L4L|A|278	P0AAI5	7L4L	A	278		original	G	special	7	amino_acid	0	1	1	0	0	0
+LTEE	P0AAM1|113|6G94|A|113	P0AAM1	6G94	A	113		original	L	hydrophobic	6	outside	0	0	0	0	0	0
+LTEE	P0AAM1|194|6G94|A|194	P0AAM1	6G94	A	194		original	F	aromatic	10	amino_acid	0	0	1	0	0	0
+LTEE	P0AAT6|7|7BL4|6|7	P0AAT6	7BL4	6	7		original	Q	polar	1	outside	0	0	0	0	0	0
+LTEE	P0AB71|41|1B57|A|40	P0AB71	1B57	A	40		original	D	negative	2	amino_acid	0	1	1	0	0	0
+LTEE	P0AB85|334|4XGW|B|315	P0AB85	4XGW	B	315		repair	F	aromatic	10	outside	0	0	0	0	0	0
+LTEE	P0AB85|66|4XGW|B|47	P0AB85	4XGW	B	47		repair	Q	polar	2	outside	0	0	0	0	0	0
+LTEE	P0AB85|93|4XGW|B|74	P0AB85	4XGW	B	74		repair	S	polar	3	outside	0	0	0	0	0	0
+LTEE	P0AB91|100|1N8F|A|100	P0AB91	1N8F	A	100		original	T	polar	3	amino_acid	0	1	1	0	0	0
+LTEE	P0AB91|208|1N8F|A|208	P0AB91	1N8F	A	208		original	C	sulfur	6	amino_acid	0	1	1	0	0	0
+LTEE	P0AB91|23|1N8F|A|23	P0AB91	1N8F	A	23		original	L	hydrophobic	1	outside	0	0	0	0	0	0
+LTEE	P0AB91|262|1N8F|A|262	P0AB91	1N8F	A	262		original	V	hydrophobic	8	outside	0	0	0	0	0	0
+LTEE	P0ABB8|35|8UYB|A|35	P0ABB8	8UYB	A	35		original	P	special	1	outside	0	0	0	0	0	0
+LTEE	P0ABB8|460|8UYB|A|460	P0ABB8	8UYB	A	460		original	T	polar	6	outside	0	0	0	0	0	0
+LTEE	P0ABB8|61|8UYB|A|61	P0ABB8	8UYB	A	61		original	P	special	1	outside	0	0	0	0	0	0
+LTEE	P0ABB8|841|8UYB|A|841	P0ABB8	8UYB	A	841		original	T	polar	10	outside	0	0	0	0	0	0
+LTEE	P0ABB8|883|8UYB|A|883	P0ABB8	8UYB	A	883		original	L	hydrophobic	10	outside	0	0	0	0	0	0
+LTEE	P0ABD3|17|1BFR|A|17	P0ABD3	1BFR	A	17		original	N	polar	2	outside	0	0	0	0	0	1
+LTEE	P0ABF6|253|1CTT|A|253	P0ABF6	1CTT	A	253		original	D	negative	9	outside	0	0	0	0	0	0
+LTEE	P0ABF6|85|1CTT|A|85	P0ABF6	1CTT	A	85		original	Y	aromatic	3	outside	0	0	0	0	0	0
+LTEE	P0ABH0|374|7Q6D|A|374	P0ABH0	7Q6D	A	374		original	P	special	10	outside	0	0	0	0	0	0
+LTEE	P0ABH0|54|7Q6D|A|54	P0ABH0	7Q6D	A	54		original	L	hydrophobic	2	outside	0	0	0	0	0	0
+LTEE	P0ABH0|55|7Q6D|A|55	P0ABH0	7Q6D	A	55		original	E	negative	2	outside	0	0	0	0	0	0
+LTEE	P0ABI8|265|8F6C|A|265	P0ABI8	8F6C	A	265		original	T	polar	5	amino_acid	0	0	1	0	0	0
+LTEE	P0ABI8|556|8F6C|A|556	P0ABI8	8F6C	A	556		original	P	special	9	outside	0	0	0	0	0	0
+LTEE	P0ABK9|232|2RDZ|A|232	P0ABK9	2RDZ	A	232		original	G	special	5	outside	0	0	0	0	0	0
+LTEE	P0ABM1|209|7F04|C|209	P0ABM1	7F04	C	209		original	F	aromatic	9	amino_acid	0	1	1	0	0	0
+LTEE	P0ABM1|7|7F04|C|7	P0ABM1	7F04	C	7		original	Q	polar	1	outside	0	0	0	0	0	0
+LTEE	P0ABM1|80|7F04|C|80	P0ABM1	7F04	C	80		original	I	hydrophobic	4	outside	0	0	0	0	0	0
+LTEE	P0ABQ4|139|3R33|A|139	P0ABQ4	3R33	A	139		original	E	negative	9	outside	0	0	0	0	0	0
+LTEE	P0ABR5|131|9L1W|A|131	P0ABR5	9L1W	A	131		original	G	special	3	amino_acid	0	0	1	0	0	0
+LTEE	P0ABR5|248|9L1W|A|248	P0ABR5	9L1W	A	248		original	T	polar	6	outside	0	0	0	0	0	0
+LTEE	P0ABR5|329|9L1W|A|329	P0ABR5	9L1W	A	329		original	G	special	8	amino_acid	0	0	1	0	0	0
+LTEE	P0ABR5|338|9L1W|A|338	P0ABR5	9L1W	A	338		original	F	aromatic	8	outside	0	0	0	0	0	0
+LTEE	P0ABR5|440|9L1W|A|440	P0ABR5	9L1W	A	440		original	V	hydrophobic	10	outside	0	0	0	0	0	0
+LTEE	P0ABR9|200|9KTI|A|200	P0ABR9	9KTI	A	200		original	S	polar	7	amino_acid	0	0	1	0	0	0
+LTEE	P0ABR9|259|9KTI|A|259	P0ABR9	9KTI	A	259		original	E	negative	9	amino_acid	0	1	1	0	0	0
+LTEE	P0ABR9|57|9KTI|A|57	P0ABR9	9KTI	A	57		original	F	aromatic	2	amino_acid	0	1	1	0	0	0
+LTEE	P0ABS1|110|1TJL|A|110	P0ABS1	1TJL	A	110		original	D	negative	8	outside	0	0	0	0	0	0
+LTEE	P0ABS1|50|1TJL|A|50	P0ABS1	1TJL	A	50		original	Q	polar	4	outside	0	0	0	0	0	0
+LTEE	P0ABS5|521|6CBS|A|521	P0ABS5	6CBS	A	521		original	M	hydrophobic	6	outside	0	0	0	0	0	0
+LTEE	P0ABS5|558|6CBS|A|558	P0ABS5	6CBS	A	558		original	E	negative	9	outside	0	0	0	0	0	0
+LTEE	P0ABT2|13|7AQS|E|13	P0ABT2	7AQS	E	13		original	N	polar	1	amino_acid	0	0	1	0	0	0
+LTEE	P0ABV6|125|5BY4|A|125	P0ABV6	5BY4	A	125		original	N	polar	9	amino_acid	0	0	1	0	0	0
+LTEE	P0ABY7|151|2AVU|E|151	P0ABY7	2AVU	E	151		original	P	special	10	outside	0	0	0	0	0	0
+LTEE	P0ABY7|18|2AVU|E|18	P0ABY7	2AVU	E	18		original	E	negative	1	outside	0	0	0	0	0	0
+LTEE	P0AC02|148|3TGO|B|148	P0AC02	3TGO	B	148		repair	S	polar	6	amino_acid	0	1	1	0	0	0
+LTEE	P0AC02|194|3TGO|B|194	P0AC02	3TGO	B	194		repair	V	hydrophobic	8	outside	0	0	0	0	0	0
+LTEE	P0AC02|80|3TGO|B|80	P0AC02	3TGO	B	80		repair	Y	aromatic	3	amino_acid	0	1	1	0	0	0
+LTEE	P0AC51|150|4MTD|D|150	P0AC51	4MTD	D	150		original	E	negative	10	amino_acid	0	0	1	0	0	0
+LTEE	P0ACB0|250|9OA1|B|250	P0ACB0	9OA1	B	250		original	M	hydrophobic	6	outside	0	0	0	0	0	0
+LTEE	P0ACB0|265|9OA1|B|265	P0ACB0	9OA1	B	265		original	S	polar	6	amino_acid	0	1	1	0	0	0
+LTEE	P0ACB0|431|9OA1|B|431	P0ACB0	9OA1	B	431		original	K	positive	10	outside	0	0	0	0	0	0
+LTEE	P0ACB2|135|1L6S|A|134	P0ACB2	1L6S	A	134		original	E	negative	5	outside	0	0	0	0	0	0
+LTEE	P0ACB2|208|1L6S|A|207	P0ACB2	1L6S	A	207		original	A	hydrophobic	7	outside	0	0	0	0	0	0
+LTEE	P0ACB2|252|1L6S|A|251	P0ACB2	1L6S	A	251		original	Y	aromatic	8	amino_acid	0	1	1	0	0	0
+LTEE	P0ACC7|146|1HV9|B|146	P0ACC7	1HV9	B	146		repair	N	polar	4	outside	0	0	0	0	0	0
+LTEE	P0ACD8|112|6G94|J|112	P0ACD8	6G94	J	112		original	A	hydrophobic	2	outside	0	0	0	0	0	0
+LTEE	P0ACD8|251|6G94|J|251	P0ACD8	6G94	J	251		original	A	hydrophobic	5	amino_acid	0	1	1	0	0	0
+LTEE	P0ACD8|317|6G94|J|317	P0ACD8	6G94	J	317		original	K	positive	6	outside	0	0	0	0	0	0
+LTEE	P0ACD8|399|6G94|J|399	P0ACD8	6G94	J	399		original	K	positive	7	outside	0	0	0	0	0	0
+LTEE	P0ACD8|579|6G94|J|579	P0ACD8	6G94	J	579		original	C	sulfur	10	amino_acid	1	0	1	0	0	1
+LTEE	P0ACD8|580|6G94|J|580	P0ACD8	6G94	J	580		original	S	polar	10	outside	0	0	0	0	0	1
+LTEE	P0ACD8|581|6G94|J|581	P0ACD8	6G94	J	581		original	T	polar	10	amino_acid	0	0	1	0	0	0
+LTEE	P0ACE0|114|9ERR|L|114	P0ACE0	9ERR	L	114		original	L	hydrophobic	3	amino_acid	0	1	1	0	0	0
+LTEE	P0ACE0|366|9ERR|L|366	P0ACE0	9ERR	L	366		original	K	positive	7	outside	0	0	0	0	0	0
+LTEE	P0ACE0|373|9ERR|L|373	P0ACE0	9ERR	L	373		original	K	positive	7	outside	0	0	0	0	0	0
+LTEE	P0ACE0|463|9ERR|L|463	P0ACE0	9ERR	L	463		original	I	hydrophobic	9	outside	0	0	0	0	0	0
+LTEE	P0ACE0|492|9ERR|L|492	P0ACE0	9ERR	L	492		original	I	hydrophobic	9	outside	0	0	0	0	0	0
+LTEE	P0ACE0|525|9ERR|L|525	P0ACE0	9ERR	L	525		original	T	polar	10	outside	0	0	0	0	0	0
+LTEE	P0ACI6|12|2CG4|A|12	P0ACI6	2CG4	A	12		original	G	special	1	outside	0	0	0	0	0	0
+LTEE	P0ACJ8|23|4FT8|A|22	P0ACJ8	4FT8	A	22		original	K	positive	1	outside	0	0	0	0	0	0
+LTEE	P0ACJ8|24|4FT8|A|23	P0ACJ8	4FT8	A	23		original	Y	aromatic	1	outside	0	0	0	0	0	1
+LTEE	P0ACP7|100|1JHZ|A|100	P0ACP7	1JHZ	A	100		original	N	polar	2	outside	0	0	0	0	0	0
+LTEE	P0AD03|116|9N8W|A|116	P0AD03	9N8W	A	116		original	I	hydrophobic	3	amino_acid	0	1	1	0	0	0
+LTEE	P0AD03|121|9N8W|A|121	P0AD03	9N8W	A	121		original	V	hydrophobic	3	amino_acid	0	0	1	0	0	0
+LTEE	P0AD03|221|9N8W|A|221	P0AD03	9N8W	A	221		original	R	positive	5	outside	0	0	0	0	0	0
+LTEE	P0AD03|96|9N8W|A|96	P0AD03	9N8W	A	96		original	I	hydrophobic	2	amino_acid	0	1	1	0	0	0
+LTEE	P0ADG7|452|7QDX|B|471	P0ADG7	7QDX	B	471		original	E	negative	10	amino_acid	0	0	1	0	0	0
+LTEE	P0ADG7|458|7QDX|B|477	P0ADG7	7QDX	B	477		original	E	negative	10	amino_acid	0	1	1	0	0	0
+LTEE	P0ADI4|159|2FQ1|A|159	P0ADI4	2FQ1	A	159		original	T	polar	6	amino_acid	0	1	1	0	0	0
+LTEE	P0ADI4|278|2FQ1|A|278	P0ADI4	2FQ1	A	278		original	K	positive	10	outside	0	0	0	0	0	0
+LTEE	P0ADP7|74|6H6P|C|85	P0ADP7	6H6P	C	85		original	Y	aromatic	7	outside	0	0	0	0	0	0
+LTEE	P0ADT5|205|7UK8|A|205	P0ADT5	7UK8	A	205		original	F	aromatic	6	outside	0	0	0	0	0	0
+LTEE	P0ADT5|216|7UK8|A|216	P0ADT5	7UK8	A	216		original	K	positive	6	outside	0	0	0	0	0	0
+LTEE	P0ADT5|58|7UK8|A|58	P0ADT5	7UK8	A	58		original	M	hydrophobic	2	outside	0	0	0	0	0	0
+LTEE	P0ADZ0|64|6TBV|L231|64	P0ADZ0	6TBV	L231	64		original	K	positive	7	nucleotide	0	1	1	0	0	0
+LTEE	P0AE18|161|2GU6|A|161	P0AE18	2GU6	A	161		original	G	special	7	outside	0	0	0	0	0	0
+LTEE	P0AE18|209|2GU6|A|209	P0AE18	2GU6	A	209		original	A	hydrophobic	8	outside	0	0	0	0	0	0
+LTEE	P0AE18|211|2GU6|A|211	P0AE18	2GU6	A	211		original	K	positive	8	outside	0	0	0	0	0	0
+LTEE	P0AE22|113|2HEG|A|88	P0AE22	2HEG	A	88		original	S	polar	5	amino_acid	0	1	1	0	0	0
+LTEE	P0AE22|167|2HEG|A|142	P0AE22	2HEG	A	142		original	F	aromatic	7	outside	0	0	0	0	0	0
+LTEE	P0AE22|42|2HEG|A|17	P0AE22	2HEG	A	17		original	E	negative	1	amino_acid	0	1	1	0	0	0
+LTEE	P0AE67|4|3OLX|A|4	P0AE67	3OLX	A	4		original	K	positive	1	outside	0	0	0	0	0	0
+LTEE	P0AE88|113|4UHJ|A|113	P0AE88	4UHJ	A	113		original	A	hydrophobic	9	amino_acid	0	1	1	0	0	0
+LTEE	P0AE88|63|4UHJ|A|63	P0AE88	4UHJ	A	63		original	L	hydrophobic	5	amino_acid	0	0	1	0	0	0
+LTEE	P0AEE3|266|6EW9|A|266	P0AEE3	6EW9	A	266		original	I	hydrophobic	8	amino_acid	0	0	1	0	0	0
+LTEE	P0AEE3|320|6EW9|A|320	P0AEE3	6EW9	A	320		original	D	negative	9	amino_acid	0	0	1	0	0	0
+LTEE	P0AEE3|329|6EW9|A|329	P0AEE3	6EW9	A	329		original	S	polar	10	outside	0	0	0	0	0	0
+LTEE	P0AEE5|131|2FW0|A|108	P0AEE5	2FW0	A	108		original	V	hydrophobic	4	outside	0	0	0	0	0	0
+LTEE	P0AEH1|142|7W6X|A|142	P0AEH1	7W6X	A	142		original	E	negative	4	outside	0	0	0	0	0	0
+LTEE	P0AEH1|187|7W6X|A|187	P0AEH1	7W6X	A	187		original	S	polar	5	outside	0	0	0	0	0	0
+LTEE	P0AEH1|190|7W6X|A|190	P0AEH1	7W6X	A	190		original	R	positive	5	outside	0	0	0	0	0	0
+LTEE	P0AEH1|291|7W6X|A|291	P0AEH1	7W6X	A	291		original	S	polar	7	outside	0	0	0	0	0	0
+LTEE	P0AEH1|385|7W6X|A|385	P0AEH1	7W6X	A	385		original	L	hydrophobic	9	outside	0	0	0	0	0	0
+LTEE	P0AEH1|40|7W6X|A|40	P0AEH1	7W6X	A	40		original	F	aromatic	1	outside	0	0	0	0	0	0
+LTEE	P0AEH1|442|7W6X|A|442	P0AEH1	7W6X	A	442		original	A	hydrophobic	10	outside	0	0	0	0	0	0
+LTEE	P0AEH1|47|7W6X|A|47	P0AEH1	7W6X	A	47		original	A	hydrophobic	2	outside	0	0	0	0	0	0
+LTEE	P0AEJ2|225|3HWO|A|225	P0AEJ2	3HWO	A	225		original	D	negative	6	outside	0	0	0	0	0	0
+LTEE	P0AEJ2|357|3HWO|A|357	P0AEJ2	3HWO	A	357		original	R	positive	10	outside	0	0	0	0	0	0
+LTEE	P0AEJ2|362|3HWO|A|362	P0AEJ2	3HWO	A	362		original	A	hydrophobic	10	outside	0	0	0	0	0	0
+LTEE	P0AEJ2|385|3HWO|A|385	P0AEJ2	3HWO	A	385		original	L	hydrophobic	10	outside	0	0	0	0	0	0
+LTEE	P0AEJ4|327|4KP4|A|1327	P0AEJ4	4KP4	A	1327		original	S	polar	5	outside	0	0	0	0	0	0
+LTEE	P0AEJ4|370|4KP4|A|1370	P0AEJ4	4KP4	A	1370		original	Q	polar	7	outside	0	0	0	0	0	0
+LTEE	P0AEJ4|372|4KP4|A|1372	P0AEJ4	4KP4	A	1372		original	E	negative	7	outside	0	0	0	0	0	0
+LTEE	P0AEJ6|263|3ABR|A|263	P0AEJ6	3ABR	A	263		original	A	hydrophobic	6	outside	0	0	0	0	0	0
+LTEE	P0AEJ6|309|3ABR|A|309	P0AEJ6	3ABR	A	309		original	A	hydrophobic	7	outside	0	0	0	0	0	0
+LTEE	P0AEJ6|372|3ABR|A|372	P0AEJ6	3ABR	A	372		original	D	negative	9	amino_acid	0	1	1	0	0	0
+LTEE	P0AEJ6|88|3ABR|A|88	P0AEJ6	3ABR	A	88		original	I	hydrophobic	2	outside	0	0	0	0	0	0
+LTEE	P0AEL6|134|3TLK|A|134	P0AEL6	3TLK	A	134		original	D	negative	4	outside	0	0	0	0	0	0
+LTEE	P0AEL6|162|3TLK|A|162	P0AEL6	3TLK	A	162		original	I	hydrophobic	5	outside	0	0	0	0	0	0
+LTEE	P0AEL6|235|3TLK|A|235	P0AEL6	3TLK	A	235		original	A	hydrophobic	8	outside	0	0	0	0	0	0
+LTEE	P0AEL6|315|3TLK|A|315	P0AEL6	3TLK	A	315		original	K	positive	10	outside	0	0	0	0	0	0
+LTEE	P0AEP7|294|8BEO|A|294	P0AEP7	8BEO	A	294		original	E	negative	5	outside	0	0	0	0	0	0
+LTEE	P0AEP7|296|8BEO|A|296	P0AEP7	8BEO	A	296		original	R	positive	5	outside	0	0	0	0	0	0
+LTEE	P0AEP7|312|8BEO|A|312	P0AEP7	8BEO	A	312		original	L	hydrophobic	6	amino_acid	0	0	1	0	0	0
+LTEE	P0AEP7|321|8BEO|A|321	P0AEP7	8BEO	A	321		original	D	negative	6	outside	0	0	0	0	0	0
+LTEE	P0AEP7|537|8BEO|A|537	P0AEP7	8BEO	A	537		original	Q	polar	10	outside	0	0	0	0	0	0
+LTEE	P0AEP7|6|8BEO|A|6	P0AEP7	8BEO	A	6		original	A	hydrophobic	1	outside	0	0	0	0	0	0
+LTEE	P0AES0|355|2IO8|A|355	P0AES0	2IO8	A	355		original	K	positive	6	outside	0	0	0	0	0	0
+LTEE	P0AES0|411|2IO8|A|411	P0AES0	2IO8	A	411		original	R	positive	7	outside	0	0	0	0	0	0
+LTEE	P0AES0|422|2IO8|A|422	P0AES0	2IO8	A	422		original	D	negative	7	amino_acid	0	1	1	0	0	0
+LTEE	P0AES0|464|2IO8|A|464	P0AES0	2IO8	A	464		original	I	hydrophobic	8	amino_acid	0	1	1	0	0	0
+LTEE	P0AES2|247|4GYP|A|247	P0AES2	4GYP	A	247		original	K	positive	6	outside	0	0	0	0	0	0
+LTEE	P0AES2|50|4GYP|A|50	P0AES2	4GYP	A	50		original	T	polar	2	outside	0	0	0	0	0	0
+LTEE	P0AES4|279|9GGQ|A|279	P0AES4	9GGQ	A	279		original	E	negative	4	amino_acid	0	0	1	0	0	0
+LTEE	P0AES4|414|9GGQ|A|414	P0AES4	9GGQ	A	414		original	P	special	5	outside	0	0	0	0	0	0
+LTEE	P0AES4|428|9GGQ|A|428	P0AES4	9GGQ	A	428		original	G	special	6	outside	0	0	0	0	0	0
+LTEE	P0AES4|483|9GGQ|A|483	P0AES4	9GGQ	A	483		original	D	negative	6	outside	0	0	0	0	0	0
+LTEE	P0AES4|63|9GGQ|A|63	P0AES4	9GGQ	A	63		original	Y	aromatic	1	amino_acid	0	1	1	0	0	0
+LTEE	P0AES4|662|9GGQ|A|662	P0AES4	9GGQ	A	662		original	E	negative	8	nucleotide	0	1	1	0	0	0
+LTEE	P0AES4|726|9GGQ|A|726	P0AES4	9GGQ	A	726		original	L	hydrophobic	9	outside	0	0	0	0	0	0
+LTEE	P0AES4|732|9GGQ|A|732	P0AES4	9GGQ	A	732		original	V	hydrophobic	9	outside	0	0	0	0	0	0
+LTEE	P0AEV1|68|7LCM|A|68	P0AEV1	7LCM	A	68		original	K	positive	6	outside	0	0	0	0	0	0
+LTEE	P0AEV9|122|2E85|B|122	P0AEV9	2E85	B	122		original	Y	aromatic	8	outside	0	0	0	0	0	0
+LTEE	P0AEV9|5|2E85|B|5	P0AEV9	2E85	B	5		original	L	hydrophobic	1	outside	0	0	0	0	0	0
+LTEE	P0AEV9|69|2E85|B|69	P0AEV9	2E85	B	69		original	N	polar	5	outside	0	0	0	0	0	0
+LTEE	P0AEW6|187|6VWP|A|187	P0AEW6	6VWP	A	187		original	A	hydrophobic	5	outside	0	0	0	0	0	0
+LTEE	P0AEW6|214|6VWP|A|214	P0AEW6	6VWP	A	214		original	E	negative	5	outside	0	0	0	0	0	0
+LTEE	P0AEW6|267|6VWP|A|267	P0AEW6	6VWP	A	267		original	P	special	7	amino_acid	0	1	1	0	0	0
+LTEE	P0AEY3|94|3CRC|A|94	P0AEY3	3CRC	A	94		original	R	positive	5	amino_acid	0	0	1	0	0	0
+LTEE	P0AEY8|155|6VRZ|A|155	P0AEY8	6VRZ	A	155		original	L	hydrophobic	4	outside	0	0	0	0	0	0
+LTEE	P0AEY8|170|6VRZ|A|170	P0AEY8	6VRZ	A	170		original	W	aromatic	5	outside	0	0	0	0	0	0
+LTEE	P0AEY8|245|6VRZ|A|245	P0AEY8	6VRZ	A	245		original	I	hydrophobic	6	outside	0	0	0	0	0	0
+LTEE	P0AEY8|380|6VRZ|A|380	P0AEY8	6VRZ	A	380		original	F	aromatic	10	outside	0	0	0	0	0	0
+LTEE	P0AEZ3|148|3Q9L|A|148	P0AEZ3	3Q9L	A	148		original	S	polar	6	amino_acid	0	1	1	0	0	0
+LTEE	P0AF08|360|8ZKC|A|360	P0AF08	8ZKC	A	360		original	I	hydrophobic	10	outside	0	0	0	0	0	0
+LTEE	P0AF18|176|2P50|A|176	P0AF18	2P50	A	176		original	V	hydrophobic	5	outside	0	0	0	0	0	0
+LTEE	P0AF18|264|2P50|A|264	P0AF18	2P50	A	264		original	K	positive	7	amino_acid	0	0	1	0	0	0
+LTEE	P0AFC0|10|2O5W|A|10	P0AFC0	2O5W	A	10		original	V	hydrophobic	1	outside	0	0	0	0	0	0
+LTEE	P0AFD1|108|7NZ1|E|108	P0AFD1	7NZ1	E	108		original	A	hydrophobic	7	outside	0	0	0	0	0	0
+LTEE	P0AFF6|283|5LM9|A|283	P0AFF6	5LM9	A	283		original	F	aromatic	6	outside	0	0	0	0	0	0
+LTEE	P0AFF6|301|5LM9|A|301	P0AFF6	5LM9	A	301		original	D	negative	7	outside	0	0	0	0	0	0
+LTEE	P0AFF6|324|5LM9|A|324	P0AFF6	5LM9	A	324		original	N	polar	7	outside	0	0	0	0	0	0
+LTEE	P0AFF6|368|5LM9|A|368	P0AFF6	5LM9	A	368		original	D	negative	9	outside	0	0	0	0	0	0
+LTEE	P0AFF6|386|5LM9|A|386	P0AFF6	5LM9	A	386		original	Y	aromatic	9	outside	0	0	0	0	0	0
+LTEE	P0AFG8|297|2QTC|A|296	P0AFG8	2QTC	A	296		original	S	polar	4	outside	0	0	0	0	0	0
+LTEE	P0AFG8|316|2QTC|A|315	P0AFG8	2QTC	A	315		original	N	polar	4	outside	0	0	0	0	0	0
+LTEE	P0AFG8|472|2QTC|A|471	P0AFG8	2QTC	A	471		original	E	negative	6	outside	0	0	0	0	0	0
+LTEE	P0AFG8|68|2QTC|A|67	P0AFG8	2QTC	A	67		original	E	negative	1	outside	0	0	0	0	0	0
+LTEE	P0AFG8|84|2QTC|A|83	P0AFG8	2QTC	A	83		original	S	polar	1	outside	0	0	0	0	0	0
+LTEE	P0AFG8|883|2QTC|A|882	P0AFG8	2QTC	A	882		original	N	polar	10	amino_acid	0	1	1	0	0	0
+LTEE	P0AFI0|365|2Q28|A|365	P0AFI0	2Q28	A	365		original	T	polar	7	outside	0	0	0	0	0	0
+LTEE	P0AFJ5|111|2IYN|B|111	P0AFJ5	2IYN	B	111		repair	E	negative	9	outside	0	0	0	0	0	0
+LTEE	P0AFJ5|121|2IYN|B|121	P0AFJ5	2IYN	B	121		repair	R	positive	10	outside	0	0	0	0	0	0
+LTEE	P0AFJ5|5|2IYN|B|5	P0AFJ5	2IYN	B	5		repair	I	hydrophobic	1	outside	0	0	0	0	0	0
+LTEE	P0AFK0|198|5NJ9|B|198	P0AFK0	5NJ9	B	198		original	N	polar	5	outside	0	0	0	0	0	0
+LTEE	P0AFK0|201|5NJ9|B|201	P0AFK0	5NJ9	B	201		original	M	hydrophobic	5	amino_acid	0	1	1	0	0	0
+LTEE	P0AFX9|152|3M4W|A|152	P0AFX9	3M4W	A	152		original	T	polar	5	outside	0	0	0	0	0	0
+LTEE	P0AFX9|307|3M4W|A|307	P0AFX9	3M4W	A	307		original	R	positive	10	outside	0	0	0	0	0	0
+LTEE	P0AFX9|82|3M4W|A|82	P0AFX9	3M4W	A	82		original	E	negative	3	amino_acid	0	1	1	1	0	0
+LTEE	P0AG16|287|6CZF|A|286	P0AG16	6CZF	A	286		original	I	hydrophobic	6	outside	0	0	0	0	0	0
+LTEE	P0AG16|437|6CZF|A|436	P0AG16	6CZF	A	436		original	F	aromatic	9	outside	0	0	0	0	0	0
+LTEE	P0AG20|329|5IQR|8|329	P0AG20	5IQR	8	329		original	P	special	6	outside	0	0	0	0	0	0
+LTEE	P0AG20|573|5IQR|8|557	P0AG20	5IQR	8	557		original	D	negative	8	outside	0	0	0	0	0	0
+LTEE	P0AG30|22|8Q3P|A|22	P0AG30	8Q3P	A	22		original	G	special	1	outside	0	0	0	0	0	0
+LTEE	P0AG30|243|8Q3P|A|243	P0AG30	8Q3P	A	243		original	A	hydrophobic	6	outside	0	0	0	0	0	0
+LTEE	P0AG48|66|5WDT|R|66	P0AG48	5WDT	R	66		original	H	positive	7	outside	0	0	0	0	0	0
+LTEE	P0AG51|42|5WDT|Z|41	P0AG51	5WDT	Z	41		original	P	special	8	nucleotide	0	1	1	0	0	0
+LTEE	P0AG51|54|5WDT|Z|53	P0AG51	5WDT	Z	53		original	M	hydrophobic	10	nucleotide	0	0	1	0	0	0
+LTEE	P0AG76|132|7YZO|A|132	P0AG76	7YZO	A	132		original	L	hydrophobic	4	amino_acid	0	0	1	0	0	0
+LTEE	P0AG76|86|7YZO|A|86	P0AG76	7YZO	A	86		original	S	polar	3	amino_acid	0	0	1	0	0	0
+LTEE	P0AGD3|2|2NYB|A|1	P0AGD3	2NYB	A	1		original	S	polar	1	outside	0	0	0	0	0	0
+LTEE	P0AGD7|28|4C7O|C|28	P0AGD7	4C7O	C	28		repair	K	positive	1	outside	0	0	0	0	0	0
+LTEE	P0AGD7|88|4C7O|C|88	P0AGD7	4C7O	C	88		repair	E	negative	3	outside	0	0	0	0	0	0
+LTEE	P0AGE6|10|3SVL|B|10	P0AGE6	3SVL	B	10		original	L	hydrophobic	1	outside	0	0	0	0	0	0
+LTEE	P0AGE6|45|3SVL|B|45	P0AGE6	3SVL	B	45		original	D	negative	3	amino_acid	0	0	1	0	0	0
+LTEE	P0AGF4|424|4QIQ|A|424	P0AGF4	4QIQ	A	424		original	W	aromatic	9	outside	0	0	0	0	0	0
+LTEE	P0C0U4|154|5ZCT|A|154	P0C0U4	5ZCT	A	154		original	A	hydrophobic	6	amino_acid	0	1	1	0	0	0
+LTEE	P0C0U4|201|5ZCT|A|201	P0C0U4	5ZCT	A	201		original	I	hydrophobic	7	outside	0	0	0	0	0	0
+LTEE	P0CB39|398|5ZZU|B|398	P0CB39	5ZZU	B	398		repair	Y	aromatic	5	outside	0	0	0	0	0	0
+LTEE	P0CB39|563|5ZZU|B|563	P0CB39	5ZZU	B	563		repair	I	hydrophobic	10	outside	0	0	0	0	0	0
+LTEE	P10443|276|4JOM|A|276	P10443	4JOM	A	276		original	Y	aromatic	4	outside	0	0	0	0	0	0
+LTEE	P10443|346|4JOM|A|346	P10443	4JOM	A	346		original	E	negative	4	outside	0	0	0	0	0	0
+LTEE	P10443|489|4JOM|A|489	P10443	4JOM	A	489		original	E	negative	6	outside	0	0	0	0	0	0
+LTEE	P10443|539|4JOM|A|539	P10443	4JOM	A	539		original	T	polar	6	outside	0	0	0	0	0	0
+LTEE	P10443|590|4JOM|A|590	P10443	4JOM	A	590		original	P	special	7	outside	0	0	0	0	0	0
+LTEE	P10443|652|4JOM|A|652	P10443	4JOM	A	652		original	I	hydrophobic	8	outside	0	0	0	0	0	0
+LTEE	P10443|664|4JOM|A|664	P10443	4JOM	A	664		original	P	special	8	outside	0	0	0	0	0	0
+LTEE	P10443|786|4JOM|A|786	P10443	4JOM	A	786		original	V	hydrophobic	9	outside	0	0	0	0	0	0
+LTEE	P10902|364|1KNR|A|364	P10902	1KNR	A	364		original	R	positive	7	outside	0	0	0	0	0	0
+LTEE	P10902|429|1KNR|A|429	P10902	1KNR	A	429		original	N	polar	9	outside	0	0	0	0	0	0
+LTEE	P10902|6|1KNR|A|6	P10902	1KNR	A	6		original	E	negative	1	outside	0	0	0	0	0	0
+LTEE	P10903|14|4U4V|A|14	P10903	4U4V	A	14		original	V	hydrophobic	1	outside	0	0	0	0	0	0
+LTEE	P10903|193|4U4V|A|193	P10903	4U4V	A	193		original	I	hydrophobic	5	outside	0	0	0	0	0	0
+LTEE	P10903|249|4U4V|A|249	P10903	4U4V	A	249		original	P	special	6	outside	0	0	0	0	0	0
+LTEE	P10903|324|4U4V|A|324	P10903	4U4V	A	324		original	N	polar	7	outside	0	0	0	0	0	0
+LTEE	P10903|356|4U4V|A|356	P10903	4U4V	A	356		original	L	hydrophobic	8	outside	0	0	0	0	0	0
+LTEE	P10903|44|4U4V|A|44	P10903	4U4V	A	44		original	C	sulfur	1	outside	0	0	0	0	0	0
+LTEE	P11349|187|1R27|B|187	P11349	1R27	B	187		original	C	sulfur	5	outside	1	0	0	0	0	1
+LTEE	P11349|314|1R27|B|314	P11349	1R27	B	314		original	K	positive	7	outside	0	0	0	0	0	0
+LTEE	P11350|173|1Q16|C|173	P11350	1Q16	C	173		original	A	hydrophobic	8	outside	0	0	0	0	0	0
+LTEE	P11350|183|1Q16|C|183	P11350	1Q16	C	183		original	I	hydrophobic	9	outside	0	0	0	0	0	0
+LTEE	P11350|48|1Q16|C|48	P11350	1Q16	C	48		original	M	hydrophobic	3	amino_acid	0	1	1	1	0	0
+LTEE	P11350|7|1Q16|C|7	P11350	1Q16	C	7		original	F	aromatic	1	outside	0	0	0	0	0	0
+LTEE	P12281|170|1FC5|A|170	P12281	1FC5	A	170		original	A	hydrophobic	5	amino_acid	0	1	1	0	0	0
+LTEE	P12281|303|1FC5|A|303	P12281	1FC5	A	303		original	S	polar	8	outside	0	0	0	0	0	0
+LTEE	P12282|194|1JW9|B|194	P12282	1JW9	B	194		original	A	hydrophobic	8	amino_acid	0	1	1	0	0	0
+LTEE	P12282|75|1JW9|B|75	P12282	1JW9	B	75		original	T	polar	4	amino_acid	0	1	1	0	0	0
+LTEE	P12995|194|1DTY|A|194	P12995	1DTY	A	194		original	F	aromatic	5	outside	0	0	0	0	0	0
+LTEE	P12996|104|1R30|B|104	P12996	1R30	B	104		original	N	polar	4	outside	0	0	0	0	0	0
+LTEE	P12996|144|1R30|B|144	P12996	1R30	B	144		original	N	polar	5	outside	0	0	0	0	0	0
+LTEE	P12996|185|1R30|B|185	P12996	1R30	B	185		original	I	hydrophobic	6	outside	0	0	0	0	0	0
+LTEE	P12998|330|1DJ9|A|330	P12998	1DJ9	A	330		original	R	positive	9	outside	0	0	0	0	0	0
+LTEE	P12998|60|1DJ9|A|60	P12998	1DJ9	A	60		original	R	positive	2	outside	0	0	0	0	0	0
+LTEE	P13009|730|1BMT|A|730	P13009	1BMT	A	730		original	A	hydrophobic	4	outside	0	0	0	0	0	0
+LTEE	P13009|789|1BMT|A|789	P13009	1BMT	A	789		original	I	hydrophobic	6	outside	0	0	0	0	0	0
+LTEE	P13009|850|1BMT|A|850	P13009	1BMT	A	850		original	Y	aromatic	9	outside	0	0	0	0	0	0
+LTEE	P13036|164|1PO3|A|131	P13036	1PO3	A	131		original	S	polar	1	outside	0	0	0	0	0	0
+LTEE	P13036|400|1PO3|A|367	P13036	1PO3	A	367		original	G	special	5	outside	0	0	0	0	0	0
+LTEE	P13458|1042|7YZO|C|1042	P13458	7YZO	C	1042		original	E	negative	10	outside	0	0	0	0	0	0
+LTEE	P13458|191|7YZO|C|191	P13458	7YZO	C	191		original	E	negative	6	nucleotide	0	0	1	0	0	0
+LTEE	P13458|900|7YZO|C|900	P13458	7YZO	C	900		original	Q	polar	7	amino_acid	0	1	1	0	0	0
+LTEE	P13482|240|2WYN|A|240	P13482	2WYN	A	240		repair	Y	aromatic	4	amino_acid	0	0	1	0	0	0
+LTEE	P13482|336|2WYN|A|336	P13482	2WYN	A	336		repair	D	negative	6	outside	0	0	0	0	0	0
+LTEE	P13482|443|2WYN|A|443	P13482	2WYN	A	443		repair	S	polar	8	outside	0	0	0	0	0	0
+LTEE	P13482|470|2WYN|A|470	P13482	2WYN	A	470		repair	K	positive	9	outside	0	0	0	0	0	0
+LTEE	P13482|518|2WYN|A|518	P13482	2WYN	A	518		repair	F	aromatic	10	outside	0	0	0	0	0	0
+LTEE	P14900|110|2UAG|A|109	P14900	2UAG	A	109		original	I	hydrophobic	3	outside	0	0	0	0	0	0
+LTEE	P14900|394|2UAG|A|393	P14900	2UAG	A	393		original	A	hydrophobic	9	outside	0	0	0	0	0	0
+LTEE	P15034|129|1M35|A|128	P15034	1M35	A	128		original	Y	aromatic	3	amino_acid	0	0	1	0	0	0
+LTEE	P15034|2|1M35|A|1	P15034	1M35	A	1		original	S	polar	1	outside	0	0	0	0	0	0
+LTEE	P15034|307|1M35|A|306	P15034	1M35	A	306		original	P	special	7	outside	0	0	0	0	0	0
+LTEE	P15042|25|5TT5|A|25	P15042	5TT5	A	25		original	M	hydrophobic	1	outside	0	0	0	0	0	0
+LTEE	P15042|417|5TT5|A|417	P15042	5TT5	A	417		original	R	positive	8	outside	0	0	0	0	0	0
+LTEE	P15042|495|5TT5|A|495	P15042	5TT5	A	495		original	N	polar	9	outside	0	0	0	0	0	0
+LTEE	P15042|95|5TT5|A|95	P15042	5TT5	A	95		original	N	polar	2	outside	0	0	0	0	0	0
+LTEE	P15723|153|6OIW|A|153	P15723	6OIW	A	153		original	D	negative	4	outside	0	0	0	0	0	0
+LTEE	P15723|296|6OIW|A|296	P15723	6OIW	A	296		original	H	positive	6	outside	0	0	0	0	0	0
+LTEE	P15723|425|6OIW|A|425	P15723	6OIW	A	425		original	F	aromatic	9	outside	0	0	0	0	0	0
+LTEE	P15723|502|6OIW|A|502	P15723	6OIW	A	502		original	A	hydrophobic	10	amino_acid	0	1	1	0	0	0
+LTEE	P16384|234|3FOZ|A|234	P16384	3FOZ	A	234		original	F	aromatic	8	amino_acid	0	1	1	0	0	0
+LTEE	P16431|125|7Z0S|E|125	P16431	7Z0S	E	125		original	I	hydrophobic	3	outside	0	0	0	0	0	0
+LTEE	P16431|187|7Z0S|E|187	P16431	7Z0S	E	187		original	L	hydrophobic	4	amino_acid	0	1	1	0	0	0
+LTEE	P16431|35|7Z0S|E|35	P16431	7Z0S	E	35		original	V	hydrophobic	1	outside	0	0	0	0	0	0
+LTEE	P16431|477|7Z0S|E|477	P16431	7Z0S	E	477		original	P	special	9	outside	0	0	0	0	0	1
+LTEE	P16431|517|7Z0S|E|517	P16431	7Z0S	E	517		original	T	polar	10	amino_acid	0	1	1	0	0	0
+LTEE	P16432|154|7Z0S|F|154	P16432	7Z0S	F	154		original	T	polar	10	amino_acid	0	0	1	0	0	1
+LTEE	P16432|83|7Z0S|F|83	P16432	7Z0S	F	83		original	E	negative	5	amino_acid	0	1	1	1	1	1
+LTEE	P16432|8|7Z0S|F|8	P16432	7Z0S	F	8		original	V	hydrophobic	1	amino_acid	0	1	1	0	0	0
+LTEE	P16433|10|7Z0S|G|10	P16433	7Z0S	G	10		original	A	hydrophobic	1	amino_acid	0	0	1	0	0	0
+LTEE	P16433|217|7Z0S|G|217	P16433	7Z0S	G	217		original	T	polar	9	outside	0	0	0	0	0	0
+LTEE	P16433|26|7Z0S|G|26	P16433	7Z0S	G	26		original	M	hydrophobic	1	amino_acid	0	1	1	0	0	0
+LTEE	P16678|206|7Z15|I|206	P16678	7Z15	I	206		original	L	hydrophobic	9	amino_acid	0	1	1	0	0	0
+LTEE	P16678|209|7Z15|I|209	P16678	7Z15	I	209		original	A	hydrophobic	9	amino_acid	0	0	1	0	0	0
+LTEE	P16679|171|7Z15|K|171	P16679	7Z15	K	171		original	L	hydrophobic	8	outside	0	0	0	0	0	0
+LTEE	P16679|195|7Z15|K|195	P16679	7Z15	K	195		original	A	hydrophobic	9	outside	0	0	0	0	0	0
+LTEE	P16686|14|2FSU|A|14	P16686	2FSU	A	14		original	A	hydrophobic	1	outside	0	0	0	0	0	0
+LTEE	P16687|189|7Z15|C|189	P16687	7Z15	C	189		original	R	positive	6	amino_acid	0	1	1	0	0	0
+LTEE	P16688|219|4XB6|D|219	P16688	4XB6	D	219		original	F	aromatic	8	amino_acid	0	1	1	0	0	0
+LTEE	P16688|222|4XB6|D|222	P16688	4XB6	D	222		original	V	hydrophobic	8	outside	0	0	0	0	0	0
+LTEE	P16688|25|4XB6|D|25	P16688	4XB6	D	25		original	L	hydrophobic	1	amino_acid	0	1	1	0	0	0
+LTEE	P16688|33|4XB6|D|33	P16688	4XB6	D	33		original	Y	aromatic	2	amino_acid	0	1	1	0	0	0
+LTEE	P16688|66|4XB6|D|66	P16688	4XB6	D	66		original	L	hydrophobic	3	outside	0	0	0	0	0	0
+LTEE	P16692|11|3P2U|B|11	P16692	3P2U	B	11		original	G	special	1	outside	0	0	0	0	0	1
+LTEE	P16869|216|6E4V|A|216	P16869	6E4V	A	216		original	E	negative	3	outside	0	0	0	0	0	0
+LTEE	P16869|240|6E4V|A|240	P16869	6E4V	A	240		original	S	polar	3	outside	0	0	0	0	0	0
+LTEE	P16869|366|6E4V|A|366	P16869	6E4V	A	366		original	Y	aromatic	5	outside	0	0	0	0	0	0
+LTEE	P16869|557|6E4V|A|557	P16869	6E4V	A	557		original	F	aromatic	8	outside	0	0	0	0	0	0
+LTEE	P16869|581|6E4V|A|581	P16869	6E4V	A	581		original	Y	aromatic	8	outside	0	0	0	0	0	0
+LTEE	P16869|62|6E4V|A|62	P16869	6E4V	A	62		original	V	hydrophobic	1	outside	0	0	0	0	0	0
+LTEE	P16869|65|6E4V|A|65	P16869	6E4V	A	65		original	T	polar	1	outside	0	0	0	0	0	0
+LTEE	P16869|680|6E4V|A|680	P16869	6E4V	A	680		original	D	negative	10	outside	0	0	0	0	0	0
+LTEE	P16869|688|6E4V|A|688	P16869	6E4V	A	688		original	T	polar	10	outside	0	0	0	0	0	0
+LTEE	P16869|697|6E4V|A|697	P16869	6E4V	A	697		original	V	hydrophobic	10	outside	0	0	0	0	0	0
+LTEE	P17109|126|3HWW|A|126	P17109	3HWW	A	126		original	F	aromatic	3	amino_acid	0	1	1	0	0	0
+LTEE	P17109|209|3HWW|A|209	P17109	3HWW	A	209		original	E	negative	4	outside	0	0	0	0	0	0
+LTEE	P17109|317|3HWW|A|317	P17109	3HWW	A	317		original	D	negative	6	amino_acid	0	1	1	0	0	0
+LTEE	P17109|74|3HWW|A|74	P17109	3HWW	A	74		original	A	hydrophobic	2	outside	0	0	0	0	0	0
+LTEE	P17169|254|7DNR|A|254	P17169	7DNR	A	254		original	Q	polar	1	outside	0	0	0	0	0	0
+LTEE	P17169|288|7DNR|A|288	P17169	7DNR	A	288		original	E	negative	2	outside	0	0	0	0	0	0
+LTEE	P17169|359|7DNR|A|359	P17169	7DNR	A	359		original	G	special	4	outside	0	0	0	0	0	0
+LTEE	P17169|578|7DNR|A|578	P17169	7DNR	A	578		original	T	polar	10	outside	0	0	0	0	0	0
+LTEE	P17315|144|2HDF|A|144	P17315	2HDF	A	144		original	Y	aromatic	2	outside	0	0	0	0	0	0
+LTEE	P17315|208|2HDF|A|208	P17315	2HDF	A	208		original	A	hydrophobic	3	outside	0	0	0	0	0	0
+LTEE	P17315|517|2HDF|A|517	P17315	2HDF	A	517		original	V	hydrophobic	8	outside	0	0	0	0	0	0
+LTEE	P17315|548|2HDF|A|548	P17315	2HDF	A	548		original	N	polar	9	outside	0	0	0	0	0	0
+LTEE	P17315|587|2HDF|A|587	P17315	2HDF	A	587		original	W	aromatic	9	outside	0	0	0	0	0	0
+LTEE	P17802|208|1KG2|A|208	P17802	1KG2	A	208		original	C	sulfur	10	outside	1	0	0	0	0	1
+LTEE	P17802|40|1KG2|A|40	P17802	1KG2	A	40		original	L	hydrophobic	2	outside	0	0	0	0	0	0
+LTEE	P17802|82|1KG2|A|82	P17802	1KG2	A	82		original	Y	aromatic	4	outside	0	0	0	0	0	0
+LTEE	P17888|563|6DCR|A|563	P17888	6DCR	A	563		original	L	hydrophobic	8	outside	0	0	0	0	0	0
+LTEE	P17888|668|6DCR|A|668	P17888	6DCR	A	668		original	E	negative	10	outside	0	0	0	0	0	0
+LTEE	P17888|8|6DCR|A|8	P17888	6DCR	A	8		original	L	hydrophobic	1	outside	0	0	0	0	0	0
+LTEE	P17952|279|2F00|B|279	P17952	2F00	B	279		original	K	positive	6	outside	0	0	0	0	0	0
+LTEE	P18956|284|2DG5|A|284	P18956	2DG5	A	284		original	G	special	8	amino_acid	0	1	1	0	0	0
+LTEE	P19636|136|3ABR|B|136	P19636	3ABR	B	136		original	R	positive	4	amino_acid	0	1	1	0	0	0
+LTEE	P19636|189|3ABR|B|189	P19636	3ABR	B	189		original	L	hydrophobic	6	outside	0	0	0	0	0	0
+LTEE	P19636|210|3ABR|B|210	P19636	3ABR	B	210		original	E	negative	7	outside	0	0	0	0	0	0
+LTEE	P19636|51|3ABR|B|51	P19636	3ABR	B	51		original	E	negative	1	outside	0	0	0	0	0	0
+LTEE	P19636|59|3ABR|B|59	P19636	3ABR	B	59		original	E	negative	1	amino_acid	0	0	1	0	0	0
+LTEE	P19926|260|6RMR|B|238	P19926	6RMR	B	238		original	K	positive	7	outside	0	0	0	0	0	0
+LTEE	P19926|311|6RMR|B|289	P19926	6RMR	B	289		original	H	positive	8	outside	0	0	0	0	0	0
+LTEE	P20083|288|1S16|A|1288	P20083	1S16	A	1288		original	L	hydrophobic	8	outside	0	0	0	0	0	0
+LTEE	P20083|88|1S16|A|1088	P20083	1S16	A	1088		original	E	negative	3	outside	0	0	0	0	0	0
+LTEE	P21165|138|4QR8|A|138	P21165	4QR8	A	138		original	Q	polar	4	outside	0	0	0	0	0	0
+LTEE	P21165|223|4QR8|A|223	P21165	4QR8	A	223		original	H	positive	6	amino_acid	0	1	1	0	0	0
+LTEE	P21179|157|3P9Q|A|157	P21179	3P9Q	A	157		original	N	polar	2	outside	0	0	0	0	0	0
+LTEE	P21179|248|3P9Q|A|248	P21179	3P9Q	A	248		original	E	negative	4	amino_acid	0	0	1	0	0	0
+LTEE	P21179|367|3P9Q|A|367	P21179	3P9Q	A	367		original	V	hydrophobic	5	outside	0	0	0	0	0	0
+LTEE	P21179|389|3P9Q|A|389	P21179	3P9Q	A	389		original	A	hydrophobic	5	outside	0	0	0	0	0	0
+LTEE	P21179|531|3P9Q|A|531	P21179	3P9Q	A	531		original	L	hydrophobic	7	amino_acid	0	0	1	0	0	0
+LTEE	P21179|606|3P9Q|A|606	P21179	3P9Q	A	606		original	L	hydrophobic	8	outside	0	0	0	0	0	0
+LTEE	P21189|200|3K59|A|200	P21189	3K59	A	200		original	S	polar	3	outside	0	0	0	0	0	0
+LTEE	P21189|220|3K59|A|220	P21189	3K59	A	220		original	I	hydrophobic	3	outside	0	0	0	0	0	0
+LTEE	P21189|227|3K59|A|227	P21189	3K59	A	227		original	Q	polar	3	outside	0	0	0	0	0	0
+LTEE	P21189|260|3K59|A|260	P21189	3K59	A	260		original	F	aromatic	4	nucleotide	0	1	1	0	0	0
+LTEE	P21189|449|3K59|A|449	P21189	3K59	A	449		original	H	positive	6	outside	0	0	0	0	0	0
+LTEE	P21189|594|3K59|A|594	P21189	3K59	A	594		original	Y	aromatic	8	outside	0	0	0	0	0	0
+LTEE	P21189|675|3K59|A|675	P21189	3K59	A	675		original	A	hydrophobic	9	outside	0	0	0	0	0	0
+LTEE	P21189|736|3K59|A|736	P21189	3K59	A	736		original	G	special	10	nucleotide	0	0	1	0	0	0
+LTEE	P21338|106|2PQX|A|83	P21338	2PQX	A	83		original	R	positive	4	outside	0	0	0	0	0	0
+LTEE	P21338|244|2PQX|A|221	P21338	2PQX	A	221		original	S	polar	10	outside	0	0	0	0	0	0
+LTEE	P21338|41|2PQX|A|18	P21338	2PQX	A	18		original	L	hydrophobic	1	outside	0	0	0	0	0	0
+LTEE	P21513|137|5F6C|A|137	P21513	5F6C	A	137		original	G	special	3	nucleotide	0	1	1	0	0	0
+LTEE	P21513|281|5F6C|A|281	P21513	5F6C	A	281		original	R	positive	6	amino_acid	0	1	1	0	0	0
+LTEE	P21513|315|5F6C|A|315	P21513	5F6C	A	315		original	I	hydrophobic	7	outside	0	0	0	0	0	0
+LTEE	P21513|31|5F6C|A|31	P21513	5F6C	A	31		original	S	polar	1	amino_acid	0	0	1	0	0	0
+LTEE	P21513|331|5F6C|A|331	P21513	5F6C	A	331		original	A	hydrophobic	7	outside	0	0	0	0	0	0
+LTEE	P21514|136|4LJ3|A|136	P21514	4LJ3	A	136		original	V	hydrophobic	2	outside	0	0	0	0	0	0
+LTEE	P21514|141|4LJ3|A|141	P21514	4LJ3	A	141		original	E	negative	2	outside	0	0	0	0	0	0
+LTEE	P21693|122|7PLI|A|122	P21693	7PLI	A	122		original	A	hydrophobic	3	nucleotide	0	0	1	0	0	0
+LTEE	P21693|294|7PLI|A|294	P21693	7PLI	A	294		original	V	hydrophobic	7	outside	0	0	0	0	0	0
+LTEE	P21693|80|7PLI|A|80	P21693	7PLI	A	80		original	T	polar	2	nucleotide	0	1	1	0	0	0
+LTEE	P21866|63|1ZH4|A|63	P21866	1ZH4	A	63		original	F	aromatic	6	outside	0	0	0	0	0	0
+LTEE	P21888|328|1LI5|A|328	P21888	1LI5	A	328		original	K	positive	9	outside	0	0	0	0	0	0
+LTEE	P21888|373|1LI5|A|373	P21888	1LI5	A	373		original	D	negative	10	outside	0	0	0	0	0	0
+LTEE	P21888|62|1LI5|A|62	P21888	1LI5	A	62		original	K	positive	2	outside	0	0	0	0	0	0
+LTEE	P21889|157|1EQR|A|157	P21889	1EQR	A	157		original	F	aromatic	3	amino_acid	0	1	1	0	0	0
+LTEE	P21889|159|1EQR|A|159	P21889	1EQR	A	159		original	D	negative	3	amino_acid	0	1	1	0	0	0
+LTEE	P21889|415|1EQR|A|415	P21889	1EQR	A	415		original	K	positive	8	outside	0	0	0	0	0	0
+LTEE	P22259|262|2PY7|X|262	P22259	2PY7	X	262		original	K	positive	5	outside	0	0	0	0	0	0
+LTEE	P22259|374|2PY7|X|374	P22259	2PY7	X	374		original	L	hydrophobic	7	outside	0	0	0	0	0	0
+LTEE	P23367|169|7P8V|A|169	P23367	7P8V	A	169		original	N	polar	6	nucleotide	0	0	1	0	0	0
+LTEE	P23522|131|1DXE|A|131	P23522	1DXE	A	131		original	M	hydrophobic	6	amino_acid	0	1	1	0	0	0
+LTEE	P23836|77|2PL1|A|77	P23836	2PL1	A	77		original	V	hydrophobic	7	amino_acid	0	0	1	0	0	0
+LTEE	P23837|370|1ID0|A|370	P23837	1ID0	A	370		original	I	hydrophobic	3	outside	0	0	0	0	0	0
+LTEE	P23847|169|1DPE|A|141	P23847	1DPE	A	141		original	R	positive	3	outside	0	0	0	0	0	0
+LTEE	P23847|235|1DPE|A|207	P23847	1DPE	A	207		original	T	polar	5	outside	0	0	0	0	0	0
+LTEE	P23847|287|1DPE|A|259	P23847	1DPE	A	259		original	M	hydrophobic	6	outside	0	0	0	0	0	0
+LTEE	P23847|458|1DPE|A|430	P23847	1DPE	A	430		original	N	polar	9	outside	0	0	0	0	0	0
+LTEE	P23847|519|1DPE|A|491	P23847	1DPE	A	491		original	Y	aromatic	10	outside	0	0	0	0	0	0
+LTEE	P23847|77|1DPE|A|49	P23847	1DPE	A	49		original	G	special	1	outside	0	0	0	0	0	0
+LTEE	P23865|169|6IQQ|C|169	P23865	6IQQ	C	169		original	K	positive	3	outside	0	0	0	0	0	0
+LTEE	P23865|308|6IQQ|C|308	P23865	6IQQ	C	308		original	K	positive	5	outside	0	0	0	0	0	0
+LTEE	P23865|326|6IQQ|C|326	P23865	6IQQ	C	326		original	T	polar	5	outside	0	0	0	0	0	0
+LTEE	P23865|385|6IQQ|C|385	P23865	6IQQ	C	385		original	V	hydrophobic	6	outside	0	0	0	0	0	0
+LTEE	P23865|531|6IQQ|C|531	P23865	6IQQ	C	531		original	P	special	8	outside	0	0	0	0	0	0
+LTEE	P23865|632|6IQQ|C|632	P23865	6IQQ	C	632		original	K	positive	10	outside	0	0	0	0	0	0
+LTEE	P23865|633|6IQQ|C|633	P23865	6IQQ	C	633		original	R	positive	10	outside	0	0	0	0	0	0
+LTEE	P23874|179|3DNT|B|179	P23874	3DNT	B	179		repair	I	hydrophobic	5	outside	0	0	0	0	0	0
+LTEE	P23874|305|3DNT|B|305	P23874	3DNT	B	305		repair	I	hydrophobic	7	outside	0	0	0	0	0	0
+LTEE	P23874|337|3DNT|B|337	P23874	3DNT	B	337		repair	F	aromatic	8	outside	0	0	0	0	0	0
+LTEE	P23874|80|3DNT|B|80	P23874	3DNT	B	80		repair	H	positive	2	outside	0	0	0	0	0	0
+LTEE	P23886|148|7ZDL|C|148	P23886	7ZDL	C	148		original	I	hydrophobic	3	outside	0	0	0	0	0	0
+LTEE	P23886|410|7ZDL|C|410	P23886	7ZDL	C	410		original	A	hydrophobic	8	amino_acid	0	0	1	0	0	0
+LTEE	P23890|23|5JU7|A|23	P23890	5JU7	A	23		original	N	polar	3	outside	0	0	0	0	0	0
+LTEE	P23909|117|1E3M|A|117	P23909	1E3M	A	117		original	G	special	2	outside	0	0	0	0	0	0
+LTEE	P23909|500|1E3M|A|500	P23909	1E3M	A	500		original	R	positive	7	nucleotide	0	1	1	0	0	0
+LTEE	P24171|507|1Y79|1|506	P24171	1Y79	1	506		original	H	positive	8	outside	0	0	0	0	0	0
+LTEE	P24171|601|1Y79|1|600	P24171	1Y79	1	600		original	A	hydrophobic	9	outside	0	0	0	0	0	0
+LTEE	P24182|404|3RUP|B|404	P24182	3RUP	B	404		original	N	polar	10	amino_acid	0	1	1	0	0	0
+LTEE	P24203|31|4IXM|A|31	P24203	4IXM	A	31		original	Y	aromatic	1	outside	0	0	0	0	0	0
+LTEE	P24215|196|4EAC|C|196	P24215	4EAC	C	196		repair	H	positive	5	outside	0	0	0	0	0	0
+LTEE	P24215|42|4EAC|C|42	P24215	4EAC	C	42		repair	V	hydrophobic	2	outside	0	0	0	0	0	0
+LTEE	P24215|54|4EAC|C|54	P24215	4EAC	C	54		repair	D	negative	2	outside	0	0	0	0	0	0
+LTEE	P24224|120|5VBX|A|120	P24224	5VBX	A	120		original	A	hydrophobic	10	amino_acid	0	1	1	0	0	0
+LTEE	P24224|84|5VBX|A|84	P24224	5VBX	A	84		original	L	hydrophobic	7	amino_acid	0	1	1	0	0	0
+LTEE	P24232|10|1GVH|A|10	P24232	1GVH	A	10		original	V	hydrophobic	1	amino_acid	0	0	1	0	0	0
+LTEE	P24232|152|1GVH|A|152	P24232	1GVH	A	152		original	T	polar	4	outside	0	0	0	0	0	0
+LTEE	P24232|186|1GVH|A|186	P24232	1GVH	A	186		original	G	special	5	amino_acid	0	0	1	0	0	0
+LTEE	P24232|394|1GVH|A|394	P24232	1GVH	A	394		original	K	positive	10	amino_acid	0	1	1	0	0	0
+LTEE	P25397|99|2XVA|A|99	P25397	2XVA	A	99		original	I	hydrophobic	6	outside	0	0	0	0	0	0
+LTEE	P25522|354|2GJ8|D|354	P25522	2GJ8	D	354		repair	L	hydrophobic	9	outside	0	0	0	0	0	0
+LTEE	P25524|361|3R0D|A|360	P25524	3R0D	A	360		original	T	polar	9	outside	0	0	0	0	0	0
+LTEE	P25524|408|3R0D|A|407	P25524	3R0D	A	407		original	T	polar	10	outside	0	0	0	0	0	0
+LTEE	P25714|56|3BS6|B|56	P25714	3BS6	B	56		repair	G	special	1	outside	0	0	0	0	0	0
+LTEE	P25718|213|8IM8|A|213	P25718	8IM8	A	213		original	H	positive	2	outside	0	0	0	0	0	0
+LTEE	P25718|643|8IM8|A|643	P25718	8IM8	A	643		original	I	hydrophobic	10	outside	0	0	0	0	0	0
+LTEE	P25746|47|1QZ4|A|47	P25746	1QZ4	A	47		original	N	polar	3	outside	0	0	0	0	0	0
+LTEE	P25746|5|1QZ4|A|5	P25746	1QZ4	A	5		original	Y	aromatic	1	outside	0	0	0	0	0	0
+LTEE	P27254|119|2P67|A|119	P27254	2P67	A	119		original	I	hydrophobic	4	outside	0	0	0	0	0	0
+LTEE	P27254|235|2P67|A|235	P27254	2P67	A	235		original	V	hydrophobic	7	outside	0	0	0	0	0	0
+LTEE	P27254|260|2P67|A|260	P27254	2P67	A	260		original	L	hydrophobic	8	outside	0	0	0	0	0	0
+LTEE	P27254|278|2P67|A|278	P27254	2P67	A	278		original	L	hydrophobic	9	amino_acid	0	1	1	0	0	0
+LTEE	P27254|30|2P67|A|30	P27254	2P67	A	30		original	E	negative	2	amino_acid	0	0	1	0	0	0
+LTEE	P27254|78|2P67|A|78	P27254	2P67	A	78		original	L	hydrophobic	3	outside	0	0	0	0	0	0
+LTEE	P27302|152|6TJ9|A|152	P27302	6TJ9	A	152		original	F	aromatic	3	outside	0	0	0	0	0	0
+LTEE	P27302|287|6TJ9|A|287	P27302	6TJ9	A	287		original	P	special	5	outside	0	0	0	0	0	0
+LTEE	P27302|660|6TJ9|A|660	P27302	6TJ9	A	660		original	K	positive	10	outside	0	0	0	0	0	0
+LTEE	P27431|115|4LIT|A|149	P27431	4LIT	A	149		original	F	aromatic	4	outside	0	0	0	0	0	0
+LTEE	P27431|3|4LIT|A|37	P27431	4LIT	A	37		original	Y	aromatic	1	outside	0	0	0	0	0	0
+LTEE	P27828|112|1F6D|A|112	P27828	1F6D	A	112		original	P	special	3	amino_acid	0	1	1	0	0	0
+LTEE	P27828|160|1F6D|A|160	P27828	1F6D	A	160		original	N	polar	5	amino_acid	0	1	1	0	0	0
+LTEE	P27828|81|1F6D|A|81	P27828	1F6D	A	81		original	I	hydrophobic	3	outside	0	0	0	0	0	0
+LTEE	P27838|77|2EFF|A|77	P27838	2EFF	A	77		original	E	negative	8	outside	0	0	0	0	0	0
+LTEE	P27859|105|1XWY|A|105	P27859	1XWY	A	105		original	E	negative	5	outside	0	0	0	0	0	0
+LTEE	P27859|253|1XWY|A|253	P27859	1XWY	A	253		original	K	positive	10	outside	0	0	0	0	0	0
+LTEE	P27859|72|1XWY|A|72	P27859	1XWY	A	72		original	A	hydrophobic	3	outside	0	0	0	0	0	0
+LTEE	P28248|77|2J4H|A|77	P28248	2J4H	A	77		original	E	negative	5	outside	0	0	0	0	0	0
+LTEE	P28306|191|2R1F|A|191	P28306	2R1F	A	191		original	S	polar	5	outside	0	0	0	0	0	0
+LTEE	P28306|259|2R1F|A|259	P28306	2R1F	A	259		original	K	positive	7	amino_acid	0	1	1	0	0	0
+LTEE	P28631|103|3GLG|E|103	P28631	3GLG	E	103		original	H	positive	4	outside	0	0	0	0	0	0
+LTEE	P28631|82|3GLG|E|82	P28631	3GLG	E	82		original	E	negative	3	outside	0	0	0	0	0	0
+LTEE	P29018|25|7ZDF|D|25	P29018	7ZDF	D	25		original	N	polar	1	outside	0	0	0	0	0	0
+LTEE	P29018|427|7ZDF|D|427	P29018	7ZDF	D	427		original	W	aromatic	8	amino_acid	0	1	1	0	0	0
+LTEE	P29018|436|7ZDF|D|436	P29018	7ZDF	D	436		original	A	hydrophobic	8	amino_acid	0	1	1	0	0	0
+LTEE	P29018|43|7ZDF|D|43	P29018	7ZDF	D	43		original	W	aromatic	1	outside	0	0	0	0	0	0
+LTEE	P29018|477|7ZDF|D|477	P29018	7ZDF	D	477		original	T	polar	9	outside	0	0	0	0	0	0
+LTEE	P29018|514|7ZDF|D|514	P29018	7ZDF	D	514		original	A	hydrophobic	9	amino_acid	0	0	1	0	0	0
+LTEE	P29018|61|7ZDF|D|61	P29018	7ZDF	D	61		original	A	hydrophobic	2	amino_acid	0	0	1	0	0	0
+LTEE	P29208|149|1R6W|A|149	P29208	1R6W	A	149		original	L	hydrophobic	5	outside	0	0	0	0	0	0
+LTEE	P29208|236|1R6W|A|236	P29208	1R6W	A	236		original	P	special	8	outside	0	0	0	0	0	0
+LTEE	P29745|148|1VIX|A|148	P29745	1VIX	A	148		original	I	hydrophobic	4	outside	0	0	0	0	0	0
+LTEE	P29745|244|1VIX|A|244	P29745	1VIX	A	244		original	E	negative	6	outside	0	0	0	0	0	0
+LTEE	P29745|312|1VIX|A|312	P29745	1VIX	A	312		original	E	negative	8	outside	0	0	0	0	0	0
+LTEE	P30749|78|1NVJ|D|78	P30749	1NVJ	D	78		repair	R	positive	6	outside	0	0	0	0	0	0
+LTEE	P30750|241|6CVL|C|241	P30750	6CVL	C	241		original	I	hydrophobic	8	amino_acid	0	0	1	0	0	0
+LTEE	P30750|273|6CVL|C|273	P30750	6CVL	C	273		original	F	aromatic	8	amino_acid	0	0	1	0	0	0
+LTEE	P30850|117|2ID0|A|117	P30850	2ID0	A	117		original	G	special	2	outside	0	0	0	0	0	0
+LTEE	P30850|23|2ID0|A|23	P30850	2ID0	A	23		original	E	negative	1	outside	0	0	0	0	0	0
+LTEE	P30850|421|2ID0|A|421	P30850	2ID0	A	421		original	P	special	7	outside	0	0	0	0	0	0
+LTEE	P31133|102|8ASZ|A|102	P31133	8ASZ	A	102		original	D	negative	3	outside	0	0	0	0	0	0
+LTEE	P31133|292|8ASZ|A|292	P31133	8ASZ	A	292		original	A	hydrophobic	8	outside	0	0	0	0	0	0
+LTEE	P31133|83|8ASZ|A|83	P31133	8ASZ	A	83		original	V	hydrophobic	2	outside	0	0	0	0	0	0
+LTEE	P31224|1042|4ZIV|B|1042	P31224	4ZIV	B	1042		original	H	positive	10	outside	0	0	0	0	0	0
+LTEE	P31224|498|4ZIV|B|498	P31224	4ZIV	B	498		original	K	positive	5	outside	0	0	0	0	0	0
+LTEE	P31224|571|4ZIV|B|571	P31224	4ZIV	B	571		original	V	hydrophobic	6	outside	0	0	0	0	0	0
+LTEE	P31545|210|2Y4F|A|175	P31545	2Y4F	A	175		original	R	positive	5	amino_acid	0	0	1	0	0	0
+LTEE	P31545|353|2Y4F|A|318	P31545	2Y4F	A	318		original	S	polar	9	amino_acid	0	1	1	0	0	0
+LTEE	P31545|361|2Y4F|A|326	P31545	2Y4F	A	326		original	Q	polar	9	amino_acid	0	0	1	0	0	0
+LTEE	P31545|55|2Y4F|A|20	P31545	2Y4F	A	20		original	P	special	1	outside	0	0	0	0	0	0
+LTEE	P31553|136|3HFX|A|136	P31553	3HFX	A	136		original	A	hydrophobic	3	outside	0	0	0	0	0	0
+LTEE	P31553|155|3HFX|A|155	P31553	3HFX	A	155		original	V	hydrophobic	3	outside	0	0	0	0	0	0
+LTEE	P31553|170|3HFX|A|170	P31553	3HFX	A	170		original	R	positive	4	outside	0	0	0	0	0	0
+LTEE	P31553|181|3HFX|A|181	P31553	3HFX	A	181		original	E	negative	4	outside	0	0	0	0	0	0
+LTEE	P31553|283|3HFX|A|283	P31553	3HFX	A	283		original	M	hydrophobic	6	amino_acid	0	1	1	0	0	0
+LTEE	P31553|346|3HFX|A|346	P31553	3HFX	A	346		original	E	negative	7	outside	0	0	0	0	0	0
+LTEE	P31979|228|7NZ1|F|228	P31979	7NZ1	F	228		original	I	hydrophobic	6	outside	0	0	0	0	0	0
+LTEE	P32099|170|3A7R|A|169	P32099	3A7R	A	169		original	K	positive	6	outside	0	0	0	0	0	0
+LTEE	P32099|98|3A7R|A|97	P32099	3A7R	A	97		original	K	positive	3	outside	0	0	0	0	0	0
+LTEE	P32131|204|1OLT|A|204	P32131	1OLT	A	204		original	T	polar	5	outside	0	0	0	0	0	0
+LTEE	P32131|438|1OLT|A|438	P32131	1OLT	A	438		original	M	hydrophobic	10	outside	0	0	0	0	0	0
+LTEE	P32143|223|7AGH|C|223	P32143	7AGH	C	223		original	N	polar	8	outside	0	0	0	0	0	0
+LTEE	P32169|160|1GT7|A|160	P32169	1GT7	A	160		original	V	hydrophobic	6	amino_acid	0	0	1	0	0	0
+LTEE	P32169|262|1GT7|A|262	P32169	1GT7	A	262		original	R	positive	10	amino_acid	0	1	1	0	0	0
+LTEE	P32169|42|1GT7|A|42	P32169	1GT7	A	42		original	I	hydrophobic	2	amino_acid	0	0	1	0	0	0
+LTEE	P32173|35|1FRW|A|35	P32173	1FRW	A	35		original	L	hydrophobic	2	outside	0	0	0	0	0	0
+LTEE	P32664|142|2GB5|A|142	P32664	2GB5	A	142		original	L	hydrophobic	6	outside	0	0	0	0	0	0
+LTEE	P33022|230|1Q8F|A|230	P33022	1Q8F	A	230		original	N	polar	8	amino_acid	0	1	1	0	0	0
+LTEE	P33022|75|1Q8F|A|75	P33022	1Q8F	A	75		original	Q	polar	3	amino_acid	0	0	1	0	0	0
+LTEE	P33025|61|4GIM|A|61	P33025	4GIM	A	61		original	V	hydrophobic	2	outside	0	0	0	0	0	0
+LTEE	P33025|6|4GIM|A|6	P33025	4GIM	A	6		original	I	hydrophobic	1	amino_acid	0	1	1	0	0	0
+LTEE	P33136|111|1TXK|A|111	P33136	1TXK	A	111		original	D	negative	2	outside	0	0	0	0	0	0
+LTEE	P33136|267|1TXK|A|267	P33136	1TXK	A	267		original	Y	aromatic	5	outside	0	0	0	0	0	0
+LTEE	P33136|368|1TXK|A|368	P33136	1TXK	A	368		original	T	polar	7	outside	0	0	0	0	0	0
+LTEE	P33221|102|1KJI|A|102	P33221	1KJI	A	102		original	V	hydrophobic	3	outside	0	0	0	0	0	0
+LTEE	P33221|138|1KJI|A|138	P33221	1KJI	A	138		original	E	negative	4	outside	0	0	0	0	0	0
+LTEE	P33221|246|1KJI|A|246	P33221	1KJI	A	246		original	R	positive	7	outside	0	0	0	0	0	0
+LTEE	P33221|66|1KJI|A|66	P33221	1KJI	A	66		original	A	hydrophobic	2	outside	0	0	0	0	0	0
+LTEE	P33222|159|7UK7|A|159	P33222	7UK7	A	159		original	L	hydrophobic	5	outside	0	0	0	0	0	0
+LTEE	P33222|197|7UK7|A|197	P33222	7UK7	A	197		original	A	hydrophobic	6	outside	0	0	0	0	0	0
+LTEE	P33222|208|7UK7|A|208	P33222	7UK7	A	208		original	D	negative	6	outside	0	0	0	0	0	0
+LTEE	P33224|229|3DJL|A|229	P33224	3DJL	A	229		original	A	hydrophobic	5	outside	0	0	0	0	0	0
+LTEE	P33224|26|3DJL|A|26	P33224	3DJL	A	26		original	A	hydrophobic	1	outside	0	0	0	0	0	0
+LTEE	P33224|40|3DJL|A|40	P33224	3DJL	A	40		original	S	polar	1	outside	0	0	0	0	0	0
+LTEE	P33224|523|3DJL|A|523	P33224	3DJL	A	523		original	L	hydrophobic	10	amino_acid	0	0	1	0	0	0
+LTEE	P33225|186|9H4T|B|186	P33225	9H4T	B	186		repair	T	polar	2	outside	0	0	0	0	0	0
+LTEE	P33225|190|9H4T|B|190	P33225	9H4T	B	190		repair	Y	aromatic	2	outside	0	0	0	0	0	1
+LTEE	P33225|246|9H4T|B|246	P33225	9H4T	B	246		repair	D	negative	3	outside	0	0	0	0	0	0
+LTEE	P33225|285|9H4T|B|285	P33225	9H4T	B	285		repair	K	positive	3	outside	0	0	0	0	0	0
+LTEE	P33225|398|9H4T|B|398	P33225	9H4T	B	398		repair	I	hydrophobic	5	outside	0	0	0	0	0	0
+LTEE	P33225|412|9H4T|B|412	P33225	9H4T	B	412		repair	N	polar	5	outside	0	0	0	0	0	0
+LTEE	P33225|470|9H4T|B|470	P33225	9H4T	B	470		repair	K	positive	6	outside	0	0	0	0	0	0
+LTEE	P33225|754|9H4T|B|754	P33225	9H4T	B	754		repair	A	hydrophobic	9	outside	0	0	0	0	0	0
+LTEE	P33368|11|6OZ7|A|11	P33368	6OZ7	A	11		original	D	negative	1	outside	0	0	0	0	0	0
+LTEE	P33371|139|4YCO|A|139	P33371	4YCO	A	139		original	K	positive	5	nucleotide	0	0	1	0	0	0
+LTEE	P33371|146|4YCO|A|146	P33371	4YCO	A	146		original	S	polar	5	outside	0	0	0	0	0	0
+LTEE	P33371|158|4YCO|A|158	P33371	4YCO	A	158		original	Q	polar	5	outside	0	0	0	0	0	0
+LTEE	P33371|170|4YCO|A|170	P33371	4YCO	A	170		original	R	positive	6	outside	0	0	0	0	0	0
+LTEE	P33371|55|4YCO|A|55	P33371	4YCO	A	55		original	N	polar	2	outside	0	0	0	0	0	0
+LTEE	P33590|136|7A0C|A|114	P33590	7A0C	A	114		original	S	polar	3	outside	0	0	0	0	0	0
+LTEE	P33590|235|7A0C|A|213	P33590	7A0C	A	213		original	D	negative	5	outside	0	0	0	0	0	0
+LTEE	P33650|137|3HYT|A|137	P33650	3HYT	A	137		original	L	hydrophobic	5	amino_acid	0	0	1	0	0	0
+LTEE	P33650|219|3HYT|A|219	P33650	3HYT	A	219		original	A	hydrophobic	9	outside	0	0	0	0	0	0
+LTEE	P33650|49|3HYT|A|49	P33650	3HYT	A	49		original	D	negative	2	amino_acid	0	1	1	0	0	0
+LTEE	P33913|149|7Z6F|E|149	P33913	7Z6F	E	149		original	P	special	3	amino_acid	0	1	1	0	0	0
+LTEE	P33913|299|7Z6F|E|299	P33913	7Z6F	E	299		original	Q	polar	5	outside	0	0	0	0	0	0
+LTEE	P33913|345|7Z6F|E|345	P33913	7Z6F	E	345		original	A	hydrophobic	6	outside	0	0	0	0	0	0
+LTEE	P33913|36|7Z6F|E|36	P33913	7Z6F	E	36		original	Y	aromatic	1	outside	0	0	0	0	0	0
+LTEE	P33913|388|7Z6F|E|388	P33913	7Z6F	E	388		original	Y	aromatic	7	outside	0	0	0	0	0	0
+LTEE	P33913|41|7Z6F|E|41	P33913	7Z6F	E	41		original	N	polar	1	outside	0	0	0	0	0	0
+LTEE	P33919|130|7R7J|B|130	P33919	7R7J	B	130		repair	Y	aromatic	3	outside	0	0	0	0	0	0
+LTEE	P33919|250|7R7J|B|250	P33919	7R7J	B	250		repair	A	hydrophobic	5	outside	0	0	0	0	0	0
+LTEE	P33919|296|7R7J|B|296	P33919	7R7J	B	296		repair	F	aromatic	6	outside	0	0	0	0	0	0
+LTEE	P33919|518|7R7J|B|518	P33919	7R7J	B	518		repair	A	hydrophobic	9	outside	0	0	0	0	0	0
+LTEE	P33919|554|7R7J|B|554	P33919	7R7J	B	554		repair	D	negative	10	outside	0	0	0	0	0	0
+LTEE	P33937|220|2NYA|A|184	P33937	2NYA	A	184		original	H	positive	3	outside	0	0	0	0	0	1
+LTEE	P33937|437|2NYA|A|401	P33937	2NYA	A	401		original	K	positive	6	outside	0	0	0	0	0	0
+LTEE	P35340|133|4O5Q|A|133	P35340	4O5Q	A	133		original	P	special	3	outside	0	0	0	0	0	0
+LTEE	P35340|179|4O5Q|A|179	P35340	4O5Q	A	179		original	K	positive	4	outside	0	0	0	0	0	0
+LTEE	P35340|258|4O5Q|A|258	P35340	4O5Q	A	258		original	Y	aromatic	5	amino_acid	0	1	1	0	0	0
+LTEE	P35340|312|4O5Q|A|312	P35340	4O5Q	A	312		original	V	hydrophobic	6	outside	0	0	0	0	0	0
+LTEE	P35340|68|4O5Q|A|68	P35340	4O5Q	A	68		original	T	polar	2	outside	0	0	0	0	0	0
+LTEE	P36548|162|8C2O|A|162	P36548	8C2O	A	162		original	Y	aromatic	5	outside	0	0	0	0	0	0
+LTEE	P36548|187|8C2O|A|187	P36548	8C2O	A	187		original	Q	polar	6	outside	0	0	0	0	0	0
+LTEE	P36548|230|8C2O|A|230	P36548	8C2O	A	230		original	V	hydrophobic	8	outside	0	0	0	0	0	0
+LTEE	P36548|246|8C2O|A|246	P36548	8C2O	A	246		original	I	hydrophobic	9	outside	0	0	0	0	0	0
+LTEE	P36548|73|8C2O|A|73	P36548	8C2O	A	73		original	I	hydrophobic	1	outside	0	0	0	0	0	0
+LTEE	P36548|86|8C2O|A|86	P36548	8C2O	A	86		original	A	hydrophobic	2	outside	0	0	0	0	0	0
+LTEE	P36649|46|2YXW|A|46	P36649	2YXW	A	46		original	N	polar	1	outside	0	0	0	0	0	0
+LTEE	P36649|99|2YXW|A|99	P36649	2YXW	A	99		original	T	polar	2	outside	0	0	0	0	0	0
+LTEE	P36655|513|2FWF|A|494	P36655	2FWF	A	494		original	N	polar	6	outside	0	0	0	0	0	0
+LTEE	P36683|221|1L5J|A|221	P36683	1L5J	A	221		original	K	positive	3	outside	0	0	0	0	0	0
+LTEE	P36683|613|1L5J|A|613	P36683	1L5J	A	613		original	K	positive	8	outside	0	0	0	0	0	0
+LTEE	P36767|140|2OWL|A|140	P36767	2OWL	A	140		original	D	negative	5	outside	0	0	0	0	0	0
+LTEE	P36767|77|2OWL|A|77	P36767	2OWL	A	77		original	S	polar	3	amino_acid	0	0	1	0	0	0
+LTEE	P36767|90|2OWL|A|90	P36767	2OWL	A	90		original	K	positive	3	outside	0	0	0	0	0	0
+LTEE	P37024|112|6HEG|A|112	P37024	6HEG	A	112		original	P	special	2	outside	0	0	0	0	0	0
+LTEE	P37024|305|6HEG|A|305	P37024	6HEG	A	305		original	T	polar	4	outside	0	0	0	0	0	0
+LTEE	P37024|375|6HEG|A|375	P37024	6HEG	A	375		original	M	hydrophobic	5	outside	0	0	0	0	0	0
+LTEE	P37024|459|6HEG|A|459	P37024	6HEG	A	459		original	S	polar	6	outside	0	0	0	0	0	0
+LTEE	P37095|210|6OV8|A|210	P37095	6OV8	A	210		original	A	hydrophobic	5	amino_acid	0	0	1	0	0	0
+LTEE	P37095|218|6OV8|A|218	P37095	6OV8	A	218		original	D	negative	6	outside	1	0	0	0	0	1
+LTEE	P37095|279|6OV8|A|279	P37095	6OV8	A	279		original	E	negative	7	outside	1	0	0	0	0	1
+LTEE	P37095|308|6OV8|A|308	P37095	6OV8	A	308		original	A	hydrophobic	8	amino_acid	0	1	1	0	0	0
+LTEE	P37095|32|6OV8|A|32	P37095	6OV8	A	32		original	T	polar	1	outside	0	0	0	0	0	0
+LTEE	P37095|338|6OV8|A|338	P37095	6OV8	A	338		original	E	negative	8	outside	0	0	0	0	0	0
+LTEE	P37095|339|6OV8|A|339	P37095	6OV8	A	339		original	N	polar	8	outside	0	0	0	0	0	0
+LTEE	P37095|361|6OV8|A|361	P37095	6OV8	A	361		original	E	negative	9	amino_acid	0	1	1	0	0	0
+LTEE	P37095|365|6OV8|A|365	P37095	6OV8	A	365		original	T	polar	9	amino_acid	0	0	1	0	0	0
+LTEE	P37095|421|6OV8|A|421	P37095	6OV8	A	421		original	I	hydrophobic	10	outside	0	0	0	0	0	0
+LTEE	P37095|7|6OV8|A|7	P37095	6OV8	A	7		original	I	hydrophobic	1	outside	0	0	0	0	0	0
+LTEE	P37146|10|3N3A|A|10	P37146	3N3A	A	10		original	N	polar	1	amino_acid	0	1	1	0	0	0
+LTEE	P37146|14|3N3A|A|14	P37146	3N3A	A	14		original	I	hydrophobic	1	amino_acid	0	0	1	0	0	0
+LTEE	P37146|222|3N3A|A|222	P37146	3N3A	A	222		original	A	hydrophobic	8	outside	0	0	0	0	0	0
+LTEE	P37146|96|3N3A|A|96	P37146	3N3A	A	96		original	F	aromatic	4	amino_acid	0	1	1	1	0	0
+LTEE	P37182|71|1CFZ|A|71	P37182	1CFZ	A	71		original	P	special	5	outside	0	0	0	0	0	0
+LTEE	P37197|106|9QDT|A|106	P37197	9QDT	A	106		original	K	positive	2	outside	0	0	0	0	0	0
+LTEE	P37197|289|9QDT|A|289	P37197	9QDT	A	289		original	L	hydrophobic	6	outside	0	0	0	0	0	0
+LTEE	P37197|366|9QDT|A|366	P37197	9QDT	A	366		original	E	negative	8	outside	0	0	0	0	0	1
+LTEE	P37313|21|8Z1Y|D|21	P37313	8Z1Y	D	21		original	H	positive	1	outside	0	0	0	0	0	0
+LTEE	P37329|169|3AXF|A|145	P37329	3AXF	A	145		original	K	positive	7	outside	0	0	0	0	0	0
+LTEE	P37329|232|3AXF|A|208	P37329	3AXF	A	208		original	T	polar	9	outside	0	0	0	0	0	0
+LTEE	P37330|252|7YQN|A|252	P37330	7YQN	A	252		original	D	negative	4	outside	0	0	0	0	0	0
+LTEE	P37330|515|7YQN|A|515	P37330	7YQN	A	515		original	M	hydrophobic	8	outside	0	0	0	0	0	0
+LTEE	P37330|62|7YQN|A|62	P37330	7YQN	A	62		original	A	hydrophobic	1	outside	0	0	0	0	0	0
+LTEE	P37330|654|7YQN|A|654	P37330	7YQN	A	654		original	E	negative	10	outside	0	0	0	0	0	0
+LTEE	P37344|134|9Q90|2|134	P37344	9Q90	2	134		original	G	special	6	amino_acid	0	1	1	0	0	0
+LTEE	P37353|285|5C5H|B|285	P37353	5C5H	B	285		repair	G	special	7	outside	0	0	0	0	0	0
+LTEE	P37595|107|3C17|B|107	P37595	3C17	B	107		original	V	hydrophobic	4	outside	0	0	0	0	0	0
+LTEE	P37595|38|3C17|B|38	P37595	3C17	B	38		original	T	polar	2	outside	0	0	0	0	0	0
+LTEE	P37595|81|3C17|B|81	P37595	3C17	B	81		original	E	negative	3	amino_acid	0	0	1	0	0	0
+LTEE	P37610|100|1OS7|A|100	P37610	1OS7	A	100		original	T	polar	4	outside	0	0	0	0	0	1
+LTEE	P37613|56|5LS7|B|56	P37613	5LS7	B	56		original	L	hydrophobic	5	outside	0	0	0	0	0	0
+LTEE	P37634|16|4BLW|A|16	P37634	4BLW	A	16		original	V	hydrophobic	1	outside	0	0	0	0	0	0
+LTEE	P37650|726|6TZK|A|726	P37650	6TZK	A	726		original	D	negative	1	outside	0	0	0	0	0	0
+LTEE	P37659|381|6PCZ|B|381	P37659	6PCZ	B	381		repair	D	negative	6	outside	0	0	0	0	0	0
+LTEE	P37765|112|4LAB|A|112	P37765	4LAB	A	112		original	N	polar	3	outside	0	0	0	0	0	0
+LTEE	P37765|201|4LAB|A|201	P37765	4LAB	A	201		original	E	negative	8	outside	0	0	0	0	0	0
+LTEE	P37765|211|4LAB|A|211	P37765	4LAB	A	211		original	I	hydrophobic	8	outside	0	0	0	0	0	0
+LTEE	P38051|134|3BZN|A|134	P38051	3BZN	A	134		original	Q	polar	4	outside	0	0	0	0	0	0
+LTEE	P38051|161|3BZN|A|161	P38051	3BZN	A	161		original	T	polar	4	outside	0	0	0	0	0	0
+LTEE	P38051|207|3BZN|A|207	P38051	3BZN	A	207		original	A	hydrophobic	5	outside	0	0	0	0	0	0
+LTEE	P38051|258|3BZN|A|258	P38051	3BZN	A	258		original	T	polar	6	outside	0	0	0	0	0	0
+LTEE	P38051|285|3BZN|A|285	P38051	3BZN	A	285		original	N	polar	7	outside	0	0	0	0	0	0
+LTEE	P38051|49|3BZN|A|49	P38051	3BZN	A	49		original	T	polar	2	outside	0	0	0	0	0	0
+LTEE	P38054|1036|7KF6|A|1036	P38054	7KF6	A	1036		original	K	positive	10	outside	0	0	0	0	0	0
+LTEE	P38054|231|7KF6|A|231	P38054	7KF6	A	231		original	V	hydrophobic	3	amino_acid	0	1	1	0	0	0
+LTEE	P38054|520|7KF6|A|520	P38054	7KF6	A	520		original	F	aromatic	5	outside	0	0	0	0	0	0
+LTEE	P38054|847|7KF6|A|847	P38054	7KF6	A	847		original	K	positive	9	outside	0	0	0	0	0	0
+LTEE	P38054|954|7KF6|A|954	P38054	7KF6	A	954		original	A	hydrophobic	10	outside	0	0	0	0	0	0
+LTEE	P38054|987|7KF6|A|987	P38054	7KF6	A	987		original	T	polar	10	outside	0	0	0	0	0	0
+LTEE	P39172|150|2PS0|A|150	P39172	2PS0	A	150		original	I	hydrophobic	4	outside	0	0	0	0	0	0
+LTEE	P39172|182|2PS0|A|182	P39172	2PS0	A	182		original	A	hydrophobic	6	outside	0	0	0	0	0	0
+LTEE	P39172|308|2PS0|A|308	P39172	2PS0	A	308		original	K	positive	10	outside	0	0	0	0	0	0
+LTEE	P39265|114|1GUD|A|91	P39265	1GUD	A	91		original	D	negative	4	outside	0	0	0	0	0	0
+LTEE	P39265|171|1GUD|A|148	P39265	1GUD	A	148		original	G	special	6	outside	0	0	0	0	0	0
+LTEE	P39265|195|1GUD|A|172	P39265	1GUD	A	172		original	P	special	6	outside	0	0	0	0	0	0
+LTEE	P39286|190|7BOI|W|190	P39286	7BOI	W	190		original	V	hydrophobic	5	outside	0	0	0	0	0	0
+LTEE	P39300|115|2WYM|A|115	P39300	2WYM	A	115		original	A	hydrophobic	4	outside	0	0	0	0	0	0
+LTEE	P39300|141|2WYM|A|141	P39300	2WYM	A	141		original	F	aromatic	5	amino_acid	0	0	1	0	0	0
+LTEE	P39300|286|2WYM|A|286	P39300	2WYM	A	286		original	S	polar	9	amino_acid	0	1	1	0	0	0
+LTEE	P39300|301|2WYM|A|301	P39300	2WYM	A	301		original	M	hydrophobic	9	amino_acid	0	1	1	0	0	0
+LTEE	P39315|69|2ZCU|A|69	P39315	2ZCU	A	69		original	L	hydrophobic	3	outside	0	0	0	0	0	0
+LTEE	P39315|83|2ZCU|A|83	P39315	2ZCU	A	83		original	Q	polar	3	outside	0	0	0	0	0	0
+LTEE	P39332|16|1PF5|A|16	P39332	1PF5	A	16		original	Y	aromatic	2	amino_acid	0	0	1	0	0	0
+LTEE	P39332|29|1PF5|A|29	P39332	1PF5	A	29		original	D	negative	3	amino_acid	0	1	1	0	0	0
+LTEE	P39332|44|1PF5|A|44	P39332	1PF5	A	44		original	T	polar	4	outside	0	0	0	0	0	0
+LTEE	P39346|138|6DKH|A|138	P39346	6DKH	A	138		original	V	hydrophobic	5	outside	0	0	0	0	0	0
+LTEE	P39346|186|6DKH|A|186	P39346	6DKH	A	186		original	V	hydrophobic	6	outside	0	0	0	0	0	0
+LTEE	P39346|233|6DKH|A|233	P39346	6DKH	A	233		original	K	positive	7	amino_acid	0	1	1	1	0	0
+LTEE	P39377|267|1ONW|B|267	P39377	1ONW	B	267		original	I	hydrophobic	8	outside	0	0	0	0	0	0
+LTEE	P39377|322|1ONW|B|322	P39377	1ONW	B	322		original	D	negative	9	outside	0	0	0	0	0	0
+LTEE	P39377|373|1ONW|B|373	P39377	1ONW	B	373		original	K	positive	10	outside	0	0	0	0	0	0
+LTEE	P39377|381|1ONW|B|381	P39377	1ONW	B	381		original	A	hydrophobic	10	outside	0	0	0	0	0	0
+LTEE	P39408|226|1ZZM|A|226	P39408	1ZZM	A	226		original	A	hydrophobic	9	outside	0	0	0	0	0	0
+LTEE	P39829|107|6U7L|A|107	P39829	6U7L	A	107		original	K	positive	3	outside	0	0	0	0	0	0
+LTEE	P39829|286|6U7L|A|286	P39829	6U7L	A	286		original	M	hydrophobic	6	outside	0	0	0	0	0	0
+LTEE	P40191|138|2DDO|B|138	P40191	2DDO	B	138		original	K	positive	5	outside	0	0	0	0	0	0
+LTEE	P40711|52|4V95|AY|52	P40711	4V95	AY	52		original	Y	aromatic	4	outside	0	0	0	0	0	0
+LTEE	P40874|159|2UZZ|B|159	P40874	2UZZ	B	159		repair	A	hydrophobic	5	outside	0	0	0	0	0	0
+LTEE	P41052|276|1LTM|A|276	P41052	1LTM	A	276		original	N	polar	8	outside	0	0	0	0	0	0
+LTEE	P41052|286|1LTM|A|286	P41052	1LTM	A	286		original	F	aromatic	8	outside	0	0	0	0	0	0
+LTEE	P41409|31|3G5I|A|31	P41409	3G5I	A	31		original	K	positive	1	outside	0	0	0	0	0	0
+LTEE	P42592|170|5CA3|B|147	P42592	5CA3	B	147		repair	E	negative	2	outside	0	0	0	0	0	0
+LTEE	P42592|220|5CA3|B|197	P42592	5CA3	B	197		repair	V	hydrophobic	3	outside	0	0	0	0	0	0
+LTEE	P42592|28|5CA3|B|5	P42592	5CA3	B	5		repair	Y	aromatic	1	outside	0	0	0	0	0	0
+LTEE	P42592|382|5CA3|B|359	P42592	5CA3	B	359		repair	R	positive	5	outside	0	0	0	0	0	0
+LTEE	P42592|389|5CA3|B|366	P42592	5CA3	B	366		repair	V	hydrophobic	5	outside	0	0	0	0	0	0
+LTEE	P42592|728|5CA3|B|705	P42592	5CA3	B	705		repair	A	hydrophobic	10	outside	0	0	0	0	0	0
+LTEE	P42592|81|5CA3|B|58	P42592	5CA3	B	58		repair	L	hydrophobic	1	outside	0	0	0	0	0	0
+LTEE	P42592|86|5CA3|B|63	P42592	5CA3	B	63		repair	Y	aromatic	1	outside	0	0	0	0	0	0
+LTEE	P42593|122|1PS9|A|121	P42593	1PS9	A	121		original	A	hydrophobic	2	outside	0	0	0	0	0	0
+LTEE	P42593|156|1PS9|A|155	P42593	1PS9	A	155		original	Y	aromatic	3	outside	0	0	0	0	0	0
+LTEE	P43329|79|8PO8|B|79	P43329	8PO8	B	79		original	V	hydrophobic	2	outside	0	0	0	0	0	0
+LTEE	P45425|125|2AA4|A|125	P45425	2AA4	A	125		original	V	hydrophobic	5	amino_acid	0	0	1	0	0	0
+LTEE	P45425|128|2AA4|A|128	P45425	2AA4	A	128		original	T	polar	5	outside	0	0	0	0	0	0
+LTEE	P45425|257|2AA4|A|257	P45425	2AA4	A	257		original	L	hydrophobic	9	amino_acid	0	0	1	0	0	0
+LTEE	P45425|94|2AA4|A|94	P45425	2AA4	A	94		original	Q	polar	4	outside	0	0	0	0	0	0
+LTEE	P45523|249|1Q6U|A|224	P45523	1Q6U	A	224		original	K	positive	10	outside	0	0	0	0	0	0
+LTEE	P45548|213|4LEF|A|213	P45548	4LEF	A	213		repair	K	positive	8	outside	0	0	0	0	0	1
+LTEE	P45548|40|4LEF|A|40	P45548	4LEF	A	40		repair	M	hydrophobic	2	outside	0	0	0	0	0	0
+LTEE	P45548|41|4LEF|A|41	P45548	4LEF	A	41		repair	N	polar	2	outside	0	0	0	0	0	0
+LTEE	P45548|90|4LEF|A|90	P45548	4LEF	A	90		repair	P	special	4	outside	0	0	0	0	0	0
+LTEE	P45568|170|3R0I|A|170	P45568	3R0I	A	170		original	Y	aromatic	5	outside	0	0	0	0	0	0
+LTEE	P45568|201|3R0I|A|201	P45568	3R0I	A	201		original	M	hydrophobic	6	outside	0	0	0	0	0	0
+LTEE	P45568|207|3R0I|A|207	P45568	3R0I	A	207		original	C	sulfur	6	outside	0	0	0	0	0	0
+LTEE	P45568|265|3R0I|A|265	P45568	3R0I	A	265		original	G	special	7	amino_acid	0	1	1	0	0	0
+LTEE	P46849|108|3TW3|A|109	P46849	3TW3	A	109		original	A	hydrophobic	4	outside	0	0	0	0	0	0
+LTEE	P46849|116|3TW3|A|117	P46849	3TW3	A	117		original	S	polar	4	outside	0	0	0	0	0	0
+LTEE	P46849|219|3TW3|A|220	P46849	3TW3	A	220		original	H	positive	7	outside	0	0	0	0	0	0
+LTEE	P46849|48|3TW3|A|49	P46849	3TW3	A	49		original	L	hydrophobic	2	outside	0	0	0	0	0	0
+LTEE	P46852|192|1TQ5|A|192	P46852	1TQ5	A	192		original	V	hydrophobic	9	outside	0	0	0	0	0	0
+LTEE	P46852|212|1TQ5|A|212	P46852	1TQ5	A	212		original	A	hydrophobic	10	outside	0	0	0	0	0	0
+LTEE	P50456|105|1Z6R|A|105	P50456	1Z6R	A	105		original	S	polar	3	outside	0	0	0	0	0	0
+LTEE	P50456|216|1Z6R|A|216	P50456	1Z6R	A	216		original	I	hydrophobic	6	amino_acid	0	0	1	0	0	0
+LTEE	P50456|298|1Z6R|A|298	P50456	1Z6R	A	298		original	D	negative	8	outside	0	0	0	0	0	0
+LTEE	P50456|324|1Z6R|A|324	P50456	1Z6R	A	324		original	R	positive	8	amino_acid	0	1	1	0	0	0
+LTEE	P50456|97|1Z6R|A|97	P50456	1Z6R	A	97		original	I	hydrophobic	2	outside	0	0	0	0	0	0
+LTEE	P50465|134|1Q39|A|133	P50465	1Q39	A	133		original	N	polar	5	outside	0	0	0	0	0	0
+LTEE	P50465|137|1Q39|A|136	P50465	1Q39	A	136		original	P	special	6	outside	0	0	0	0	0	0
+LTEE	P50465|80|1Q39|A|79	P50465	1Q39	A	79		original	T	polar	3	outside	0	0	0	0	0	0
+LTEE	P52045|104|6N92|A|104	P52045	6N92	A	104		original	E	negative	4	outside	0	0	0	0	0	0
+LTEE	P52061|190|2Q16|A|190	P52061	2Q16	A	190		original	L	hydrophobic	10	outside	0	0	0	0	0	0
+LTEE	P52102|21|2ZVS|A|20	P52102	2ZVS	A	20		original	N	polar	3	outside	0	0	0	0	0	1
+LTEE	P60240|155|8SPG|A|155	P60240	8SPG	A	155		original	I	hydrophobic	1	outside	0	0	0	0	0	0
+LTEE	P60240|288|8SPG|A|288	P60240	8SPG	A	288		original	S	polar	3	outside	0	0	0	0	0	0
+LTEE	P60240|305|8SPG|A|305	P60240	8SPG	A	305		original	H	positive	3	outside	0	0	0	0	0	0
+LTEE	P60240|366|8SPG|A|366	P60240	8SPG	A	366		original	S	polar	3	outside	0	0	0	0	0	0
+LTEE	P60240|522|8SPG|A|522	P60240	8SPG	A	522		original	V	hydrophobic	5	outside	0	0	0	0	0	0
+LTEE	P60240|676|8SPG|A|676	P60240	8SPG	A	676		original	A	hydrophobic	7	outside	0	0	0	0	0	0
+LTEE	P60240|717|8SPG|A|717	P60240	8SPG	A	717		original	A	hydrophobic	8	outside	0	0	0	0	0	0
+LTEE	P60240|887|8SPG|A|887	P60240	8SPG	A	887		original	I	hydrophobic	10	outside	0	0	0	0	0	0
+LTEE	P60438|184|8R6C|D|184	P60438	8R6C	D	184		original	R	positive	9	outside	0	0	0	0	0	0
+LTEE	P60438|26|8R6C|D|26	P60438	8R6C	D	26		original	V	hydrophobic	2	nucleotide	0	1	1	0	0	0
+LTEE	P60752|332|7BCW|A|332	P60752	7BCW	A	332		original	K	positive	6	outside	0	0	0	0	0	0
+LTEE	P60752|568|7BCW|A|568	P60752	7BCW	A	568		original	H	positive	10	outside	0	0	0	0	0	0
+LTEE	P60844|223|2O9G|A|223	P60844	2O9G	A	223		original	Y	aromatic	10	amino_acid	0	1	1	0	0	0
+LTEE	P60932|166|6FMW|A|166	P60932	6FMW	A	166		original	L	hydrophobic	7	outside	0	0	0	0	0	0
+LTEE	P61517|17|1T75|A|17	P61517	1T75	A	17		original	M	hydrophobic	1	amino_acid	0	0	1	0	0	0
+LTEE	P61887|17|1MC3|A|17	P61887	1MC3	A	17		original	I	hydrophobic	1	amino_acid	0	1	1	0	0	0
+LTEE	P61887|256|1MC3|A|256	P61887	1MC3	A	256		original	W	aromatic	9	amino_acid	0	0	1	0	0	0
+LTEE	P61887|31|1MC3|A|31	P61887	1MC3	A	31		original	K	positive	2	amino_acid	0	1	1	0	0	0
+LTEE	P61889|245|7CGD|A|245	P61889	7CGD	A	245		original	E	negative	8	outside	0	0	0	0	0	0
+LTEE	P61949|92|1AG9|A|92	P61949	1AG9	A	92		original	E	negative	6	outside	0	0	0	0	0	0
+LTEE	P62617|150|1H47|A|150	P62617	1H47	A	150		original	A	hydrophobic	10	amino_acid	0	0	1	0	0	0
+LTEE	P62617|32|1H47|A|32	P62617	1H47	A	32		original	L	hydrophobic	3	amino_acid	0	1	1	1	1	1
+LTEE	P62623|160|3UWM|B|160	P62623	3UWM	B	160		repair	K	positive	6	outside	0	0	0	0	0	0
+LTEE	P62623|8|3UWM|B|8	P62623	3UWM	B	8		repair	P	special	1	outside	0	0	0	0	0	0
+LTEE	P63228|148|3L1U|A|168	P63228	3L1U	A	168		original	N	polar	8	outside	0	0	0	0	0	0
+LTEE	P63228|163|3L1U|A|183	P63228	3L1U	A	183		original	P	special	9	outside	0	0	0	0	0	0
+LTEE	P63228|43|3L1U|A|63	P63228	3L1U	A	63		original	K	positive	3	outside	0	0	0	0	0	0
+LTEE	P63284|229|6QS7|C|229	P63284	6QS7	C	229		original	P	special	2	amino_acid	0	1	1	0	0	0
+LTEE	P63284|230|6QS7|C|230	P63284	6QS7	C	230		original	E	negative	2	amino_acid	0	1	1	0	0	0
+LTEE	P63284|235|6QS7|C|235	P63284	6QS7	C	235		original	R	positive	2	outside	0	0	0	0	0	0
+LTEE	P63284|847|6QS7|C|847	P63284	6QS7	C	847		original	E	negative	10	outside	0	0	0	0	0	0
+LTEE	P63883|218|4BIN|A|218	P63883	4BIN	A	218		original	I	hydrophobic	5	outside	0	0	0	0	0	0
+LTEE	P65556|156|2FKB|C|156	P65556	2FKB	C	156		repair	D	negative	10	outside	0	0	0	0	0	0
+LTEE	P65556|80|2FKB|C|80	P65556	2FKB	C	80		repair	Q	polar	5	outside	0	0	0	0	0	0
+LTEE	P65870|4|4NTK|A|4	P65870	4NTK	A	4		original	T	polar	1	amino_acid	0	1	1	0	0	0
+LTEE	P66948|254|6AIT|A|254	P66948	6AIT	A	254		original	A	hydrophobic	5	outside	0	0	0	0	0	0
+LTEE	P66948|256|6AIT|A|256	P66948	6AIT	A	256		original	A	hydrophobic	5	outside	0	0	0	0	0	0
+LTEE	P66948|390|6AIT|A|390	P66948	6AIT	A	390		original	G	special	8	outside	0	0	0	0	0	0
+LTEE	P67095|92|1SU1|A|92	P67095	1SU1	A	92		original	Q	polar	5	amino_acid	0	1	1	0	0	0
+LTEE	P68661|57|3G27|A|57	P68661	3G27	A	57		original	C	sulfur	6	outside	1	0	0	0	0	1
+LTEE	P68679|31|4V9P|BU|31	P68679	4V9P	BU	31		original	E	negative	6	nucleotide	0	0	1	0	0	0
+LTEE	P68919|48|6YSR|V|48	P68919	6YSR	V	48		original	M	hydrophobic	6	nucleotide	0	0	1	0	0	0
+LTEE	P69380|186|3H90|A|186	P69380	3H90	A	186		original	I	hydrophobic	7	outside	0	0	0	0	0	0
+LTEE	P69380|213|3H90|A|213	P69380	3H90	A	213		original	E	negative	8	outside	0	0	0	0	0	0
+LTEE	P69434|277|7T8N|AAA|277	P69434	7T8N	AAA	277		original	Y	aromatic	4	outside	0	0	0	0	0	0
+LTEE	P69434|303|7T8N|AAA|303	P69434	7T8N	AAA	303		original	R	positive	6	amino_acid	0	0	1	0	0	0
+LTEE	P69434|322|7T8N|AAA|322	P69434	7T8N	AAA	322		original	A	hydrophobic	8	amino_acid	0	0	1	0	0	0
+LTEE	P69441|195|4X8L|A|195	P69441	4X8L	A	195		original	K	positive	10	outside	0	0	0	0	0	0
+LTEE	P69503|98|7Y94|B|98	P69503	7Y94	B	98		original	E	negative	6	outside	0	0	0	0	0	0
+LTEE	P69506|13|5FNP|A|13	P69506	5FNP	A	13		original	L	hydrophobic	1	outside	0	0	0	0	0	0
+LTEE	P69739|135|4GD3|Q|90	P69739	4GD3	Q	90		repair	S	polar	3	amino_acid	0	1	1	0	0	0
+LTEE	P69739|194|4GD3|Q|149	P69739	4GD3	Q	149		repair	C	sulfur	5	amino_acid	1	1	1	1	1	1
+LTEE	P69783|149|1F3Z|A|148	P69783	1F3Z	A	148		original	E	negative	9	outside	0	0	0	0	0	0
+LTEE	P69853|115|3EFP|A|115	P69853	3EFP	A	115		original	I	hydrophobic	6	outside	0	0	0	0	0	0
+LTEE	P69853|117|3EFP|A|117	P69853	3EFP	A	117		original	F	aromatic	6	outside	0	0	0	0	0	0
+LTEE	P69853|87|3EFP|A|87	P69853	3EFP	A	87		original	W	aromatic	5	outside	0	0	0	0	0	0
+LTEE	P69874|118|8Y5I|A|118	P69874	8Y5I	A	118		original	K	positive	3	amino_acid	0	0	1	0	0	0
+LTEE	P69922|269|1FUI|A|269	P69922	1FUI	A	269		original	C	sulfur	5	outside	0	0	0	0	0	0
+LTEE	P69922|294|1FUI|A|294	P69922	1FUI	A	294		original	A	hydrophobic	5	outside	0	0	0	0	0	0
+LTEE	P69922|302|1FUI|A|302	P69922	1FUI	A	302		original	Q	polar	6	amino_acid	0	1	1	1	1	1
+LTEE	P69922|422|1FUI|A|422	P69922	1FUI	A	422		original	Q	polar	8	outside	0	0	0	0	0	0
+LTEE	P69922|450|1FUI|A|450	P69922	1FUI	A	450		original	F	aromatic	8	outside	0	0	0	0	0	0
+LTEE	P69922|452|1FUI|A|452	P69922	1FUI	A	452		original	T	polar	8	outside	0	0	0	0	0	0
+LTEE	P69924|341|5CNS|F|340	P69924	5CNS	F	340		original	V	hydrophobic	10	outside	0	0	0	0	0	0
+LTEE	P75691|109|1UUF|A|109	P75691	1UUF	A	109		original	H	positive	4	amino_acid	0	0	1	0	0	1
+LTEE	P75691|12|1UUF|A|12	P75691	1UUF	A	12		original	K	positive	1	outside	0	0	0	0	0	0
+LTEE	P75691|54|1UUF|A|54	P75691	1UUF	A	54		original	T	polar	2	outside	0	0	0	0	0	0
+LTEE	P75733|128|7VU0|A|96	P75733	7VU0	A	96		original	K	positive	3	outside	0	0	0	0	0	0
+LTEE	P75733|142|7VU0|A|110	P75733	7VU0	A	110		original	Y	aromatic	3	outside	0	0	0	0	0	0
+LTEE	P75733|233|7VU0|A|201	P75733	7VU0	A	201		original	N	polar	5	outside	0	0	0	0	0	0
+LTEE	P75733|400|7VU0|A|368	P75733	7VU0	A	368		original	K	positive	9	outside	0	0	0	0	0	0
+LTEE	P75792|180|1RLO|A|180	P75792	1RLO	A	180		original	F	aromatic	7	outside	0	0	0	0	0	0
+LTEE	P75792|215|1RLO|A|215	P75792	1RLO	A	215		original	D	negative	8	outside	0	0	0	0	0	0
+LTEE	P75792|244|1RLO|A|244	P75792	1RLO	A	244		original	R	positive	10	outside	0	0	0	0	0	0
+LTEE	P75792|255|1RLO|A|255	P75792	1RLO	A	255		original	A	hydrophobic	10	outside	0	0	0	0	0	0
+LTEE	P75825|361|7DE4|A|361	P75825	7DE4	A	361		original	G	special	7	outside	0	0	0	0	0	0
+LTEE	P75825|440|7DE4|A|440	P75825	7DE4	A	440		original	K	positive	8	outside	0	0	0	0	0	0
+LTEE	P75825|491|7DE4|A|491	P75825	7DE4	A	491		original	F	aromatic	9	outside	0	0	0	0	0	1
+LTEE	P75825|500|7DE4|A|500	P75825	7DE4	A	500		original	L	hydrophobic	10	outside	0	0	0	0	0	0
+LTEE	P75825|540|7DE4|A|540	P75825	7DE4	A	540		original	V	hydrophobic	10	outside	0	0	0	0	0	0
+LTEE	P75825|87|7DE4|A|87	P75825	7DE4	A	87		original	Y	aromatic	2	outside	0	0	0	0	0	0
+LTEE	P75838|134|4Q85|B|134	P75838	4Q85	B	134		original	N	polar	3	outside	0	0	0	0	0	0
+LTEE	P75838|198|4Q85|B|198	P75838	4Q85	B	198		original	S	polar	4	outside	0	0	0	0	0	0
+LTEE	P75838|467|4Q85|B|467	P75838	4Q85	B	467		original	L	hydrophobic	8	outside	0	0	0	0	0	0
+LTEE	P75838|571|4Q85|B|571	P75838	4Q85	B	571		original	K	positive	10	outside	0	0	0	0	0	0
+LTEE	P75906|138|4F9D|A|138	P75906	4F9D	A	138		original	A	hydrophobic	2	outside	0	0	0	0	0	1
+LTEE	P75906|409|4F9D|A|409	P75906	4F9D	A	409		original	D	negative	7	outside	0	0	0	0	0	0
+LTEE	P75906|467|4F9D|A|467	P75906	4F9D	A	467		original	D	negative	8	outside	0	0	0	0	0	0
+LTEE	P75906|520|4F9D|A|520	P75906	4F9D	A	520		original	E	negative	9	outside	0	0	0	0	0	0
+LTEE	P75906|52|4F9D|A|52	P75906	4F9D	A	52		original	I	hydrophobic	1	outside	0	0	0	0	0	0
+LTEE	P75906|590|4F9D|A|590	P75906	4F9D	A	590		original	L	hydrophobic	10	outside	0	0	0	0	0	0
+LTEE	P75914|150|1PB0|A|150	P75914	1PB0	A	150		original	K	positive	7	outside	0	0	0	0	0	0
+LTEE	P76002|69|4DXZ|A|69	P76002	4DXZ	A	69		original	E	negative	5	outside	0	0	0	0	0	0
+LTEE	P76004|180|1NR9|B|180	P76004	1NR9	B	180		original	F	aromatic	9	amino_acid	0	1	1	0	0	0
+LTEE	P76014|107|4LRZ|A|107	P76014	4LRZ	A	107		original	Y	aromatic	6	outside	0	0	0	0	0	0
+LTEE	P76027|178|8Z21|C|178	P76027	8Z21	C	178		original	M	hydrophobic	6	amino_acid	0	1	1	0	0	0
+LTEE	P76027|304|8Z21|C|304	P76027	8Z21	C	304		original	R	positive	10	amino_acid	0	1	1	1	1	1
+LTEE	P76027|54|8Z21|C|54	P76027	8Z21	C	54		original	I	hydrophobic	2	outside	0	0	0	0	0	0
+LTEE	P76038|108|6VTV|B|112	P76038	6VTV	B	112		original	I	hydrophobic	5	outside	0	0	0	0	0	0
+LTEE	P76038|176|6VTV|B|180	P76038	6VTV	B	180		original	N	polar	7	outside	0	0	0	0	0	0
+LTEE	P76038|241|6VTV|B|245	P76038	6VTV	B	245		original	I	hydrophobic	10	outside	0	0	0	0	0	0
+LTEE	P76042|306|8VQK|B|306	P76042	8VQK	B	306		repair	G	special	7	outside	0	0	0	0	0	0
+LTEE	P76042|324|8VQK|B|324	P76042	8VQK	B	324		repair	Q	polar	8	outside	0	0	0	0	0	0
+LTEE	P76042|344|8VQK|B|344	P76042	8VQK	B	344		repair	K	positive	8	outside	0	0	0	0	0	0
+LTEE	P76045|134|2IWV|A|113	P76045	2IWV	A	113		original	K	positive	4	outside	0	0	0	0	0	0
+LTEE	P76045|160|2IWV|A|139	P76045	2IWV	A	139		original	N	polar	5	outside	0	0	0	0	0	0
+LTEE	P76045|217|2IWV|A|196	P76045	2IWV	A	196		original	Y	aromatic	7	outside	0	0	0	0	0	0
+LTEE	P76045|76|2IWV|A|55	P76045	2IWV	A	55		original	V	hydrophobic	2	outside	0	0	0	0	0	0
+LTEE	P76115|198|9C4O|A|198	P76115	9C4O	A	198		original	Y	aromatic	3	outside	0	0	0	0	0	0
+LTEE	P76115|494|9C4O|A|494	P76115	9C4O	A	494		original	K	positive	7	outside	0	0	0	0	0	0
+LTEE	P76115|521|9C4O|A|521	P76115	9C4O	A	521		original	T	polar	8	outside	0	0	0	0	0	0
+LTEE	P76115|595|9C4O|A|595	P76115	9C4O	A	595		original	R	positive	9	outside	0	0	0	0	0	0
+LTEE	P76115|95|9C4O|A|95	P76115	9C4O	A	95		original	S	polar	1	outside	0	0	0	0	0	0
+LTEE	P76129|173|9CLO|A|181	P76129	9CLO	A	181		original	I	hydrophobic	3	amino_acid	0	0	1	0	0	0
+LTEE	P76129|243|9CLO|A|251	P76129	9CLO	A	251		original	M	hydrophobic	3	amino_acid	0	0	1	0	0	0
+LTEE	P76129|451|9CLO|A|459	P76129	9CLO	A	459		original	E	negative	6	outside	0	0	0	0	0	0
+LTEE	P76129|474|9CLO|A|482	P76129	9CLO	A	482		original	L	hydrophobic	6	outside	0	0	0	0	0	0
+LTEE	P76129|499|9CLO|A|507	P76129	9CLO	A	507		original	Y	aromatic	7	outside	0	0	0	0	0	0
+LTEE	P76129|519|9CLO|A|527	P76129	9CLO	A	527		original	I	hydrophobic	7	outside	0	0	0	0	0	0
+LTEE	P76129|529|9CLO|A|537	P76129	9CLO	A	537		original	F	aromatic	7	outside	0	0	0	0	0	0
+LTEE	P76216|362|1YNF|A|362	P76216	1YNF	A	362		original	G	special	9	outside	0	0	0	0	0	0
+LTEE	P76339|205|9EPN|A|205	P76339	9EPN	A	205		original	P	special	1	amino_acid	0	0	1	0	0	0
+LTEE	P76339|330|9EPN|A|330	P76339	9EPN	A	330		original	K	positive	6	outside	0	0	0	0	0	0
+LTEE	P76339|368|9EPN|A|368	P76339	9EPN	A	368		original	S	polar	7	outside	0	0	0	0	0	0
+LTEE	P76339|398|9EPN|A|398	P76339	9EPN	A	398		original	K	positive	8	outside	0	0	0	0	0	0
+LTEE	P76341|114|2G2N|C|91	P76341	2G2N	C	91		original	N	polar	8	amino_acid	0	0	1	0	0	1
+LTEE	P76341|27|2G2N|C|4	P76341	2G2N	C	4		original	N	polar	1	outside	0	0	0	0	0	1
+LTEE	P76341|94|2G2N|C|71	P76341	2G2N	C	71		original	Y	aromatic	7	outside	0	0	0	0	0	0
+LTEE	P76342|75|1XDY|C|31	P76342	1XDY	C	31		repair	N	polar	1	outside	0	0	0	0	0	0
+LTEE	P76344|164|5XM5|A|141	P76344	5XM5	A	141		original	F	aromatic	8	outside	0	0	0	0	0	0
+LTEE	P76387|450|3LA6|B|450	P76387	3LA6	B	450		original	N	polar	1	amino_acid	0	0	1	0	0	0
+LTEE	P76407|208|2BON|A|208	P76407	2BON	A	208		original	Q	polar	7	outside	0	0	0	0	0	0
+LTEE	P76458|13|1K6D|B|13	P76458	1K6D	B	13		original	G	special	1	outside	0	0	0	0	0	0
+LTEE	P76458|178|1K6D|B|178	P76458	1K6D	B	178		original	I	hydrophobic	9	outside	0	0	0	0	0	0
+LTEE	P76469|144|2VWT|A|144	P76469	2VWT	A	144		original	D	negative	6	outside	0	0	0	0	0	0
+LTEE	P76469|186|2VWT|A|186	P76469	2VWT	A	186		original	Y	aromatic	8	amino_acid	0	0	1	0	0	0
+LTEE	P76469|27|2VWT|A|27	P76469	2VWT	A	27		original	T	polar	2	amino_acid	0	1	1	0	0	0
+LTEE	P76491|56|2PAR|B|56	P76491	2PAR	B	56		original	V	hydrophobic	4	outside	0	0	0	0	0	0
+LTEE	P76524|196|5CNX|A|196	P76524	5CNX	A	196		original	G	special	6	amino_acid	0	1	1	0	0	0
+LTEE	P76524|290|5CNX|A|290	P76524	5CNX	A	290		original	T	polar	9	outside	0	0	0	0	0	1
+LTEE	P76541|169|3MPV|A|169	P76541	3MPV	A	169		original	A	hydrophobic	8	outside	0	0	0	0	0	0
+LTEE	P76541|46|3MPV|A|46	P76541	3MPV	A	46		original	D	negative	3	outside	0	0	0	0	0	0
+LTEE	P76558|36|9M35|A|36	P76558	9M35	A	36		original	A	hydrophobic	1	amino_acid	0	0	1	0	0	0
+LTEE	P76558|426|9M35|A|426	P76558	9M35	A	426		original	K	positive	10	outside	0	0	0	0	0	0
+LTEE	P76575|2|2JNE|A|2	P76575	2JNE	A	2		original	E	negative	1	outside	0	0	0	0	0	0
+LTEE	P76578|1083|4ZIU|A|1083	P76578	4ZIU	A	1083		original	L	hydrophobic	2	outside	0	0	0	0	0	0
+LTEE	P76578|1280|4ZIU|A|1280	P76578	4ZIU	A	1280		original	N	polar	5	outside	0	0	0	0	0	0
+LTEE	P76578|1395|4ZIU|A|1395	P76578	4ZIU	A	1395		original	L	hydrophobic	6	outside	0	0	0	0	0	0
+LTEE	P76578|1444|4ZIU|A|1444	P76578	4ZIU	A	1444		original	K	positive	7	outside	0	0	0	0	0	0
+LTEE	P76578|1514|4ZIU|A|1514	P76578	4ZIU	A	1514		original	T	polar	8	outside	0	0	0	0	0	0
+LTEE	P76578|1567|4ZIU|A|1567	P76578	4ZIU	A	1567		original	A	hydrophobic	9	outside	0	0	0	0	0	0
+LTEE	P76578|1623|4ZIU|A|1623	P76578	4ZIU	A	1623		original	T	polar	10	outside	0	0	0	0	0	0
+LTEE	P76621|31|6GPE|B|31	P76621	6GPE	B	31		repair	R	positive	1	outside	0	0	0	0	0	0
+LTEE	P76641|125|6OHB|A|125	P76641	6OHB	A	125		original	F	aromatic	3	amino_acid	0	1	1	0	0	0
+LTEE	P77165|180|5G5G|A|180	P77165	5G5G	A	180		original	I	hydrophobic	8	amino_acid	0	1	1	0	0	0
+LTEE	P77202|40|2IY2|A|23	P77202	2IY2	A	23		original	A	hydrophobic	4	amino_acid	0	0	1	0	0	0
+LTEE	P77239|121|3OW7|B|121	P77239	3OW7	B	121		original	Y	aromatic	2	outside	0	0	0	0	0	0
+LTEE	P77239|238|3OW7|B|238	P77239	3OW7	B	238		original	I	hydrophobic	6	outside	0	0	0	0	0	0
+LTEE	P77258|100|8BPQ|A|100	P77258	8BPQ	A	100		original	V	hydrophobic	3	outside	0	0	0	0	0	0
+LTEE	P77258|161|8BPQ|A|161	P77258	8BPQ	A	161		original	V	hydrophobic	5	outside	0	0	0	0	0	0
+LTEE	P77258|259|8BPQ|A|259	P77258	8BPQ	A	259		original	E	negative	8	outside	0	0	0	0	0	0
+LTEE	P77258|63|8BPQ|A|63	P77258	8BPQ	A	63		original	S	polar	2	outside	0	0	0	0	0	0
+LTEE	P77324|121|5G5G|B|121	P77324	5G5G	B	121		original	Y	aromatic	4	amino_acid	0	1	1	1	1	1
+LTEE	P77324|275|5G5G|B|275	P77324	5G5G	B	275		original	L	hydrophobic	9	outside	0	0	0	0	0	0
+LTEE	P77348|233|3O9P|A|211	P77348	3O9P	A	211		original	D	negative	5	outside	0	0	0	0	0	0
+LTEE	P77348|266|3O9P|A|244	P77348	3O9P	A	244		original	E	negative	5	outside	0	0	0	0	0	0
+LTEE	P77348|303|3O9P|A|281	P77348	3O9P	A	281		original	P	special	6	outside	0	0	0	0	0	0
+LTEE	P77348|43|3O9P|A|21	P77348	3O9P	A	21		original	D	negative	1	outside	0	0	0	0	0	0
+LTEE	P77348|520|3O9P|A|498	P77348	3O9P	A	498		original	I	hydrophobic	10	outside	0	0	0	0	0	0
+LTEE	P77366|130|4G9B|A|130	P77366	4G9B	A	130		original	L	hydrophobic	6	outside	0	0	0	0	0	0
+LTEE	P77366|164|4G9B|A|164	P77366	4G9B	A	164		original	P	special	8	amino_acid	0	0	1	0	0	0
+LTEE	P77366|79|4G9B|A|79	P77366	4G9B	A	79		original	N	polar	4	outside	0	0	0	0	0	0
+LTEE	P77395|159|3QOU|A|159	P77395	3QOU	A	159		original	I	hydrophobic	6	outside	0	0	0	0	0	0
+LTEE	P77395|235|3QOU|A|235	P77395	3QOU	A	235		original	A	hydrophobic	9	outside	0	0	0	0	0	0
+LTEE	P77425|320|1Z2L|A|322	P77425	1Z2L	A	322		original	D	negative	8	outside	0	0	0	0	0	0
+LTEE	P77425|349|1Z2L|A|351	P77425	1Z2L	A	351		original	Y	aromatic	9	outside	0	0	0	0	0	0
+LTEE	P77425|393|1Z2L|A|395	P77425	1Z2L	A	395		original	L	hydrophobic	10	outside	0	0	0	0	0	0
+LTEE	P77485|110|5KU5|A|110	P77485	5KU5	A	110		original	F	aromatic	5	outside	0	0	0	0	0	0
+LTEE	P77488|443|2O1S|A|443	P77488	2O1S	A	443		original	I	hydrophobic	7	amino_acid	0	1	1	0	0	0
+LTEE	P77488|485|2O1S|A|485	P77488	2O1S	A	485		original	E	negative	8	outside	0	0	0	0	0	0
+LTEE	P77488|499|2O1S|A|499	P77488	2O1S	A	499		original	V	hydrophobic	8	outside	0	0	0	0	0	0
+LTEE	P77489|523|5G5H|C|523	P77489	5G5H	C	523		original	C	sulfur	8	outside	0	0	0	0	0	0
+LTEE	P77489|592|5G5H|C|592	P77489	5G5H	C	592		original	E	negative	9	outside	0	0	0	0	0	0
+LTEE	P77489|631|5G5H|C|631	P77489	5G5H	C	631		original	T	polar	9	amino_acid	0	1	1	1	0	0
+LTEE	P77493|52|3IN1|A|52	P77493	3IN1	A	52		original	S	polar	2	outside	0	0	0	0	0	0
+LTEE	P77541|135|1XG3|A|135	P77541	1XG3	A	135		original	E	negative	5	outside	0	0	0	0	0	0
+LTEE	P77541|153|1XG3|A|153	P77541	1XG3	A	153		original	F	aromatic	6	amino_acid	0	0	1	0	0	0
+LTEE	P77544|105|3BBY|A|105	P77544	3BBY	A	105		original	I	hydrophobic	5	amino_acid	0	0	1	0	0	0
+LTEE	P77544|120|3BBY|A|120	P77544	3BBY	A	120		original	R	positive	6	outside	0	0	0	0	0	0
+LTEE	P77544|33|3BBY|A|33	P77544	3BBY	A	33		original	F	aromatic	2	outside	0	0	0	0	0	0
+LTEE	P77581|233|4ADB|B|233	P77581	4ADB	B	233		original	G	special	6	outside	0	0	0	0	0	0
+LTEE	P77581|285|4ADB|B|285	P77581	4ADB	B	285		original	N	polar	8	amino_acid	0	1	1	0	0	0
+LTEE	P77608|37|2WQT|A|37	P77608	2WQT	A	37		original	A	hydrophobic	2	outside	0	0	0	0	0	0
+LTEE	P77671|346|3E74|B|346	P77671	3E74	B	346		original	F	aromatic	8	outside	0	0	0	0	0	0
+LTEE	P77671|393|3E74|B|393	P77671	3E74	B	393		original	P	special	9	outside	0	0	0	0	0	0
+LTEE	P77671|75|3E74|B|75	P77671	3E74	B	75		original	T	polar	2	outside	0	0	0	0	0	0
+LTEE	P77674|205|1WND|A|205	P77674	1WND	A	205		original	K	positive	5	outside	0	0	0	0	0	0
+LTEE	P77689|220|5AWG|B|220	P77689	5AWG	B	220		original	F	aromatic	5	outside	0	0	0	0	0	0
+LTEE	P77689|271|5AWG|B|271	P77689	5AWG	B	271		original	N	polar	6	outside	0	0	0	0	0	0
+LTEE	P77704|271|6OFU|B|271	P77704	6OFU	B	271		original	F	aromatic	10	outside	0	0	0	0	0	0
+LTEE	P77737|281|8Z21|D|281	P77737	8Z21	D	281		original	I	hydrophobic	9	amino_acid	0	1	1	0	0	0
+LTEE	P77737|6|8Z21|D|6	P77737	8Z21	D	6		original	E	negative	1	outside	0	0	0	0	0	0
+LTEE	P77754|134|6BIE|A|111	P77754	6BIE	A	111		original	Q	polar	9	outside	0	0	0	0	0	0
+LTEE	P77774|355|4XGA|A|355	P77774	4XGA	A	355		original	R	positive	9	outside	0	0	0	0	0	0
+LTEE	P77774|380|4XGA|A|380	P77774	4XGA	A	380		original	I	hydrophobic	10	outside	0	0	0	0	0	0
+LTEE	P77791|115|1OCX|A|115	P77791	1OCX	A	115		original	I	hydrophobic	7	amino_acid	0	1	1	0	0	0
+LTEE	P77791|174|1OCX|A|174	P77791	1OCX	A	174		original	G	special	10	amino_acid	0	1	1	0	0	0
+LTEE	P77791|34|1OCX|A|34	P77791	1OCX	A	34		original	R	positive	2	outside	0	0	0	0	0	0
+LTEE	P77791|66|1OCX|A|66	P77791	1OCX	A	66		original	F	aromatic	4	amino_acid	0	0	1	0	0	0
+LTEE	P77791|76|1OCX|A|76	P77791	1OCX	A	76		original	L	hydrophobic	5	outside	0	0	0	0	0	0
+LTEE	P78067|242|3IPO|B|242	P78067	3IPO	B	242		original	I	hydrophobic	6	outside	0	0	0	0	0	0
+LTEE	P78067|338|3IPO|B|338	P78067	3IPO	B	338		original	A	hydrophobic	8	outside	0	0	0	0	0	0
+LTEE	P78067|50|3IPO|B|50	P78067	3IPO	B	50		original	F	aromatic	1	outside	0	0	0	0	0	0
+LTEE	Q46822|46|1PPV|B|46	Q46822	1PPV	B	46		original	L	hydrophobic	3	amino_acid	0	0	1	0	0	0
+LTEE	Q46851|28|3N6Q|B|28	Q46851	3N6Q	B	28		original	L	hydrophobic	1	outside	0	0	0	0	0	0
+LTEE	Q46851|73|3N6Q|B|73	Q46851	3N6Q	B	73		original	A	hydrophobic	3	outside	0	0	0	0	0	0
+LTEE	Q46851|95|3N6Q|B|95	Q46851	3N6Q	B	95		original	S	polar	3	outside	0	0	0	0	0	0
+LTEE	Q46856|102|1OJ7|A|102	Q46856	1OJ7	A	102		original	K	positive	3	outside	0	0	0	0	0	0
+LTEE	Q46856|151|1OJ7|A|151	Q46856	1OJ7	A	151		original	V	hydrophobic	4	outside	0	0	0	0	0	0
+LTEE	Q46856|59|1OJ7|A|59	Q46856	1OJ7	A	59		original	V	hydrophobic	2	outside	0	0	0	0	0	0
+LTEE	Q46877|304|7R2O|A|304	Q46877	7R2O	A	304		original	R	positive	8	amino_acid	0	0	1	0	0	0
+LTEE	Q46891|143|1K77|A|143	Q46891	1K77	A	143		original	E	negative	6	outside	0	0	0	0	0	0
+LTEE	Q46891|220|1K77|A|220	Q46891	1K77	A	220		original	N	polar	9	outside	0	0	0	0	0	0
+LTEE	Q46891|66|1K77|A|66	Q46891	1K77	A	66		original	I	hydrophobic	3	outside	0	0	0	0	0	0
+LTEE	Q46891|7|1K77|A|7	Q46891	1K77	A	7		original	N	polar	1	outside	0	0	0	0	0	0
+LTEE	Q46893|47|1I52|A|47	Q46893	1I52	A	47		original	A	hydrophobic	2	outside	0	0	0	0	0	0
+LTEE	Q46927|129|4D79|B|129	Q46927	4D79	B	129		original	I	hydrophobic	6	outside	0	0	0	0	0	0
+LTEE	Q46938|10|1XRU|A|10	Q46938	1XRU	A	10		original	A	hydrophobic	1	amino_acid	0	1	1	0	0	0
+LTEE	Q46938|205|1XRU|A|205	Q46938	1XRU	A	205		original	Y	aromatic	8	outside	0	0	0	0	0	1
+LTEE	Q46938|5|1XRU|A|5	Q46938	1XRU	A	5		original	Q	polar	1	amino_acid	0	1	1	0	0	0
+LTEE	Q47155|332|5YUY|A|332	Q47155	5YUY	A	332		repair	V	hydrophobic	10	nucleotide	0	0	1	0	0	0
+Public ALE	P00448|83|1D5N|A|82	P00448	1D5N	A	82		original	S	polar	4	outside	0	0	0	0	0	0
+Public ALE	P00452|398|8VHU|A|398	P00452	8VHU	A	398		original	L	hydrophobic	6	outside	0	0	0	0	0	0
+Public ALE	P00452|426|8VHU|A|426	P00452	8VHU	A	426		original	F	aromatic	6	outside	0	0	0	0	0	0
+Public ALE	P00490|25|2AZD|A|24	P00490	2AZD	A	24		original	N	polar	1	amino_acid	0	0	1	0	0	0
+Public ALE	P00634|86|3TG0|D|64	P00634	3TG0	D	64		repair	Y	aromatic	2	amino_acid	0	0	1	0	0	0
+Public ALE	P00722|309|4V45|A|308	P00722	4V45	A	308		original	L	hydrophobic	3	outside	0	0	0	0	0	0
+Public ALE	P00811|205|2HDS|A|189	P00811	2HDS	A	189		original	I	hydrophobic	6	outside	0	0	0	0	0	0
+Public ALE	P00864|110|1JQN|A|110	P00864	1JQN	A	110		original	K	positive	2	outside	0	0	0	0	0	0
+Public ALE	P00864|486|1JQN|A|486	P00864	1JQN	A	486		original	V	hydrophobic	6	outside	0	0	0	0	0	0
+Public ALE	P00894|21|2F1F|A|21	P00894	2F1F	A	21		original	G	special	2	amino_acid	0	1	1	0	0	0
+Public ALE	P00894|38|2F1F|A|38	P00894	2F1F	A	38		original	T	polar	3	amino_acid	0	1	1	0	0	0
+Public ALE	P00894|9|2F1F|A|9	P00894	2F1F	A	9		original	L	hydrophobic	1	outside	0	0	0	0	0	0
+Public ALE	P00926|42|3SS9|X|42	P00926	3SS9	X	42		original	V	hydrophobic	1	outside	0	0	0	0	0	0
+Public ALE	P00960|48|7YSE|B|48	P00960	7YSE	B	48		original	E	negative	2	outside	0	0	0	0	0	0
+Public ALE	P02920|117|2CFQ|A|117	P02920	2CFQ	A	117		original	C	sulfur	3	outside	0	0	0	0	0	0
+Public ALE	P02930|193|2WMZ|A|171	P02930	2WMZ	A	171		original	A	hydrophobic	4	amino_acid	0	0	1	0	0	0
+Public ALE	P03018|144|2IS6|A|144	P03018	2IS6	A	144		original	W	aromatic	3	nucleotide	0	0	1	0	0	0
+Public ALE	P03018|30|2IS6|A|30	P03018	2IS6	A	30		original	G	special	1	outside	0	0	0	0	0	0
+Public ALE	P03023|234|1TLF|A|234	P03023	1TLF	A	234		original	N	polar	6	outside	0	0	0	0	0	0
+Public ALE	P03819|26|8BXG|A|26	P03819	8BXG	A	26		original	L	hydrophobic	1	amino_acid	0	0	1	0	0	0
+Public ALE	P04805|74|8I9I|A|74	P04805	8I9I	A	74		original	Y	aromatic	2	outside	0	0	0	0	0	0
+Public ALE	P04825|575|4XN8|A|575	P04825	4XN8	A	575		original	Y	aromatic	7	outside	0	0	0	0	0	0
+Public ALE	P05020|214|2Z26|A|213	P05020	2Z26	A	213		original	G	special	7	amino_acid	0	1	1	0	0	0
+Public ALE	P05020|225|2Z26|A|224	P05020	2Z26	A	224		original	I	hydrophobic	7	amino_acid	0	1	1	1	0	0
+Public ALE	P05020|310|2Z26|A|309	P05020	2Z26	A	309		original	D	negative	9	outside	0	0	0	0	0	0
+Public ALE	P05041|12|8RP0|CCC|12	P05041	8RP0	CCC	12		repair	L	hydrophobic	1	outside	0	0	0	0	0	0
+Public ALE	P05041|377|8RP0|CCC|377	P05041	8RP0	CCC	377		repair	E	negative	9	outside	0	0	0	0	0	0
+Public ALE	P05041|416|8RP0|CCC|416	P05041	8RP0	CCC	416		repair	N	polar	10	outside	0	0	0	0	0	0
+Public ALE	P05055|301|3H1C|A|301	P05055	3H1C	A	301		original	E	negative	6	outside	0	0	0	0	0	0
+Public ALE	P05055|361|3H1C|A|361	P05055	3H1C	A	361		original	D	negative	7	amino_acid	0	1	1	0	0	0
+Public ALE	P05055|77|3H1C|A|77	P05055	3H1C	A	77		original	F	aromatic	2	amino_acid	0	1	1	0	0	0
+Public ALE	P05458|515|1Q2L|A|515	P05458	1Q2L	A	515		original	K	positive	6	outside	0	0	0	0	0	0
+Public ALE	P05458|722|1Q2L|A|722	P05458	1Q2L	A	722		original	K	positive	8	outside	0	0	0	0	0	0
+Public ALE	P05852|254|4WQ5|B|254	P05852	4WQ5	B	254		repair	A	hydrophobic	8	outside	0	0	0	0	0	0
+Public ALE	P06134|24|1U8B|A|24	P06134	1U8B	A	24		original	D	negative	2	outside	0	0	0	0	0	0
+Public ALE	P06612|167|9GDA|F|167	P06612	9GDA	F	167		original	A	hydrophobic	2	outside	0	0	0	0	0	0
+Public ALE	P06612|667|9GDA|F|667	P06612	9GDA	F	667		original	T	polar	8	outside	0	0	0	0	0	1
+Public ALE	P06988|187|1KAE|A|187	P06988	1KAE	A	187		original	A	hydrophobic	5	outside	0	0	0	0	0	0
+Public ALE	P06988|324|1KAE|A|324	P06988	1KAE	A	324		original	G	special	8	amino_acid	0	0	1	0	0	0
+Public ALE	P06996|255|2J1N|A|234	P06996	2J1N	A	234		original	L	hydrophobic	7	outside	0	0	0	0	0	0
+Public ALE	P06996|332|2J1N|A|311	P06996	2J1N	A	311		original	S	polar	9	amino_acid	0	0	1	0	0	0
+Public ALE	P06999|41|3UMO|A|41	P06999	3UMO	A	41		original	G	special	2	outside	0	0	0	0	0	0
+Public ALE	P06999|58|3UMO|A|58	P06999	3UMO	A	58		original	I	hydrophobic	2	outside	0	0	0	0	0	0
+Public ALE	P07024|211|1HPU|A|211	P07024	1HPU	A	211		original	I	hydrophobic	4	outside	0	0	0	0	0	0
+Public ALE	P07024|282|1HPU|A|282	P07024	1HPU	A	282		original	G	special	5	outside	0	0	0	0	0	0
+Public ALE	P07649|175|2NQP|A|175	P07649	2NQP	A	175		repair	W	aromatic	7	outside	0	0	0	0	0	0
+Public ALE	P07822|66|1EFD|N|66	P07822	1EFD	N	66		original	R	positive	2	outside	0	0	0	0	0	0
+Public ALE	P08200|108|4AJA|A|108	P08200	4AJA	A	108		original	G	special	3	amino_acid	0	0	1	0	0	0
+Public ALE	P08200|398|4AJA|A|398	P08200	4AJA	A	398		original	D	negative	10	outside	0	0	0	0	0	0
+Public ALE	P08203|116|1K0W|A|116	P08203	1K0W	A	116		original	T	polar	6	amino_acid	0	1	1	1	1	1
+Public ALE	P08337|86|3A6V|A|86	P08337	3A6V	A	86		original	L	hydrophobic	7	outside	0	0	0	0	0	0
+Public ALE	P08394|175|1W36|B|175	P08394	1W36	B	175		original	L	hydrophobic	2	amino_acid	0	1	1	0	0	0
+Public ALE	P08394|186|1W36|B|186	P08394	1W36	B	186		original	T	polar	2	outside	0	0	0	0	0	0
+Public ALE	P08997|444|3CV2|B|444	P08997	3CV2	B	444		repair	L	hydrophobic	9	outside	0	0	0	0	0	0
+Public ALE	P09147|236|1KVR|A|236	P09147	1KVR	A	236		original	V	hydrophobic	7	outside	0	0	0	0	0	0
+Public ALE	P09147|40|1KVR|A|40	P09147	1KVR	A	40		original	V	hydrophobic	2	outside	0	0	0	0	0	0
+Public ALE	P09147|59|1KVR|A|59	P09147	1KVR	A	59		original	I	hydrophobic	2	outside	0	0	0	0	0	0
+Public ALE	P09152|944|1R27|A|943	P09152	1R27	A	943		original	P	special	8	outside	0	0	0	0	0	0
+Public ALE	P0A6A8|49|2FAD|A|48	P0A6A8	2FAD	A	48		original	E	negative	7	outside	1	0	0	0	0	1
+Public ALE	P0A6C1|93|8RLY|D|93	P0A6C1	8RLY	D	93		repair	D	negative	4	outside	0	0	0	0	0	0
+Public ALE	P0A6F1|322|1CE8|B|322	P0A6F1	1CE8	B	322		original	P	special	9	outside	0	0	0	0	0	0
+Public ALE	P0A6F3|173|3EZW|A|172	P0A6F3	3EZW	A	172		original	K	positive	4	amino_acid	0	1	1	0	0	0
+Public ALE	P0A6F3|238|3EZW|A|237	P0A6F3	3EZW	A	237		original	I	hydrophobic	5	amino_acid	0	0	1	0	0	0
+Public ALE	P0A6F3|272|3EZW|A|271	P0A6F3	3EZW	A	271		original	M	hydrophobic	6	outside	0	0	0	0	0	0
+Public ALE	P0A6F3|63|3EZW|A|62	P0A6F3	3EZW	A	62		original	E	negative	2	amino_acid	0	1	1	0	0	0
+Public ALE	P0A6F3|65|3EZW|A|64	P0A6F3	3EZW	A	64		original	L	hydrophobic	2	amino_acid	0	0	1	0	0	0
+Public ALE	P0A6F5|126|8QXU|H|126	P0A6F5	8QXU	H	126		original	A	hydrophobic	3	outside	0	0	0	0	0	0
+Public ALE	P0A6H1|64|6WRF|C|64	P0A6H1	6WRF	C	64		original	L	hydrophobic	1	amino_acid	0	0	1	0	0	0
+Public ALE	P0A6H5|136|1DO0|A|136	P0A6H5	1DO0	A	136		original	I	hydrophobic	4	outside	0	0	0	0	0	0
+Public ALE	P0A6L2|230|3DU0|A|230	P0A6L2	3DU0	A	230		original	R	positive	8	amino_acid	0	1	1	0	0	0
+Public ALE	P0A6L2|272|3DU0|A|272	P0A6L2	3DU0	A	272		original	T	polar	10	amino_acid	0	1	1	0	0	0
+Public ALE	P0A6L2|290|3DU0|A|290	P0A6L2	3DU0	A	290		original	G	special	10	outside	0	0	0	0	0	0
+Public ALE	P0A6M4|39|1JKE|A|39	P0A6M4	1JKE	A	39		original	E	negative	3	outside	0	0	0	0	0	0
+Public ALE	P0A6R0|37|6X7R|A|37	P0A6R0	6X7R	A	37		original	T	polar	2	outside	0	0	0	0	0	0
+Public ALE	P0A6R0|39|6X7R|A|39	P0A6R0	6X7R	A	39		original	I	hydrophobic	2	outside	0	0	0	0	0	0
+Public ALE	P0A6U8|360|3CX4|A|360	P0A6U8	3CX4	A	360		original	S	polar	8	outside	0	0	0	0	0	0
+Public ALE	P0A6U8|413|3CX4|A|413	P0A6U8	3CX4	A	413		original	L	hydrophobic	9	outside	0	0	0	0	0	0
+Public ALE	P0A6V5|2|1GN0|A|2	P0A6V5	1GN0	A	2		original	D	negative	1	outside	0	0	0	0	0	0
+Public ALE	P0A6W9|281|2D33|A|281	P0A6W9	2D33	A	281		original	K	positive	6	amino_acid	0	0	1	0	0	0
+Public ALE	P0A6X3|40|9GU5|B|40	P0A6X3	9GU5	B	40		original	D	negative	6	amino_acid	0	1	1	0	0	0
+Public ALE	P0A6X3|43|9GU5|B|43	P0A6X3	9GU5	B	43		original	V	hydrophobic	7	amino_acid	0	1	1	0	0	0
+Public ALE	P0A6X3|44|9GU5|B|44	P0A6X3	9GU5	B	44		original	I	hydrophobic	7	amino_acid	0	1	1	0	0	0
+Public ALE	P0A6X3|48|9GU5|B|48	P0A6X3	9GU5	B	48		original	N	polar	7	outside	0	0	0	0	0	0
+Public ALE	P0A6Y8|568|4R5J|C|568	P0A6Y8	4R5J	C	568		original	A	hydrophobic	9	outside	0	0	0	0	0	0
+Public ALE	P0A6Y8|599|4R5J|C|599	P0A6Y8	4R5J	C	599		original	M	hydrophobic	10	outside	0	0	0	0	0	0
+Public ALE	P0A744|39|6YEV|A|38	P0A744	6YEV	A	38		original	V	hydrophobic	2	outside	0	0	0	0	0	0
+Public ALE	P0A754|32|3EYW|A|1032	P0A754	3EYW	A	1032		original	I	hydrophobic	6	outside	0	0	0	0	0	0
+Public ALE	P0A776|21|6VCL|B|21	P0A776	6VCL	B	21		original	Q	polar	2	amino_acid	0	0	1	0	0	0
+Public ALE	P0A780|82|3IMQ|A|82	P0A780	3IMQ	A	82		original	K	positive	6	amino_acid	0	0	1	0	0	0
+Public ALE	P0A784|65|2IGI|A|64	P0A784	2IGI	A	64		original	T	polar	4	outside	0	0	0	0	0	1
+Public ALE	P0A786|15|3CSU|C|14	P0A786	3CSU	C	14		original	D	negative	1	outside	0	0	0	0	0	0
+Public ALE	P0A7B1|620|1XDP|A|620	P0A7B1	1XDP	A	620		original	Y	aromatic	10	outside	0	0	0	0	0	0
+Public ALE	P0A7B5|222|2J5T|D|222	P0A7B5	2J5T	D	222		original	D	negative	6	outside	0	0	0	0	0	0
+Public ALE	P0A7E5|450|1S1M|B|450	P0A7E5	1S1M	B	450		original	D	negative	9	outside	0	0	0	0	0	0
+Public ALE	P0A7G6|161|3CMV|A|1160	P0A7G6	3CMV	A	1160		original	G	special	4	outside	0	0	0	0	0	0
+Public ALE	P0A7I0|107|5J4D|JA|107	P0A7I0	5J4D	JA	107		original	D	negative	1	outside	0	0	0	0	0	0
+Public ALE	P0A7I0|307|5J4D|JA|307	P0A7I0	5J4D	JA	307		original	N	polar	9	outside	0	0	0	0	0	0
+Public ALE	P0A7R5|49|8ZTV|J|49	P0A7R5	8ZTV	J	49		original	F	aromatic	5	amino_acid	0	1	1	0	0	0
+Public ALE	P0A7S3|23|8B7Y|Q|23	P0A7S3	8B7Y	Q	23		original	A	hydrophobic	2	outside	0	0	0	0	0	0
+Public ALE	P0A7S3|91|8B7Y|Q|91	P0A7S3	8B7Y	Q	91		original	P	special	7	outside	0	0	0	0	0	0
+Public ALE	P0A7T7|11|7N2V|SR|11	P0A7T7	7N2V	SR	11		original	C	sulfur	1	nucleotide	0	0	1	0	0	0
+Public ALE	P0A7T7|13|7N2V|SR|13	P0A7T7	7N2V	SR	13		original	F	aromatic	1	outside	0	0	0	0	0	0
+Public ALE	P0A7T7|21|7N2V|SR|21	P0A7T7	7N2V	SR	21		original	I	hydrophobic	3	amino_acid	0	0	1	0	0	0
+Public ALE	P0A7V3|166|8IFB|C|166	P0A7V3	8IFB	C	166		original	E	negative	9	amino_acid	0	1	1	0	0	0
+Public ALE	P0A7V3|74|8IFB|C|74	P0A7V3	8IFB	C	74		original	G	special	4	outside	0	0	0	0	0	0
+Public ALE	P0A7V8|76|8VWQ|I|76	P0A7V8	8VWQ	I	76		original	Y	aromatic	4	amino_acid	0	0	1	0	0	0
+Public ALE	P0A7V8|87|8VWQ|I|87	P0A7V8	8VWQ	I	87		original	G	special	5	amino_acid	0	1	1	0	0	0
+Public ALE	P0A7Y0|19|7R97|A|19	P0A7Y0	7R97	A	19		original	H	positive	1	outside	0	0	0	0	0	0
+Public ALE	P0A7Z4|259|3K4G|A|259	P0A7Z4	3K4G	A	259		original	D	negative	2	outside	0	0	0	0	0	0
+Public ALE	P0A7Z4|266|3K4G|A|266	P0A7Z4	3K4G	A	266		original	S	polar	3	outside	0	0	0	0	0	0
+Public ALE	P0A7Z4|269|3K4G|A|269	P0A7Z4	3K4G	A	269		original	C	sulfur	3	outside	0	0	0	0	0	0
+Public ALE	P0A7Z4|271|3K4G|A|271	P0A7Z4	3K4G	A	271		original	K	positive	4	outside	0	0	0	0	0	0
+Public ALE	P0A7Z4|273|3K4G|A|273	P0A7Z4	3K4G	A	273		original	E	negative	4	outside	0	0	0	0	0	0
+Public ALE	P0A7Z4|285|3K4G|A|285	P0A7Z4	3K4G	A	285		original	T	polar	5	outside	0	0	0	0	0	0
+Public ALE	P0A7Z4|306|3K4G|A|306	P0A7Z4	3K4G	A	306		original	V	hydrophobic	8	outside	0	0	0	0	0	0
+Public ALE	P0A7Z4|315|3K4G|A|315	P0A7Z4	3K4G	A	315		original	G	special	9	outside	0	0	0	0	0	0
+Public ALE	P0A7Z4|317|3K4G|A|317	P0A7Z4	3K4G	A	317		original	R	positive	9	outside	0	0	0	0	0	0
+Public ALE	P0A7Z4|321|3K4G|A|321	P0A7Z4	3K4G	A	321		original	W	aromatic	10	outside	0	0	0	0	0	0
+Public ALE	P0A884|85|4ISK|A|85	P0A884	4ISK	A	85		original	D	negative	4	outside	0	0	0	0	0	0
+Public ALE	P0A884|96|4ISK|A|96	P0A884	4ISK	A	96		original	K	positive	4	outside	0	0	0	0	0	0
+Public ALE	P0A8D0|93|9FXK|A|93	P0A8D0	9FXK	A	93		original	S	polar	7	amino_acid	0	1	1	1	0	0
+Public ALE	P0A8T7|1075|4IQZ|A|164	P0A8T7	4IQZ	A	164		original	R	positive	8	outside	0	0	0	0	0	0
+Public ALE	P0A8T7|1099|4IQZ|A|188	P0A8T7	4IQZ	A	188		original	Y	aromatic	9	outside	0	0	0	0	0	0
+Public ALE	P0A8T7|1127|4IQZ|A|216	P0A8T7	4IQZ	A	216		original	E	negative	10	outside	0	0	0	0	0	0
+Public ALE	P0A8U6|12|1CMC|A|11	P0A8U6	1CMC	A	11		original	Y	aromatic	2	amino_acid	0	1	1	0	0	0
+Public ALE	P0A8U6|32|1CMC|A|31	P0A8U6	1CMC	A	31		original	K	positive	3	amino_acid	0	1	1	0	0	0
+Public ALE	P0A8U6|3|1CMC|A|2	P0A8U6	1CMC	A	2		original	E	negative	1	outside	0	0	0	0	0	0
+Public ALE	P0A8U6|43|1CMC|A|42	P0A8U6	1CMC	A	42		original	R	positive	5	amino_acid	0	0	1	0	0	0
+Public ALE	P0A8U6|48|1CMC|A|47	P0A8U6	1CMC	A	47		original	N	polar	5	outside	0	0	0	0	0	0
+Public ALE	P0A8U6|49|1CMC|A|48	P0A8U6	1CMC	A	48		original	L	hydrophobic	5	outside	0	0	0	0	0	0
+Public ALE	P0A8U6|4|1CMC|A|3	P0A8U6	1CMC	A	3		original	W	aromatic	1	outside	0	0	0	0	0	0
+Public ALE	P0A8U6|62|1CMC|A|61	P0A8U6	1CMC	A	61		original	F	aromatic	6	amino_acid	0	1	1	0	0	0
+Public ALE	P0A8U6|6|1CMC|A|5	P0A8U6	1CMC	A	5		original	G	special	1	outside	0	0	0	0	0	0
+Public ALE	P0A8U6|76|1CMC|A|75	P0A8U6	1CMC	A	75		original	D	negative	8	outside	0	0	0	0	0	0
+Public ALE	P0A8V2|1014|5UAH|C|1014	P0A8V2	5UAH	C	1014		original	L	hydrophobic	8	outside	0	0	0	0	0	0
+Public ALE	P0A8V2|1078|5UAH|C|1078	P0A8V2	5UAH	C	1078		original	K	positive	9	amino_acid	0	0	1	0	0	0
+Public ALE	P0A8V2|1081|5UAH|C|1081	P0A8V2	5UAH	C	1081		original	P	special	9	amino_acid	0	1	1	0	0	0
+Public ALE	P0A8V2|1112|5UAH|C|1112	P0A8V2	5UAH	C	1112		original	I	hydrophobic	9	amino_acid	0	1	1	0	0	0
+Public ALE	P0A8V2|1183|5UAH|C|1183	P0A8V2	5UAH	C	1183		original	A	hydrophobic	9	outside	0	0	0	0	0	0
+Public ALE	P0A8V2|1186|5UAH|C|1186	P0A8V2	5UAH	C	1186		original	V	hydrophobic	9	amino_acid	0	0	1	0	0	0
+Public ALE	P0A8V2|1187|5UAH|C|1187	P0A8V2	5UAH	C	1187		original	F	aromatic	9	amino_acid	0	1	1	0	0	0
+Public ALE	P0A8V2|1210|5UAH|C|1210	P0A8V2	5UAH	C	1210		original	I	hydrophobic	10	amino_acid	0	0	1	0	0	0
+Public ALE	P0A8V2|1236|5UAH|C|1236	P0A8V2	5UAH	C	1236		original	N	polar	10	outside	0	0	0	0	0	0
+Public ALE	P0A8V2|1242|5UAH|C|1242	P0A8V2	5UAH	C	1242		original	K	positive	10	amino_acid	0	1	1	0	0	0
+Public ALE	P0A8V2|1243|5UAH|C|1243	P0A8V2	5UAH	C	1243		original	M	hydrophobic	10	amino_acid	0	1	1	0	0	0
+Public ALE	P0A8V2|1245|5UAH|C|1245	P0A8V2	5UAH	C	1245		original	A	hydrophobic	10	amino_acid	0	1	1	0	0	0
+Public ALE	P0A8V2|1250|5UAH|C|1250	P0A8V2	5UAH	C	1250		original	S	polar	10	amino_acid	0	1	1	0	0	0
+Public ALE	P0A8V2|1297|5UAH|C|1297	P0A8V2	5UAH	C	1297		original	D	negative	10	amino_acid	0	0	1	0	0	0
+Public ALE	P0A8V2|1316|5UAH|C|1316	P0A8V2	5UAH	C	1316		original	E	negative	10	amino_acid	0	0	1	0	0	0
+Public ALE	P0A8V2|1323|5UAH|C|1323	P0A8V2	5UAH	C	1323		original	F	aromatic	10	amino_acid	0	1	1	0	0	0
+Public ALE	P0A8V2|1330|5UAH|C|1330	P0A8V2	5UAH	C	1330		original	I	hydrophobic	10	amino_acid	0	1	1	0	0	0
+Public ALE	P0A8V2|135|5UAH|C|135	P0A8V2	5UAH	C	135		original	T	polar	1	outside	0	0	0	0	0	0
+Public ALE	P0A8V2|143|5UAH|C|143	P0A8V2	5UAH	C	143		original	R	positive	2	outside	0	0	0	0	0	0
+Public ALE	P0A8V2|151|5UAH|C|151	P0A8V2	5UAH	C	151		original	R	positive	2	outside	0	0	0	0	0	0
+Public ALE	P0A8V2|181|5UAH|C|181	P0A8V2	5UAH	C	181		original	G	special	2	outside	0	0	0	0	0	0
+Public ALE	P0A8V2|203|5UAH|C|203	P0A8V2	5UAH	C	203		original	K	positive	2	outside	0	0	0	0	0	0
+Public ALE	P0A8V2|357|5UAH|C|357	P0A8V2	5UAH	C	357		original	N	polar	3	outside	0	0	0	0	0	0
+Public ALE	P0A8V2|365|5UAH|C|365	P0A8V2	5UAH	C	365		original	E	negative	3	outside	0	0	0	0	0	0
+Public ALE	P0A8V2|373|5UAH|C|373	P0A8V2	5UAH	C	373		original	G	special	3	amino_acid	0	0	1	0	0	0
+Public ALE	P0A8V2|375|5UAH|C|375	P0A8V2	5UAH	C	375		original	P	special	3	amino_acid	0	0	1	0	0	0
+Public ALE	P0A8V2|447|5UAH|C|447	P0A8V2	5UAH	C	447		original	H	positive	4	outside	0	0	0	0	0	0
+Public ALE	P0A8V2|522|5UAH|C|522	P0A8V2	5UAH	C	522		original	S	polar	4	outside	0	0	0	0	0	0
+Public ALE	P0A8V2|525|5UAH|C|525	P0A8V2	5UAH	C	525		original	T	polar	4	outside	0	0	0	0	0	0
+Public ALE	P0A8V2|539|5UAH|C|539	P0A8V2	5UAH	C	539		original	T	polar	5	outside	0	0	0	0	0	0
+Public ALE	P0A8V2|545|5UAH|C|545	P0A8V2	5UAH	C	545		original	F	aromatic	5	amino_acid	0	1	1	0	0	0
+Public ALE	P0A8V2|546|5UAH|C|546	P0A8V2	5UAH	C	546		original	E	negative	5	amino_acid	0	0	1	0	0	0
+Public ALE	P0A8V2|549|5UAH|C|549	P0A8V2	5UAH	C	549		original	D	negative	5	amino_acid	0	1	1	0	0	0
+Public ALE	P0A8V2|553|5UAH|C|553	P0A8V2	5UAH	C	553		original	T	polar	5	amino_acid	0	0	1	0	0	0
+Public ALE	P0A8V2|555|5UAH|C|555	P0A8V2	5UAH	C	555		original	Y	aromatic	5	amino_acid	0	1	1	0	0	0
+Public ALE	P0A8V2|556|5UAH|C|556	P0A8V2	5UAH	C	556		original	G	special	5	amino_acid	0	0	1	0	0	0
+Public ALE	P0A8V2|565|5UAH|C|565	P0A8V2	5UAH	C	565		original	E	negative	5	amino_acid	0	1	1	0	0	0
+Public ALE	P0A8V2|566|5UAH|C|566	P0A8V2	5UAH	C	566		original	G	special	5	amino_acid	0	0	1	0	0	0
+Public ALE	P0A8V2|572|5UAH|C|572	P0A8V2	5UAH	C	572		original	I	hydrophobic	5	amino_acid	0	0	1	0	0	0
+Public ALE	P0A8V2|618|5UAH|C|618	P0A8V2	5UAH	C	618		original	Q	polar	5	amino_acid	0	1	1	0	0	0
+Public ALE	P0A8V2|637|5UAH|C|637	P0A8V2	5UAH	C	637		original	R	positive	5	amino_acid	0	1	1	0	0	0
+Public ALE	P0A8V2|664|5UAH|C|664	P0A8V2	5UAH	C	664		original	G	special	5	outside	0	0	0	0	0	0
+Public ALE	P0A8V2|665|5UAH|C|665	P0A8V2	5UAH	C	665		original	A	hydrophobic	5	amino_acid	0	0	1	0	0	0
+Public ALE	P0A8V2|673|5UAH|C|673	P0A8V2	5UAH	C	673		original	H	positive	6	amino_acid	0	1	1	0	0	0
+Public ALE	P0A8V2|677|5UAH|C|677	P0A8V2	5UAH	C	677		original	N	polar	6	amino_acid	0	1	1	0	0	0
+Public ALE	P0A8V2|679|5UAH|C|679	P0A8V2	5UAH	C	679		original	A	hydrophobic	6	amino_acid	0	1	1	0	0	0
+Public ALE	P0A8V2|712|5UAH|C|712	P0A8V2	5UAH	C	712		original	S	polar	6	outside	0	0	0	0	0	0
+Public ALE	P0A8V2|725|5UAH|C|725	P0A8V2	5UAH	C	725		original	Q	polar	6	amino_acid	0	0	1	0	0	0
+Public ALE	P0A8V2|745|5UAH|C|745	P0A8V2	5UAH	C	745		original	E	negative	6	outside	0	0	0	0	0	0
+Public ALE	P0A8V2|747|5UAH|C|747	P0A8V2	5UAH	C	747		original	G	special	6	outside	0	0	0	0	0	0
+Public ALE	P0A8V2|758|5UAH|C|758	P0A8V2	5UAH	C	758		original	R	positive	6	outside	0	0	0	0	0	0
+Public ALE	P0A8V2|760|5UAH|C|760	P0A8V2	5UAH	C	760		original	N	polar	6	outside	0	0	0	0	0	0
+Public ALE	P0A8V2|785|5UAH|C|785	P0A8V2	5UAH	C	785		original	D	negative	6	outside	0	0	0	0	0	0
+Public ALE	P0A8V2|793|5UAH|C|793	P0A8V2	5UAH	C	793		original	E	negative	6	outside	0	0	0	0	0	0
+Public ALE	P0A8V2|806|5UAH|C|806	P0A8V2	5UAH	C	806		original	P	special	6	amino_acid	0	1	1	0	0	0
+Public ALE	P0A8V2|84|5UAH|C|84	P0A8V2	5UAH	C	84		original	E	negative	1	outside	0	0	0	0	0	0
+Public ALE	P0A8V2|853|5UAH|C|853	P0A8V2	5UAH	C	853		original	D	negative	7	outside	0	0	0	0	0	0
+Public ALE	P0A8V2|857|5UAH|C|857	P0A8V2	5UAH	C	857		original	V	hydrophobic	7	amino_acid	0	0	1	0	0	0
+Public ALE	P0A8V2|866|5UAH|C|866	P0A8V2	5UAH	C	866		original	D	negative	7	outside	0	0	0	0	0	0
+Public ALE	P0A8V2|931|5UAH|C|931	P0A8V2	5UAH	C	931		original	V	hydrophobic	7	outside	0	0	0	0	0	0
+Public ALE	P0A8V2|948|5UAH|C|948	P0A8V2	5UAH	C	948		original	I	hydrophobic	8	outside	0	0	0	0	0	0
+Public ALE	P0A8V2|958|5UAH|C|958	P0A8V2	5UAH	C	958		original	K	positive	8	amino_acid	0	1	1	0	0	0
+Public ALE	P0A8V2|960|5UAH|C|960	P0A8V2	5UAH	C	960		original	L	hydrophobic	8	outside	0	0	0	0	0	0
+Public ALE	P0A8V2|965|5UAH|C|965	P0A8V2	5UAH	C	965		original	Q	polar	8	outside	0	0	0	0	0	0
+Public ALE	P0A8V2|966|5UAH|C|966	P0A8V2	5UAH	C	966		original	I	hydrophobic	8	outside	0	0	0	0	0	0
+Public ALE	P0A8V2|967|5UAH|C|967	P0A8V2	5UAH	C	967		original	L	hydrophobic	8	outside	0	0	0	0	0	0
+Public ALE	P0A8V2|97|5UAH|C|97	P0A8V2	5UAH	C	97		original	R	positive	1	amino_acid	0	1	1	0	0	0
+Public ALE	P0A8V6|209|1HW1|A|209	P0A8V6	1HW1	A	209		original	Y	aromatic	10	amino_acid	0	0	1	0	0	0
+Public ALE	P0A8W0|213|6ON4|A|213	P0A8W0	6ON4	A	213		original	E	negative	9	outside	0	0	0	0	0	0
+Public ALE	P0A921|116|1QD6|C|96	P0A921	1QD6	C	96		original	S	polar	3	outside	0	0	0	0	0	0
+Public ALE	P0A951|111|6CY6|A|111	P0A951	6CY6	A	111		original	G	special	7	amino_acid	0	0	1	0	0	0
+Public ALE	P0A951|159|6CY6|A|159	P0A951	6CY6	A	159		original	A	hydrophobic	10	amino_acid	0	0	1	0	0	0
+Public ALE	P0A988|88|8CIX|A|88	P0A988	8CIX	A	88		original	I	hydrophobic	3	outside	0	0	0	0	0	0
+Public ALE	P0A993|110|2QVR|A|110	P0A993	2QVR	A	110		original	D	negative	4	outside	0	0	0	0	0	0
+Public ALE	P0A9F9|37|5FO5|A|37	P0A9F9	5FO5	A	37		original	F	aromatic	5	outside	0	0	0	0	0	0
+Public ALE	P0A9G4|128|1Q05|B|128	P0A9G4	1Q05	B	128		original	G	special	10	amino_acid	0	1	1	0	0	0
+Public ALE	P0A9G6|353|1IGW|C|353	P0A9G6	1IGW	C	353		original	A	hydrophobic	9	amino_acid	0	1	1	0	0	0
+Public ALE	P0A9G8|31|1B9M|A|31	P0A9G8	1B9M	A	31		original	S	polar	2	outside	0	0	0	0	0	0
+Public ALE	P0A9J6|206|1RK2|B|206	P0A9J6	1RK2	B	206		original	A	hydrophobic	7	outside	0	0	0	0	0	0
+Public ALE	P0A9J6|235|1RK2|B|235	P0A9J6	1RK2	B	235		original	G	special	8	outside	0	0	0	0	0	0
+Public ALE	P0A9M2|147|8CAG|A|151	P0A9M2	8CAG	A	151		original	S	polar	9	outside	0	0	0	0	0	0
+Public ALE	P0A9M8|24|7T85|A|24	P0A9M8	7T85	A	24		original	I	hydrophobic	2	outside	0	0	0	0	0	0
+Public ALE	P0A9Q7|171|7BVP|A|171	P0A9Q7	7BVP	A	171		original	D	negative	2	outside	0	0	0	0	0	0
+Public ALE	P0A9Q7|209|7BVP|A|209	P0A9Q7	7BVP	A	209		original	A	hydrophobic	3	amino_acid	0	0	1	0	0	0
+Public ALE	P0A9S5|318|5ZXL|A|318	P0A9S5	5ZXL	A	318		original	V	hydrophobic	9	amino_acid	0	0	1	0	0	0
+Public ALE	P0A9U3|158|9NLF|Y|158	P0A9U3	9NLF	Y	158		original	P	special	3	outside	0	0	0	0	0	0
+Public ALE	P0A9U3|446|9NLF|Y|446	P0A9U3	9NLF	Y	446		original	R	positive	9	outside	0	0	0	0	0	0
+Public ALE	P0A9V1|29|4P32|A|29	P0A9V1	4P32	A	29		original	G	special	2	outside	0	0	0	0	0	0
+Public ALE	P0AA10|38|4V7U|BJ|38	P0AA10	4V7U	BJ	38		original	G	special	3	amino_acid	0	0	1	0	0	0
+Public ALE	P0AAG0|219|8Z1Y|C|219	P0AAG0	8Z1Y	C	219		original	E	negative	7	amino_acid	0	1	1	0	0	0
+Public ALE	P0AAI5|18|7L4L|A|17	P0AAI5	7L4L	A	17		original	G	special	1	outside	0	0	0	0	0	0
+Public ALE	P0AAI5|74|7L4L|A|73	P0AAI5	7L4L	A	73		original	F	aromatic	2	outside	0	0	0	0	0	0
+Public ALE	P0AAK1|103|7Z0S|B|103	P0AAK1	7Z0S	B	103		original	R	positive	7	amino_acid	0	1	1	0	0	0
+Public ALE	P0AAK1|139|7Z0S|B|139	P0AAK1	7Z0S	B	139		original	I	hydrophobic	9	amino_acid	0	1	1	1	1	1
+Public ALE	P0AB85|44|4XGW|B|25	P0AB85	4XGW	B	25		repair	T	polar	1	outside	0	0	0	0	0	0
+Public ALE	P0AB87|26|1FUA|A|26	P0AB87	1FUA	A	26		original	T	polar	2	amino_acid	0	1	1	1	0	0
+Public ALE	P0ABB8|285|8UYB|A|285	P0ABB8	8UYB	A	285		original	I	hydrophobic	4	outside	0	0	0	0	0	0
+Public ALE	P0ABE5|164|5OC0|A|164	P0ABE5	5OC0	A	164		original	D	negative	10	outside	0	0	0	0	0	0
+Public ALE	P0ABH0|228|7Q6D|A|228	P0ABH0	7Q6D	A	228		original	H	positive	6	outside	0	0	0	0	0	0
+Public ALE	P0ABH0|376|7Q6D|A|376	P0ABH0	7Q6D	A	376		original	Y	aromatic	10	outside	0	0	0	0	0	0
+Public ALE	P0ABH0|56|7Q6D|A|56	P0ABH0	7Q6D	A	56		original	S	polar	2	outside	0	0	0	0	0	0
+Public ALE	P0ABI8|415|8F6C|A|415	P0ABI8	8F6C	A	415		original	F	aromatic	7	amino_acid	0	0	1	0	0	0
+Public ALE	P0ABK9|433|2RDZ|A|433	P0ABK9	2RDZ	A	433		original	D	negative	10	outside	0	0	0	0	0	0
+Public ALE	P0ABK9|99|2RDZ|A|99	P0ABK9	2RDZ	A	99		original	T	polar	2	outside	0	0	0	0	0	0
+Public ALE	P0ABN1|29|4UXX|B|28	P0ABN1	4UXX	B	28		original	E	negative	2	amino_acid	0	1	1	0	0	0
+Public ALE	P0ABR5|302|9L1W|A|302	P0ABR5	9L1W	A	302		original	R	positive	7	outside	0	0	0	0	0	0
+Public ALE	P0ABR9|226|9KTI|A|226	P0ABR9	9KTI	A	226		original	D	negative	8	outside	0	0	0	0	0	0
+Public ALE	P0ABV6|106|5BY4|A|106	P0ABV6	5BY4	A	106		original	V	hydrophobic	7	amino_acid	0	0	1	0	0	0
+Public ALE	P0ABY7|143|2AVU|E|143	P0ABY7	2AVU	E	143		original	N	polar	9	amino_acid	0	1	1	1	1	1
+Public ALE	P0AC02|181|3TGO|B|181	P0AC02	3TGO	B	181		repair	V	hydrophobic	8	outside	0	0	0	0	0	0
+Public ALE	P0AC41|103|2WDQ|A|103	P0AC41	2WDQ	A	103		original	G	special	2	amino_acid	0	1	1	0	0	0
+Public ALE	P0AC47|17|1KFY|B|16	P0AC47	1KFY	B	16		original	E	negative	1	amino_acid	0	1	1	0	0	0
+Public ALE	P0ACB0|452|9OA1|B|452	P0ACB0	9OA1	B	452		original	T	polar	10	outside	0	0	0	0	0	0
+Public ALE	P0ACC7|38|1HV9|B|38	P0ACC7	1HV9	B	38		repair	H	positive	1	outside	0	0	0	0	0	0
+Public ALE	P0ACC7|444|1HV9|B|444	P0ACC7	1HV9	B	444		repair	T	polar	10	amino_acid	0	1	1	0	0	0
+Public ALE	P0ACE0|53|9ERR|L|53	P0ACE0	9ERR	L	53		original	A	hydrophobic	1	amino_acid	0	0	1	0	0	0
+Public ALE	P0ACI6|103|2CG4|A|103	P0ACI6	2CG4	A	103		original	G	special	7	amino_acid	0	1	1	0	0	0
+Public ALE	P0ACI6|68|2CG4|A|68	P0ACI6	2CG4	A	68		original	V	hydrophobic	5	amino_acid	0	1	1	0	0	0
+Public ALE	P0ACI6|82|2CG4|A|82	P0ACI6	2CG4	A	82		original	Y	aromatic	6	amino_acid	0	1	1	0	0	0
+Public ALE	P0ACJ8|101|4FT8|A|100	P0ACJ8	4FT8	A	100		original	K	positive	5	outside	0	0	0	0	0	0
+Public ALE	P0ACJ8|176|4FT8|A|175	P0ACJ8	4FT8	A	175		original	I	hydrophobic	9	amino_acid	0	0	1	0	0	0
+Public ALE	P0ACJ8|206|4FT8|A|205	P0ACJ8	4FT8	A	205		original	V	hydrophobic	10	outside	0	0	0	0	0	0
+Public ALE	P0ACJ8|207|4FT8|A|206	P0ACJ8	4FT8	A	206		original	Y	aromatic	10	outside	0	0	0	0	0	0
+Public ALE	P0ACP7|145|1JHZ|A|145	P0ACP7	1JHZ	A	145		original	M	hydrophobic	4	outside	0	0	0	0	0	0
+Public ALE	P0ACP7|167|1JHZ|A|167	P0ACP7	1JHZ	A	167		original	Y	aromatic	4	outside	0	0	0	0	0	0
+Public ALE	P0ACS5|120|1Q0A|A|120	P0ACS5	1Q0A	A	120		repair	S	polar	9	amino_acid	0	0	1	0	0	1
+Public ALE	P0ACS5|89|1Q0A|A|89	P0ACS5	1Q0A	A	89		repair	R	positive	6	outside	0	0	0	0	0	0
+Public ALE	P0AD49|87|8FC3|1Y|87	P0AD49	8FC3	1Y	87		original	K	positive	9	nucleotide	0	1	1	0	0	0
+Public ALE	P0AD57|167|5ZE6|A|167	P0AD57	5ZE6	A	167		original	I	hydrophobic	6	outside	0	0	0	0	0	0
+Public ALE	P0AD57|198|5ZE6|A|198	P0AD57	5ZE6	A	198		original	D	negative	7	outside	0	0	0	0	0	0
+Public ALE	P0AD57|202|5ZE6|A|202	P0AD57	5ZE6	A	202		original	Y	aromatic	7	outside	0	0	0	0	0	0
+Public ALE	P0ADF8|17|5YUM|A|19	P0ADF8	5YUM	A	19		original	N	polar	2	amino_acid	0	1	1	1	1	1
+Public ALE	P0ADT5|252|7UK8|A|252	P0ADT5	7UK8	A	252		original	G	special	7	outside	0	0	0	0	0	0
+Public ALE	P0ADT5|331|7UK8|A|331	P0ADT5	7UK8	A	331		original	E	negative	9	outside	0	0	0	0	0	0
+Public ALE	P0AE22|81|2HEG|A|56	P0AE22	2HEG	A	56		original	F	aromatic	3	amino_acid	0	0	1	0	0	0
+Public ALE	P0AEH1|386|7W6X|A|386	P0AEH1	7W6X	A	386		original	I	hydrophobic	9	outside	0	0	0	0	0	0
+Public ALE	P0AEJ4|317|4KP4|A|1317	P0AEJ4	4KP4	A	1317		original	R	positive	5	outside	0	0	0	0	0	0
+Public ALE	P0AEJ6|7|3ABR|A|7	P0AEJ6	3ABR	A	7		original	L	hydrophobic	1	amino_acid	0	1	1	0	0	0
+Public ALE	P0AEL6|64|3TLK|A|64	P0AEL6	3TLK	A	64		original	D	negative	2	outside	0	0	0	0	0	0
+Public ALE	P0AEP7|338|8BEO|A|338	P0AEP7	8BEO	A	338		original	K	positive	6	outside	0	0	0	0	0	0
+Public ALE	P0AES0|14|2IO8|A|14	P0AES0	2IO8	A	14		original	T	polar	1	amino_acid	0	0	1	0	0	0
+Public ALE	P0AES0|526|2IO8|A|526	P0AES0	2IO8	A	526		original	V	hydrophobic	9	outside	0	0	0	0	0	0
+Public ALE	P0AES2|144|4GYP|A|144	P0AES2	4GYP	A	144		original	E	negative	4	outside	0	0	0	0	0	0
+Public ALE	P0AES4|378|9GGQ|A|378	P0AES4	9GGQ	A	378		original	H	positive	5	outside	0	0	0	0	0	0
+Public ALE	P0AES4|87|9GGQ|A|87	P0AES4	9GGQ	A	87		original	D	negative	1	nucleotide	0	0	1	0	0	0
+Public ALE	P0AES6|35|4HYP|A|35	P0AES6	4HYP	A	35		original	G	special	2	outside	0	0	0	0	0	0
+Public ALE	P0AEY3|185|3CRC|A|185	P0AEY3	3CRC	A	185		original	V	hydrophobic	7	amino_acid	0	0	1	0	0	0
+Public ALE	P0AEZ3|105|3Q9L|A|105	P0AEZ3	3Q9L	A	105		original	V	hydrophobic	5	outside	0	0	0	0	0	0
+Public ALE	P0AF08|251|8ZKC|A|251	P0AF08	8ZKC	A	251		original	D	negative	7	amino_acid	0	0	1	0	0	0
+Public ALE	P0AF18|305|2P50|A|305	P0AF18	2P50	A	305		original	T	polar	8	amino_acid	0	0	1	0	0	0
+Public ALE	P0AF18|308|2P50|A|308	P0AF18	2P50	A	308		original	G	special	9	amino_acid	0	0	1	0	0	0
+Public ALE	P0AF18|52|2P50|A|52	P0AF18	2P50	A	52		original	S	polar	2	outside	0	0	0	0	0	0
+Public ALE	P0AFC7|118|9Q8I|B|118	P0AFC7	9Q8I	B	118		original	L	hydrophobic	5	amino_acid	0	1	1	0	0	0
+Public ALE	P0AFF6|152|5LM9|A|152	P0AFF6	5LM9	A	152		original	L	hydrophobic	2	outside	0	0	0	0	0	0
+Public ALE	P0AFF6|204|5LM9|A|204	P0AFF6	5LM9	A	204		original	M	hydrophobic	4	outside	0	0	0	0	0	0
+Public ALE	P0AFF6|246|5LM9|A|246	P0AFF6	5LM9	A	246		original	D	negative	5	outside	0	0	0	0	0	0
+Public ALE	P0AFF6|248|5LM9|A|248	P0AFF6	5LM9	A	248		original	V	hydrophobic	5	outside	0	0	0	0	0	0
+Public ALE	P0AFF6|249|5LM9|A|249	P0AFF6	5LM9	A	249		original	G	special	5	outside	0	0	0	0	0	0
+Public ALE	P0AFF6|250|5LM9|A|250	P0AFF6	5LM9	A	250		original	A	hydrophobic	5	outside	0	0	0	0	0	0
+Public ALE	P0AFF6|251|5LM9|A|251	P0AFF6	5LM9	A	251		original	C	sulfur	5	outside	0	0	0	0	0	0
+Public ALE	P0AFF6|252|5LM9|A|252	P0AFF6	5LM9	A	252		original	V	hydrophobic	5	outside	0	0	0	0	0	0
+Public ALE	P0AFF6|266|5LM9|A|266	P0AFF6	5LM9	A	266		original	L	hydrophobic	6	outside	0	0	0	0	0	0
+Public ALE	P0AFF6|290|5LM9|A|290	P0AFF6	5LM9	A	290		original	P	special	6	outside	0	0	0	0	0	0
+Public ALE	P0AFF6|315|5LM9|A|315	P0AFF6	5LM9	A	315		original	A	hydrophobic	7	outside	0	0	0	0	0	0
+Public ALE	P0AFF6|319|5LM9|A|319	P0AFF6	5LM9	A	319		original	G	special	7	outside	0	0	0	0	0	0
+Public ALE	P0AFK0|265|5NJ9|B|265	P0AFK0	5NJ9	B	265		original	A	hydrophobic	6	outside	0	0	0	0	0	0
+Public ALE	P0AFX9|152|3M4W|A|152	P0AFX9	3M4W	A	152		original	T	polar	5	outside	0	0	0	0	0	0
+Public ALE	P0AG16|347|6CZF|A|346	P0AG16	6CZF	A	346		original	V	hydrophobic	7	amino_acid	0	0	1	0	0	0
+Public ALE	P0AG20|218|5IQR|8|218	P0AG20	5IQR	8	218		original	L	hydrophobic	4	outside	0	0	0	0	0	0
+Public ALE	P0AG20|223|5IQR|8|223	P0AG20	5IQR	8	223		original	L	hydrophobic	4	outside	0	0	0	0	0	0
+Public ALE	P0AG20|64|5IQR|8|64	P0AG20	5IQR	8	64		original	E	negative	1	outside	0	0	0	0	0	0
+Public ALE	P0AG30|100|8Q3P|A|100	P0AG30	8Q3P	A	100		original	K	positive	3	outside	0	0	0	0	0	0
+Public ALE	P0AG30|102|8Q3P|A|102	P0AG30	8Q3P	A	102		original	R	positive	3	outside	0	0	0	0	0	0
+Public ALE	P0AG30|104|8Q3P|A|104	P0AG30	8Q3P	A	104		original	P	special	3	outside	0	0	0	0	0	0
+Public ALE	P0AG30|112|8Q3P|A|112	P0AG30	8Q3P	A	112		original	A	hydrophobic	3	outside	0	0	0	0	0	0
+Public ALE	P0AG30|126|8Q3P|A|126	P0AG30	8Q3P	A	126		original	N	polar	4	amino_acid	0	0	1	0	0	0
+Public ALE	P0AG30|127|8Q3P|A|127	P0AG30	8Q3P	A	127		original	A	hydrophobic	4	amino_acid	0	1	1	0	0	0
+Public ALE	P0AG30|15|8Q3P|A|15	P0AG30	8Q3P	A	15		original	I	hydrophobic	1	outside	0	0	0	0	0	0
+Public ALE	P0AG30|189|8Q3P|A|189	P0AG30	8Q3P	A	189		original	Q	polar	5	outside	0	0	0	0	0	0
+Public ALE	P0AG30|206|8Q3P|A|206	P0AG30	8Q3P	A	206		original	V	hydrophobic	5	outside	0	0	0	0	0	0
+Public ALE	P0AG30|209|8Q3P|A|209	P0AG30	8Q3P	A	209		original	I	hydrophobic	5	outside	0	0	0	0	0	0
+Public ALE	P0AG30|223|8Q3P|A|223	P0AG30	8Q3P	A	223		original	V	hydrophobic	6	outside	0	0	0	0	0	0
+Public ALE	P0AG30|229|8Q3P|A|229	P0AG30	8Q3P	A	229		original	A	hydrophobic	6	outside	0	0	0	0	0	0
+Public ALE	P0AG30|231|8Q3P|A|231	P0AG30	8Q3P	A	231		original	T	polar	6	outside	0	0	0	0	0	0
+Public ALE	P0AG30|238|8Q3P|A|238	P0AG30	8Q3P	A	238		original	R	positive	6	outside	0	0	0	0	0	0
+Public ALE	P0AG30|241|8Q3P|A|241	P0AG30	8Q3P	A	241		original	Q	polar	6	outside	0	0	0	0	0	0
+Public ALE	P0AG30|243|8Q3P|A|243	P0AG30	8Q3P	A	243		original	A	hydrophobic	6	outside	0	0	0	0	0	0
+Public ALE	P0AG30|244|8Q3P|A|244	P0AG30	8Q3P	A	244		original	E	negative	6	outside	0	0	0	0	0	0
+Public ALE	P0AG30|247|8Q3P|A|247	P0AG30	8Q3P	A	247		original	I	hydrophobic	6	outside	0	0	0	0	0	0
+Public ALE	P0AG30|277|8Q3P|A|277	P0AG30	8Q3P	A	277		original	V	hydrophobic	7	outside	0	0	0	0	0	0
+Public ALE	P0AG30|30|8Q3P|A|30	P0AG30	8Q3P	A	30		original	R	positive	1	outside	0	0	0	0	0	0
+Public ALE	P0AG30|349|8Q3P|A|349	P0AG30	8Q3P	A	349		original	I	hydrophobic	9	outside	0	0	0	0	0	0
+Public ALE	P0AG30|359|8Q3P|A|359	P0AG30	8Q3P	A	359		original	D	negative	9	outside	0	0	0	0	0	0
+Public ALE	P0AG30|386|8Q3P|A|386	P0AG30	8Q3P	A	386		original	I	hydrophobic	10	amino_acid	0	0	1	0	0	0
+Public ALE	P0AG30|43|8Q3P|A|43	P0AG30	8Q3P	A	43		original	A	hydrophobic	2	outside	0	0	0	0	0	0
+Public ALE	P0AG30|56|8Q3P|A|56	P0AG30	8Q3P	A	56		original	E	negative	2	outside	0	0	0	0	0	0
+Public ALE	P0AG30|74|8Q3P|A|74	P0AG30	8Q3P	A	74		original	A	hydrophobic	2	outside	0	0	0	0	0	0
+Public ALE	P0AG30|84|8Q3P|A|84	P0AG30	8Q3P	A	84		original	S	polar	3	outside	0	0	0	0	0	0
+Public ALE	P0AG51|53|5WDT|Z|52	P0AG51	5WDT	Z	52		original	F	aromatic	10	nucleotide	0	1	1	0	0	0
+Public ALE	P0AGD3|174|2NYB|A|173	P0AGD3	2NYB	A	173		original	Y	aromatic	10	outside	0	0	0	0	0	1
+Public ALE	P0CB39|322|5ZZU|B|322	P0CB39	5ZZU	B	322		repair	Y	aromatic	3	outside	0	0	0	0	0	0
+Public ALE	P10121|419|6CQP|A|419	P10121	6CQP	A	419		original	I	hydrophobic	8	outside	0	0	0	0	0	0
+Public ALE	P10443|402|4JOM|A|402	P10443	4JOM	A	402		original	F	aromatic	5	outside	0	0	0	0	0	0
+Public ALE	P10443|581|4JOM|A|581	P10443	4JOM	A	581		original	E	negative	7	outside	0	0	0	0	0	0
+Public ALE	P10903|345|4U4V|A|345	P10903	4U4V	A	345		original	G	special	8	outside	0	0	0	0	0	0
+Public ALE	P10903|78|4U4V|A|78	P10903	4U4V	A	78		original	T	polar	2	outside	0	0	0	0	0	0
+Public ALE	P12282|41|1JW9|B|41	P12282	1JW9	B	41		original	G	special	2	amino_acid	0	0	1	0	0	0
+Public ALE	P12282|49|1JW9|B|49	P12282	1JW9	B	49		original	Y	aromatic	2	amino_acid	0	1	1	0	0	0
+Public ALE	P12995|404|1DTY|A|404	P12995	1DTY	A	404		original	I	hydrophobic	10	outside	0	0	0	0	0	0
+Public ALE	P12995|74|1DTY|A|74	P12995	1DTY	A	74		original	A	hydrophobic	2	amino_acid	0	1	1	0	0	0
+Public ALE	P12996|258|1R30|B|258	P12996	1R30	B	258		original	Y	aromatic	9	outside	0	0	0	0	0	1
+Public ALE	P13036|158|1PO3|A|125	P13036	1PO3	A	125		original	N	polar	1	outside	0	0	0	0	0	0
+Public ALE	P14377|227|9JFJ|D|227	P14377	9JFJ	D	227		repair	R	positive	1	outside	0	0	0	0	0	0
+Public ALE	P15723|320|6OIW|A|320	P15723	6OIW	A	320		original	R	positive	7	outside	0	0	0	0	0	0
+Public ALE	P16384|164|3FOZ|A|164	P16384	3FOZ	A	164		original	D	negative	6	nucleotide	0	1	1	0	0	0
+Public ALE	P16431|397|7Z0S|E|397	P16431	7Z0S	E	397		original	S	polar	8	outside	0	0	0	0	0	0
+Public ALE	P16431|416|7Z0S|E|416	P16431	7Z0S	E	416		original	P	special	8	outside	0	0	0	0	0	0
+Public ALE	P16678|185|7Z15|I|185	P16678	7Z15	I	185		original	L	hydrophobic	8	amino_acid	0	1	1	0	0	0
+Public ALE	P16686|155|2FSU|A|155	P16686	2FSU	A	155		original	E	negative	8	outside	0	0	0	0	0	0
+Public ALE	P16688|150|4XB6|D|150	P16688	4XB6	D	150		original	Y	aromatic	6	outside	0	0	0	0	0	0
+Public ALE	P17117|81|7Z0W|B|81	P17117	7Z0W	B	81		original	A	hydrophobic	4	amino_acid	0	0	1	0	0	0
+Public ALE	P17169|332|7DNR|A|332	P17169	7DNR	A	332		original	R	positive	3	amino_acid	0	0	1	0	0	0
+Public ALE	P17169|384|7DNR|A|384	P17169	7DNR	A	384		original	R	positive	4	outside	0	0	0	0	0	0
+Public ALE	P17315|130|2HDF|A|130	P17315	2HDF	A	130		original	I	hydrophobic	2	outside	0	0	0	0	0	0
+Public ALE	P17315|271|2HDF|A|271	P17315	2HDF	A	271		original	R	positive	4	outside	0	0	0	0	0	0
+Public ALE	P17315|547|2HDF|A|547	P17315	2HDF	A	547		original	I	hydrophobic	9	outside	0	0	0	0	0	0
+Public ALE	P17952|125|2F00|B|125	P17952	2F00	B	125		original	A	hydrophobic	3	outside	0	0	0	0	0	0
+Public ALE	P17952|193|2F00|B|193	P17952	2F00	B	193		original	T	polar	4	outside	0	0	0	0	0	0
+Public ALE	P18843|29|1WXI|A|29	P18843	1WXI	A	29		original	F	aromatic	2	amino_acid	0	1	1	0	0	0
+Public ALE	P20083|262|1S16|A|1262	P20083	1S16	A	1262		original	L	hydrophobic	7	outside	0	0	0	0	0	0
+Public ALE	P21165|303|4QR8|A|303	P21165	4QR8	A	303		original	Q	polar	7	outside	0	0	0	0	0	0
+Public ALE	P21165|412|4QR8|A|412	P21165	4QR8	A	412		original	E	negative	10	outside	0	0	0	0	0	0
+Public ALE	P21165|55|4QR8|A|55	P21165	4QR8	A	55		original	Q	polar	2	amino_acid	0	1	1	0	0	0
+Public ALE	P21179|299|3P9Q|A|299	P21179	3P9Q	A	299		original	K	positive	4	outside	0	0	0	0	0	0
+Public ALE	P21179|529|3P9Q|A|529	P21179	3P9Q	A	529		original	F	aromatic	7	amino_acid	0	1	1	0	0	0
+Public ALE	P21189|652|3K59|A|652	P21189	3K59	A	652		original	L	hydrophobic	9	outside	0	0	0	0	0	0
+Public ALE	P21513|340|5F6C|A|340	P21513	5F6C	A	340		original	G	special	7	outside	0	0	0	0	0	0
+Public ALE	P21513|349|5F6C|A|349	P21513	5F6C	A	349		original	D	negative	7	amino_acid	0	0	1	0	0	0
+Public ALE	P21514|268|4LJ3|A|268	P21514	4LJ3	A	268		original	Y	aromatic	7	amino_acid	0	1	1	0	0	0
+Public ALE	P22259|410|2PY7|X|410	P22259	2PY7	X	410		original	G	special	8	outside	0	0	0	0	0	1
+Public ALE	P22939|211|1RQJ|A|232	P22939	1RQJ	A	232		original	Y	aromatic	8	outside	0	0	0	0	0	0
+Public ALE	P23522|124|1DXE|A|124	P23522	1DXE	A	124		original	S	polar	5	amino_acid	0	1	1	0	0	0
+Public ALE	P23522|169|1DXE|A|169	P23522	1DXE	A	169		original	G	special	7	outside	0	0	0	0	0	0
+Public ALE	P23836|62|2PL1|A|62	P23836	2PL1	A	62		original	L	hydrophobic	6	outside	0	0	0	0	0	0
+Public ALE	P24171|129|1Y79|1|128	P24171	1Y79	1	128		original	D	negative	2	outside	0	0	0	0	0	0
+Public ALE	P24171|76|1Y79|1|75	P24171	1Y79	1	75		original	F	aromatic	2	outside	0	0	0	0	0	0
+Public ALE	P24215|232|4EAC|C|232	P24215	4EAC	C	232		repair	V	hydrophobic	6	outside	0	0	0	0	0	0
+Public ALE	P25746|64|1QZ4|A|64	P25746	1QZ4	A	64		original	V	hydrophobic	4	outside	0	0	0	0	0	0
+Public ALE	P25746|84|1QZ4|A|84	P25746	1QZ4	A	84		original	E	negative	4	outside	0	0	0	0	0	0
+Public ALE	P25906|263|8TEZ|B|263	P25906	8TEZ	B	263		repair	E	negative	10	outside	0	0	0	0	0	0
+Public ALE	P25906|92|8TEZ|B|92	P25906	8TEZ	B	92		repair	D	negative	4	outside	0	0	0	0	0	0
+Public ALE	P26281|50|5ETL|D|49	P26281	5ETL	D	49		repair	D	negative	4	outside	0	0	0	0	0	0
+Public ALE	P27302|56|6TJ9|A|56	P27302	6TJ9	A	56		original	D	negative	1	outside	0	0	0	0	0	0
+Public ALE	P27828|108|1F6D|A|108	P27828	1F6D	A	108		original	Y	aromatic	3	amino_acid	0	1	1	0	0	0
+Public ALE	P27828|87|1F6D|A|87	P27828	1F6D	A	87		original	P	special	3	outside	0	0	0	0	0	0
+Public ALE	P28248|128|2J4H|A|128	P28248	2J4H	A	128		original	D	negative	8	amino_acid	0	1	1	0	0	0
+Public ALE	P28306|84|2R1F|A|84	P28306	2R1F	A	84		original	A	hydrophobic	1	amino_acid	0	1	1	0	0	0
+Public ALE	P28631|231|3GLG|E|231	P28631	3GLG	E	231		original	S	polar	7	amino_acid	0	1	1	0	0	0
+Public ALE	P28861|2|2XNJ|A|2	P28861	2XNJ	A	2		original	A	hydrophobic	1	outside	0	0	0	0	0	1
+Public ALE	P28861|6|2XNJ|A|6	P28861	2XNJ	A	6		original	T	polar	1	outside	0	0	0	0	0	0
+Public ALE	P29208|54|1R6W|A|54	P29208	1R6W	A	54		original	E	negative	2	outside	0	0	0	0	0	0
+Public ALE	P30014|121|3V9W|D|121	P30014	3V9W	D	121		repair	N	polar	6	nucleotide	0	1	1	1	0	0
+Public ALE	P30014|179|3V9W|D|179	P30014	3V9W	D	179		repair	Q	polar	9	outside	0	0	0	0	0	1
+Public ALE	P30014|180|3V9W|D|180	P30014	3V9W	D	180		repair	A	hydrophobic	9	nucleotide	0	0	1	0	0	1
+Public ALE	P30014|194|3V9W|D|194	P30014	3V9W	D	194		repair	F	aromatic	10	amino_acid	0	0	1	0	0	0
+Public ALE	P30014|27|3V9W|D|27	P30014	3V9W	D	27		repair	A	hydrophobic	2	nucleotide	0	0	1	0	0	0
+Public ALE	P30014|56|3V9W|D|56	P30014	3V9W	D	56		repair	T	polar	3	outside	0	0	0	0	0	0
+Public ALE	P30138|134|1ZUD|3|134	P30138	1ZUD	3	134		original	E	negative	6	outside	0	0	0	0	0	0
+Public ALE	P30138|142|1ZUD|3|142	P30138	1ZUD	3	142		original	L	hydrophobic	6	outside	0	0	0	0	0	0
+Public ALE	P30850|495|2ID0|A|495	P30850	2ID0	A	495		original	W	aromatic	8	outside	0	0	0	0	0	0
+Public ALE	P30850|8|2ID0|A|8	P30850	2ID0	A	8		original	L	hydrophobic	1	outside	0	0	0	0	0	0
+Public ALE	P31129|158|4H54|A|158	P31129	4H54	A	158		original	N	polar	5	outside	0	0	0	0	0	0
+Public ALE	P31224|725|4ZIV|B|725	P31224	4ZIV	B	725		original	P	special	7	amino_acid	0	1	1	0	0	0
+Public ALE	P31553|419|3HFX|A|419	P31553	3HFX	A	419		original	T	polar	9	outside	0	0	0	0	0	0
+Public ALE	P31658|204|1N57|A|204	P31658	1N57	A	204		original	Y	aromatic	8	outside	0	0	0	0	0	0
+Public ALE	P31828|806|6OFS|A|806	P31828	6OFS	A	806		original	V	hydrophobic	9	outside	0	0	0	0	0	0
+Public ALE	P32056|134|2GT4|A|135	P32056	2GT4	A	135		original	L	hydrophobic	9	outside	0	0	0	0	0	0
+Public ALE	P32099|282|3A7R|A|281	P32099	3A7R	A	281		original	F	aromatic	9	outside	0	0	0	0	0	0
+Public ALE	P32169|227|1GT7|A|227	P32169	1GT7	A	227		original	L	hydrophobic	9	amino_acid	0	1	1	0	0	0
+Public ALE	P32170|206|1DE6|A|214	P32170	1DE6	A	214		original	A	hydrophobic	5	amino_acid	0	0	1	0	0	0
+Public ALE	P32170|387|1DE6|A|395	P32170	1DE6	A	395		original	V	hydrophobic	10	outside	0	0	0	0	0	0
+Public ALE	P33221|263|1KJI|A|263	P33221	1KJI	A	263		original	L	hydrophobic	7	outside	0	0	0	0	0	0
+Public ALE	P33221|366|1KJI|A|366	P33221	1KJI	A	366		original	V	hydrophobic	10	amino_acid	0	0	1	0	0	0
+Public ALE	P33221|38|1KJI|A|38	P33221	1KJI	A	38		original	V	hydrophobic	1	amino_acid	0	0	1	0	0	0
+Public ALE	P33221|5|1KJI|A|5	P33221	1KJI	A	5		original	G	special	1	amino_acid	0	1	1	0	0	0
+Public ALE	P33222|47|7UK7|A|47	P33222	7UK7	A	47		original	E	negative	2	outside	0	0	0	0	0	0
+Public ALE	P33340|110|9N4H|A|90	P33340	9N4H	A	90		original	T	polar	6	outside	0	0	0	0	0	0
+Public ALE	P33368|215|6OZ7|A|215	P33368	6OZ7	A	215		original	H	positive	9	amino_acid	0	1	1	0	0	0
+Public ALE	P33371|60|4YCO|A|60	P33371	4YCO	A	60		original	P	special	2	outside	0	0	0	0	0	0
+Public ALE	P33590|431|7A0C|A|409	P33590	7A0C	A	409		original	S	polar	9	outside	0	0	0	0	0	0
+Public ALE	P33602|511|7NYV|G|511	P33602	7NYV	G	511		original	Q	polar	6	outside	0	0	0	0	0	0
+Public ALE	P33602|697|7NYV|G|697	P33602	7NYV	G	697		original	I	hydrophobic	8	amino_acid	0	0	1	0	0	0
+Public ALE	P33650|116|3HYT|A|116	P33650	3HYT	A	116		original	I	hydrophobic	5	outside	0	0	0	0	0	0
+Public ALE	P33913|478|7Z6F|E|478	P33913	7Z6F	E	478		original	D	negative	8	outside	0	0	0	0	0	0
+Public ALE	P33919|161|7R7J|B|161	P33919	7R7J	B	161		repair	I	hydrophobic	3	outside	0	0	0	0	0	0
+Public ALE	P33937|640|2NYA|A|604	P33937	2NYA	A	604		original	H	positive	8	outside	0	0	0	0	0	0
+Public ALE	P33937|797|2NYA|A|761	P33937	2NYA	A	761		original	A	hydrophobic	10	outside	0	0	0	0	0	0
+Public ALE	P35340|138|4O5Q|A|138	P35340	4O5Q	A	138		original	A	hydrophobic	3	outside	0	0	0	0	0	0
+Public ALE	P36683|291|1L5J|A|291	P36683	1L5J	A	291		original	A	hydrophobic	4	outside	0	0	0	0	0	0
+Public ALE	P36683|613|1L5J|A|613	P36683	1L5J	A	613		original	K	positive	8	outside	0	0	0	0	0	0
+Public ALE	P36767|74|2OWL|A|74	P36767	2OWL	A	74		original	I	hydrophobic	3	amino_acid	0	1	1	0	0	0
+Public ALE	P36999|134|1P91|A|134	P36999	1P91	A	134		original	F	aromatic	5	outside	0	0	0	0	0	0
+Public ALE	P37024|336|6HEG|A|336	P37024	6HEG	A	336		original	I	hydrophobic	5	outside	0	0	0	0	0	0
+Public ALE	P37024|701|6HEG|A|701	P37024	6HEG	A	701		original	S	polar	9	outside	0	0	0	0	0	0
+Public ALE	P37024|82|6HEG|A|82	P37024	6HEG	A	82		original	Y	aromatic	2	outside	0	0	0	0	0	0
+Public ALE	P37095|120|6OV8|A|120	P37095	6OV8	A	120		original	E	negative	3	amino_acid	0	0	1	0	0	0
+Public ALE	P37128|73|3O61|D|73	P37128	3O61	D	73		repair	N	polar	4	amino_acid	0	1	1	0	0	0
+Public ALE	P37146|211|3N3A|A|211	P37146	3N3A	A	211		original	S	polar	8	outside	0	0	0	0	0	0
+Public ALE	P37313|103|8Z1Y|D|103	P37313	8Z1Y	D	103		original	I	hydrophobic	3	amino_acid	0	1	1	0	0	0
+Public ALE	P37330|105|7YQN|A|105	P37330	7YQN	A	105		original	I	hydrophobic	2	outside	0	0	0	0	0	0
+Public ALE	P37330|262|7YQN|A|262	P37330	7YQN	A	262		original	E	negative	4	outside	0	0	0	0	0	0
+Public ALE	P37344|256|9Q90|2|256	P37344	9Q90	2	256		original	K	positive	10	amino_acid	0	1	1	0	0	0
+Public ALE	P37353|12|5C5H|B|12	P37353	5C5H	B	12		repair	R	positive	1	outside	0	0	0	0	0	0
+Public ALE	P37595|210|3C17|B|210	P37595	3C17	B	210		original	D	negative	7	amino_acid	0	0	1	0	0	0
+Public ALE	P37595|251|3C17|B|251	P37595	3C17	B	251		original	Y	aromatic	8	amino_acid	0	1	1	0	0	0
+Public ALE	P37610|121|1OS7|A|121	P37610	1OS7	A	121		original	S	polar	5	outside	0	0	0	0	0	0
+Public ALE	P37610|246|1OS7|A|246	P37610	1OS7	A	246		original	A	hydrophobic	9	outside	0	0	0	0	0	0
+Public ALE	P38051|117|3BZN|A|117	P38051	3BZN	A	117		original	C	sulfur	3	outside	0	0	0	0	0	0
+Public ALE	P38054|586|7KF6|A|586	P38054	7KF6	A	586		original	A	hydrophobic	6	outside	0	0	0	0	0	0
+Public ALE	P38054|647|7KF6|A|647	P38054	7KF6	A	647		original	E	negative	7	outside	0	0	0	0	0	0
+Public ALE	P38054|869|7KF6|A|869	P38054	7KF6	A	869		original	N	polar	9	outside	0	0	0	0	0	0
+Public ALE	P39172|151|2PS0|A|151	P39172	2PS0	A	151		original	A	hydrophobic	4	outside	0	0	0	0	0	0
+Public ALE	P39172|267|2PS0|A|267	P39172	2PS0	A	267		original	V	hydrophobic	9	outside	0	0	0	0	0	0
+Public ALE	P39265|236|1GUD|A|213	P39265	1GUD	A	213		original	A	hydrophobic	8	outside	0	0	0	0	0	0
+Public ALE	P39300|255|2WYM|A|255	P39300	2WYM	A	255		original	G	special	8	amino_acid	0	1	1	0	0	0
+Public ALE	P39300|295|2WYM|A|295	P39300	2WYM	A	295		original	I	hydrophobic	9	amino_acid	0	0	1	0	0	0
+Public ALE	P39315|189|2ZCU|A|189	P39315	2ZCU	A	189		original	G	special	7	outside	0	0	0	0	0	0
+Public ALE	P39346|249|6DKH|A|249	P39346	6DKH	A	249		original	V	hydrophobic	8	amino_acid	0	0	1	0	0	0
+Public ALE	P39346|33|6DKH|A|33	P39346	6DKH	A	33		original	Q	polar	2	outside	0	0	0	0	0	0
+Public ALE	P39346|81|6DKH|A|81	P39346	6DKH	A	81		original	E	negative	3	outside	0	0	0	0	0	0
+Public ALE	P39377|132|1ONW|B|132	P39377	1ONW	B	132		original	M	hydrophobic	4	outside	0	0	0	0	0	0
+Public ALE	P39451|69|4GKV|A|69	P39451	4GKV	A	69		original	P	special	3	amino_acid	0	0	1	0	0	0
+Public ALE	P39829|207|6U7L|A|207	P39829	6U7L	A	207		original	E	negative	5	outside	0	0	0	0	0	0
+Public ALE	P39829|471|6U7L|A|471	P39829	6U7L	A	471		original	N	polar	9	outside	0	0	0	0	0	0
+Public ALE	P39830|461|3FWZ|A|461	P39830	3FWZ	A	461		original	V	hydrophobic	4	outside	0	0	0	0	0	0
+Public ALE	P39830|487|3FWZ|A|487	P39830	3FWZ	A	487		original	L	hydrophobic	6	amino_acid	0	1	1	0	0	0
+Public ALE	P40711|18|4V95|AY|18	P40711	4V95	AY	18		original	T	polar	2	nucleotide	0	1	1	0	0	0
+Public ALE	P41409|24|3G5I|A|24	P41409	3G5I	A	24		original	A	hydrophobic	1	outside	0	0	0	0	0	0
+Public ALE	P42592|768|5CA3|B|745	P42592	5CA3	B	745		repair	S	polar	10	outside	0	0	0	0	0	0
+Public ALE	P42593|28|1PS9|A|27	P42593	1PS9	A	27		original	T	polar	1	outside	0	0	0	0	0	0
+Public ALE	P43329|402|8PO8|B|402	P43329	8PO8	B	402		original	R	positive	7	outside	0	0	0	0	0	0
+Public ALE	P45425|128|2AA4|A|128	P45425	2AA4	A	128		original	T	polar	5	outside	0	0	0	0	0	0
+Public ALE	P45523|244|1Q6U|A|219	P45523	1Q6U	A	219		original	E	negative	10	outside	0	0	0	0	0	0
+Public ALE	P45548|116|4LEF|A|116	P45548	4LEF	A	116		repair	T	polar	4	outside	0	0	0	0	0	0
+Public ALE	P45548|216|4LEF|A|216	P45548	4LEF	A	216		repair	Y	aromatic	8	outside	0	0	0	0	0	0
+Public ALE	P46849|302|3TW3|A|303	P46849	3TW3	A	303		original	V	hydrophobic	9	outside	0	0	0	0	0	0
+Public ALE	P46852|126|1TQ5|A|126	P46852	1TQ5	A	126		original	I	hydrophobic	6	outside	0	0	0	0	0	0
+Public ALE	P46852|199|1TQ5|A|199	P46852	1TQ5	A	199		original	A	hydrophobic	9	outside	0	0	0	0	0	0
+Public ALE	P46859|133|1KO5|A|133	P46859	1KO5	A	133		original	M	hydrophobic	8	outside	0	0	0	0	0	0
+Public ALE	P46883|468|1OAC|B|438	P46883	1OAC	B	438		original	Y	aromatic	7	amino_acid	0	1	1	0	0	0
+Public ALE	P55135|58|1UWV|A|58	P55135	1UWV	A	58		original	K	positive	2	outside	0	0	0	0	0	0
+Public ALE	P60240|394|8SPG|A|394	P60240	8SPG	A	394		original	E	negative	4	outside	0	0	0	0	0	0
+Public ALE	P60240|610|8SPG|A|610	P60240	8SPG	A	610		original	V	hydrophobic	6	outside	0	0	0	0	0	0
+Public ALE	P60240|615|8SPG|A|615	P60240	8SPG	A	615		original	K	positive	6	outside	0	0	0	0	0	0
+Public ALE	P60240|948|8SPG|A|948	P60240	8SPG	A	948		original	E	negative	10	outside	0	0	0	0	0	0
+Public ALE	P60422|231|8CGK|C|231	P60422	8CGK	C	231		original	P	special	9	nucleotide	0	1	1	0	0	0
+Public ALE	P60422|70|8CGK|C|70	P60422	8CGK	C	70		original	N	polar	3	nucleotide	0	0	1	0	0	0
+Public ALE	P60472|198|1UEH|B|198	P60472	1UEH	B	198		original	E	negative	9	amino_acid	0	1	1	0	0	0
+Public ALE	P60472|220|1UEH|B|220	P60472	1UEH	B	220		original	L	hydrophobic	10	outside	0	0	0	0	0	0
+Public ALE	P60723|117|3BBX|E|117	P60723	3BBX	E	117		original	R	positive	6	amino_acid	0	0	1	0	0	0
+Public ALE	P60752|150|7BCW|A|150	P60752	7BCW	A	150		original	G	special	3	outside	0	0	0	0	0	0
+Public ALE	P61175|37|5WE4|S|37	P61175	5WE4	S	37		original	T	polar	4	amino_acid	0	0	1	0	0	0
+Public ALE	P61889|151|7CGD|A|151	P61889	7CGD	A	151		original	I	hydrophobic	5	outside	0	0	0	0	0	0
+Public ALE	P62623|6|3UWM|B|6	P62623	3UWM	B	6		repair	A	hydrophobic	1	outside	0	0	0	0	0	0
+Public ALE	P63228|170|3L1U|A|190	P63228	3L1U	A	190		original	D	negative	10	outside	0	0	0	0	0	0
+Public ALE	P66948|408|6AIT|A|408	P66948	6AIT	A	408		original	D	negative	9	outside	0	0	0	0	0	0
+Public ALE	P69506|124|5FNP|A|124	P69506	5FNP	A	124		original	E	negative	6	outside	0	0	0	0	0	0
+Public ALE	P69874|289|8Y5I|A|289	P69874	8Y5I	A	289		original	K	positive	8	outside	0	0	0	0	0	0
+Public ALE	P69922|363|1FUI|A|363	P69922	1FUI	A	363		original	R	positive	7	amino_acid	0	1	1	1	0	0
+Public ALE	P69922|503|1FUI|A|503	P69922	1FUI	A	503		original	W	aromatic	9	amino_acid	0	0	1	0	0	0
+Public ALE	P75691|188|1UUF|A|188	P75691	1UUF	A	188		original	H	positive	6	outside	0	0	0	0	0	0
+Public ALE	P75691|214|1UUF|A|214	P75691	1UUF	A	214		original	A	hydrophobic	7	outside	0	0	0	0	0	0
+Public ALE	P75733|297|7VU0|A|265	P75733	7VU0	A	265		original	T	polar	7	outside	0	0	0	0	0	0
+Public ALE	P75797|136|1UQW|A|113	P75797	1UQW	A	113		original	E	negative	3	outside	0	0	0	0	0	0
+Public ALE	P75804|76|2G8S|A|56	P75804	2G8S	A	56		original	D	negative	2	outside	0	0	0	0	0	0
+Public ALE	P75825|521|7DE4|A|521	P75825	7DE4	A	521		original	T	polar	10	outside	0	0	0	0	0	0
+Public ALE	P75838|280|4Q85|B|280	P75838	4Q85	B	280		original	F	aromatic	5	outside	0	0	0	0	0	0
+Public ALE	P75838|46|4Q85|B|46	P75838	4Q85	B	46		original	V	hydrophobic	1	outside	0	0	0	0	0	0
+Public ALE	P75906|138|4F9D|A|138	P75906	4F9D	A	138		original	A	hydrophobic	2	outside	0	0	0	0	0	1
+Public ALE	P75906|409|4F9D|A|409	P75906	4F9D	A	409		original	D	negative	7	outside	0	0	0	0	0	0
+Public ALE	P75914|94|1PB0|A|94	P75914	1PB0	A	94		original	D	negative	4	outside	0	0	0	0	0	0
+Public ALE	P76004|81|1NR9|B|81	P76004	1NR9	B	81		original	L	hydrophobic	4	amino_acid	0	0	1	0	0	0
+Public ALE	P76042|238|8VQK|B|238	P76042	8VQK	B	238		repair	T	polar	6	outside	0	0	0	0	0	0
+Public ALE	P76129|390|9CLO|A|398	P76129	9CLO	A	398		original	L	hydrophobic	5	outside	0	0	0	0	0	0
+Public ALE	P76129|544|9CLO|A|552	P76129	9CLO	A	552		original	L	hydrophobic	7	outside	0	0	0	0	0	0
+Public ALE	P76216|109|1YNF|A|109	P76216	1YNF	A	109		original	A	hydrophobic	3	outside	0	0	0	0	0	0
+Public ALE	P76339|274|9EPN|A|274	P76339	9EPN	A	274		original	T	polar	4	amino_acid	0	1	1	0	0	0
+Public ALE	P76339|415|9EPN|A|415	P76339	9EPN	A	415		original	Q	polar	9	outside	0	0	0	0	0	0
+Public ALE	P76342|222|1XDY|C|178	P76342	1XDY	C	178		repair	V	hydrophobic	7	outside	0	0	0	0	0	0
+Public ALE	P76342|319|1XDY|C|275	P76342	1XDY	C	275		repair	A	hydrophobic	10	outside	0	0	0	0	0	0
+Public ALE	P76458|31|1K6D|B|31	P76458	1K6D	B	31		original	T	polar	2	outside	0	0	0	0	0	0
+Public ALE	P76502|145|1UJC|A|145	P76502	1UJC	A	145		original	T	polar	10	outside	0	0	0	0	0	0
+Public ALE	P76558|75|9M35|A|75	P76558	9M35	A	75		original	A	hydrophobic	2	outside	0	0	0	0	0	0
+Public ALE	P76578|1102|4ZIU|A|1102	P76578	4ZIU	A	1102		original	I	hydrophobic	2	outside	0	0	0	0	0	0
+Public ALE	P76578|1406|4ZIU|A|1406	P76578	4ZIU	A	1406		original	Q	polar	7	outside	0	0	0	0	0	0
+Public ALE	P76641|82|6OHB|A|82	P76641	6OHB	A	82		original	H	positive	2	outside	1	0	0	0	0	1
+Public ALE	P77202|59|2IY2|A|42	P77202	2IY2	A	42		original	Y	aromatic	6	amino_acid	0	1	1	0	0	0
+Public ALE	P77324|123|5G5G|B|123	P77324	5G5G	B	123		original	Y	aromatic	4	amino_acid	0	0	1	0	0	1
+Public ALE	P77324|142|5G5G|B|142	P77324	5G5G	B	142		original	E	negative	5	amino_acid	0	1	1	1	1	1
+Public ALE	P77348|30|3O9P|A|8	P77348	3O9P	A	8		original	V	hydrophobic	1	outside	0	0	0	0	0	0
+Public ALE	P77425|208|1Z2L|A|210	P77425	1Z2L	A	210		original	N	polar	6	outside	0	0	0	0	0	0
+Public ALE	P77489|200|5G5H|C|200	P77489	5G5H	C	200		original	D	negative	3	outside	0	0	0	0	0	0
+Public ALE	P77489|247|5G5H|C|247	P77489	5G5H	C	247		original	F	aromatic	4	outside	0	0	0	0	0	0
+Public ALE	P77489|574|5G5H|C|574	P77489	5G5H	C	574		original	F	aromatic	8	outside	0	0	0	0	0	0
+Public ALE	P77493|80|3IN1|A|80	P77493	3IN1	A	80		original	E	negative	3	outside	0	0	0	0	0	0
+Public ALE	P77541|111|1XG3|A|111	P77541	1XG3	A	111		original	G	special	4	outside	0	0	0	0	0	0
+Public ALE	P77544|129|3BBY|A|129	P77544	3BBY	A	129		original	A	hydrophobic	6	outside	0	0	0	0	0	0
+Public ALE	P77544|162|3BBY|A|162	P77544	3BBY	A	162		original	G	special	8	outside	0	0	0	0	0	0
+Public ALE	P77544|26|3BBY|A|26	P77544	3BBY	A	26		original	L	hydrophobic	2	outside	0	0	0	0	0	0
+Public ALE	P77581|265|4ADB|B|265	P77581	4ADB	B	265		original	A	hydrophobic	7	amino_acid	0	1	1	0	0	0
+Public ALE	P77581|344|4ADB|B|344	P77581	4ADB	B	344		original	N	polar	9	outside	0	0	0	0	0	0
+Public ALE	P77689|250|5AWG|B|250	P77689	5AWG	B	250		original	G	special	6	outside	0	0	0	0	0	0
+Public ALE	P77737|325|8Z21|D|325	P77737	8Z21	D	325		original	S	polar	10	outside	0	0	0	0	0	0
+Public ALE	P78067|244|3IPO|B|244	P78067	3IPO	B	244		original	L	hydrophobic	6	outside	0	0	0	0	0	0
+Public ALE	Q46896|192|5VVL|B|192	Q46896	5VVL	B	192		original	E	negative	7	amino_acid	0	1	1	0	0	0
+Public ALE	Q46896|4|5VVL|B|4	Q46896	5VVL	B	4		original	L	hydrophobic	1	amino_acid	0	1	1	1	0	0
+Public ALE	Q46938|135|1XRU|A|135	Q46938	1XRU	A	135		original	T	polar	5	amino_acid	0	1	1	0	0	0
+Public ALE	Q47155|301|5YUY|A|301	Q47155	5YUY	A	301		repair	E	negative	9	nucleotide	0	1	1	0	0	0
+Public ALE	Q47690|62|5DMM|A|62	Q47690	5DMM	A	62		original	G	special	3	outside	0	0	0	0	0	0

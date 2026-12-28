@@ -1,0 +1,17 @@
+{
+  "evidence": "User-supplied successful HPC terminal output; no direct HPC access by release builder",
+  "input_hashes_matched": 6,
+  "worksheet_rows_linked": 55987,
+  "primary_ALE_records": 3228,
+  "extended_ALE_records": 1208,
+  "held_ALE_records": 2956,
+  "tier_assignments_checked": 7392,
+  "primary_linked_ALE_records": 568,
+  "primary_ALE_sites": 553,
+  "LTEE_population_site_pairs": 1363,
+  "LTEE_sites": 1359,
+  "excluded_atlas_sites": 2501,
+  "rpob_retained_sites": 3,
+  "rpob_documented_substitutions": 5,
+  "scope": "Verified S5A/S5B row links, residue fields, source flags and populations, membership, metadata totals and atlas links; the additional alternate at RpoB position 966 was kept separate. Private row-level linkage was not copied or distributed."
+}

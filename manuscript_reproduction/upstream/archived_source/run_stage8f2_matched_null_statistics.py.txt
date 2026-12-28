@@ -1,0 +1,2512 @@
+#!/usr/bin/env python3
+from __future__ import annotations
+
+import argparse
+import hashlib
+import json
+import math
+import os
+import tarfile
+from collections import defaultdict
+from datetime import datetime, timezone
+from pathlib import Path
+from typing import Any, Iterable
+
+import matplotlib
+matplotlib.use("Agg")
+import matplotlib.pyplot as plt
+import numpy as np
+import pandas as pd
+from scipy.optimize import minimize
+from scipy.special import expit
+from scipy.stats import norm
+
+
+SEED = 20260730
+N_CONTROLS = 20
+N_MONTE_CARLO = 20000
+N_CLUSTER_BOOTSTRAPS = 2000
+
+AA3_TO_AA1 = {
+    "ALA": "A", "ARG": "R", "ASN": "N", "ASP": "D",
+    "CYS": "C", "GLN": "Q", "GLU": "E", "GLY": "G",
+    "HIS": "H", "ILE": "I", "LEU": "L", "LYS": "K",
+    "MET": "M", "PHE": "F", "PRO": "P", "SER": "S",
+    "THR": "T", "TRP": "W", "TYR": "Y", "VAL": "V",
+    "MSE": "M", "SEC": "U", "CSO": "C", "CME": "C",
+    "SEP": "S", "TPO": "T", "PTR": "Y", "MLY": "K",
+}
+
+AA_CLASS = {
+    "A": "hydrophobic", "V": "hydrophobic",
+    "I": "hydrophobic", "L": "hydrophobic",
+    "M": "hydrophobic",
+    "F": "aromatic", "W": "aromatic", "Y": "aromatic",
+    "S": "polar", "T": "polar", "N": "polar", "Q": "polar",
+    "C": "sulfur", "U": "sulfur",
+    "D": "negative", "E": "negative",
+    "K": "positive", "R": "positive", "H": "positive",
+    "G": "special", "P": "special",
+}
+
+PRIMARY_OUTCOMES = [
+    "interface_contact_5a",
+    "transition_metal_near_8a",
+    "metal_adjacent_interface_8a",
+    "metal_adjacent_interface_10a",
+    "direct_transition_contact_3a",
+]
+
+OUTCOME_LABELS = {
+    "interface_contact_5a": "Protein interface ≤5 Å",
+    "transition_metal_near_8a": "Transition/cofactor metal ≤8 Å",
+    "metal_adjacent_interface_8a": "Metal-adjacent interface ≤8 Å",
+    "metal_adjacent_interface_10a": "Metal-adjacent interface ≤10 Å",
+    "direct_transition_contact_3a": "Geometric metal contact ≤3 Å",
+}
+
+PRIMARY_SUBSETS = [
+    "all",
+    "ALE",
+    "LTEE",
+]
+
+SENSITIVITY_SUBSETS = [
+    "recurrent",
+    "direct_contact_excluded",
+    "annotated_assembly_only",
+    "pdb_qc_pass_only",
+]
+
+
+def utc_iso() -> str:
+    return datetime.now(timezone.utc).isoformat()
+
+
+def utc_stamp() -> str:
+    return datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%SZ")
+
+
+def json_default(value: Any):
+    if isinstance(value, np.generic):
+        return value.item()
+    if isinstance(value, Path):
+        return str(value)
+    if isinstance(value, float) and math.isnan(value):
+        return None
+    raise TypeError(type(value).__name__)
+
+
+def write_json(path: Path, payload: dict) -> None:
+    path.parent.mkdir(parents=True, exist_ok=True)
+    temporary = path.with_suffix(path.suffix + ".tmp")
+    with temporary.open("w", encoding="utf-8") as handle:
+        json.dump(
+            payload,
+            handle,
+            indent=2,
+            sort_keys=True,
+            default=json_default,
+            allow_nan=False,
+        )
+        handle.write("\n")
+    os.replace(temporary, path)
+
+
+def write_tsv(path: Path, frame: pd.DataFrame) -> None:
+    path.parent.mkdir(parents=True, exist_ok=True)
+    temporary = path.with_suffix(path.suffix + ".tmp")
+    frame.to_csv(temporary, sep="\t", index=False)
+    os.replace(temporary, path)
+
+
+def write_tsv_gz(path: Path, frame: pd.DataFrame) -> None:
+    path.parent.mkdir(parents=True, exist_ok=True)
+    temporary = path.with_suffix(path.suffix + ".tmp")
+    frame.to_csv(
+        temporary,
+        sep="\t",
+        index=False,
+        compression="gzip",
+    )
+    os.replace(temporary, path)
+
+
+def sha256_file(path: Path) -> str:
+    digest = hashlib.sha256()
+    with path.open("rb") as handle:
+        while True:
+            block = handle.read(1024 * 1024)
+            if not block:
+                break
+            digest.update(block)
+    return digest.hexdigest()
+
+
+def canonical_insertion(value: Any) -> str:
+    if pd.isna(value):
+        return ""
+    text = str(value).strip()
+    return "" if text in {"", "?", ".", "nan", "None"} else text
+
+
+def stable_hash(text: str) -> int:
+    return int(
+        hashlib.sha256(text.encode("utf-8")).hexdigest()[:16],
+        16,
+    )
+
+
+def bh_adjust(values: Iterable[float]) -> np.ndarray:
+    p = np.asarray(list(values), dtype=float)
+    result = np.full_like(p, np.nan)
+    finite = np.isfinite(p)
+    if not finite.any():
+        return result
+    observed = p[finite]
+    order = np.argsort(observed)
+    ranked = observed[order]
+    adjusted = ranked * len(ranked) / np.arange(1, len(ranked) + 1)
+    adjusted = np.minimum.accumulate(adjusted[::-1])[::-1]
+    adjusted = np.minimum(adjusted, 1.0)
+    restored = np.empty_like(adjusted)
+    restored[order] = adjusted
+    result[finite] = restored
+    return result
+
+
+def normalize_binary(frame: pd.DataFrame, column: str) -> pd.Series:
+    return (
+        pd.to_numeric(frame[column], errors="coerce")
+        .fillna(0)
+        .astype(int)
+        .clip(0, 1)
+    )
+
+
+def derive_structural_features(frame: pd.DataFrame) -> pd.DataFrame:
+    result = frame.copy()
+
+    for column in [
+        "interface_contact_5a",
+        "interface_near_8a",
+        "metal_adjacent_interface_8a",
+        "metal_adjacent_interface_10a",
+    ]:
+        result[column] = normalize_binary(result, column)
+
+    transition_distance = pd.to_numeric(
+        result[
+            "mutation_to_transition_cofactor_metal_distance_a"
+        ],
+        errors="coerce",
+    )
+    result["transition_metal_near_8a"] = (
+        transition_distance <= 8.0
+    ).fillna(False).astype(int)
+    result["transition_metal_near_10a"] = (
+        transition_distance <= 10.0
+    ).fillna(False).astype(int)
+    result["direct_transition_contact_3a"] = (
+        transition_distance <= 3.0
+    ).fillna(False).astype(int)
+
+    # Recalculate the interaction fields from the common residue-level
+    # geometry. Preserve the inherited values only as an audit column.
+    result["metal_adjacent_interface_8a_recalculated"] = (
+        result["interface_contact_5a"]
+        * result["transition_metal_near_8a"]
+    )
+    result["metal_adjacent_interface_10a_recalculated"] = (
+        result["interface_contact_5a"]
+        * result["transition_metal_near_10a"]
+    )
+    result["metal_adjacent_interface_8a_inherited"] = result[
+        "metal_adjacent_interface_8a"
+    ]
+    result["metal_adjacent_interface_10a_inherited"] = result[
+        "metal_adjacent_interface_10a"
+    ]
+    result["metal_adjacent_interface_8a"] = result[
+        "metal_adjacent_interface_8a_recalculated"
+    ]
+    result["metal_adjacent_interface_10a"] = result[
+        "metal_adjacent_interface_10a_recalculated"
+    ]
+
+    result["interface_only_8a"] = (
+        result["interface_contact_5a"].eq(1)
+        & result["transition_metal_near_8a"].eq(0)
+    ).astype(int)
+    result["metal_near_only_8a"] = (
+        result["interface_contact_5a"].eq(0)
+        & result["transition_metal_near_8a"].eq(1)
+    ).astype(int)
+    result["neither_interface_nor_metal_8a"] = (
+        result["interface_contact_5a"].eq(0)
+        & result["transition_metal_near_8a"].eq(0)
+    ).astype(int)
+
+    return result
+
+
+def prepare_residue_universe(
+    residue: pd.DataFrame,
+) -> tuple[pd.DataFrame, pd.DataFrame]:
+    frame = residue.copy()
+    frame["pdb_id"] = frame["pdb_id"].astype(str).str.upper()
+    frame["selected_chain_id"] = (
+        frame["selected_chain_id"].astype(str)
+    )
+    frame["pdb_residue_number"] = pd.to_numeric(
+        frame["pdb_residue_number"],
+        errors="coerce",
+    )
+    frame = frame[
+        frame["pdb_residue_number"].notna()
+    ].copy()
+    frame["pdb_residue_number"] = (
+        frame["pdb_residue_number"].astype(int)
+    )
+    frame["insertion_code"] = (
+        frame["insertion_code"].map(canonical_insertion)
+    )
+    frame["residue_name"] = (
+        frame["residue_name"].astype(str).str.upper()
+    )
+    frame["aa1"] = (
+        frame["residue_name"].map(AA3_TO_AA1).fillna("X")
+    )
+    frame["aa_class"] = (
+        frame["aa1"].map(AA_CLASS).fillna("other")
+    )
+    frame["canonical_residue_priority"] = (
+        frame["aa1"].ne("X").astype(int)
+    )
+
+    key = [
+        "pdb_id",
+        "selected_chain_id",
+        "pdb_residue_number",
+        "insertion_code",
+    ]
+    duplicates = frame[
+        frame.duplicated(key, keep=False)
+    ].copy()
+
+    frame = (
+        frame.sort_values(
+            key
+            + [
+                "canonical_residue_priority",
+                "residue_name",
+            ],
+            ascending=[True, True, True, True, False, True],
+        )
+        .drop_duplicates(key, keep="first")
+        .reset_index(drop=True)
+    )
+    frame["chain_id"] = (
+        frame["pdb_id"]
+        + "|"
+        + frame["selected_chain_id"]
+    )
+    frame["chain_position_percentile"] = (
+        frame.groupby("chain_id")[
+            "pdb_residue_number"
+        ]
+        .rank(method="average", pct=True)
+    )
+    frame["chain_position_decile"] = np.minimum(
+        np.ceil(
+            frame["chain_position_percentile"] * 10.0
+        ).astype(int),
+        10,
+    )
+    frame = derive_structural_features(frame)
+    return frame, duplicates
+
+
+def prepare_mutations(
+    mutation: pd.DataFrame,
+    residue: pd.DataFrame,
+    pdb_qc: pd.DataFrame,
+) -> tuple[pd.DataFrame, pd.DataFrame]:
+    frame = mutation.copy()
+    frame["pdb_id"] = frame["pdb_id"].astype(str).str.upper()
+    frame["selected_chain_id"] = (
+        frame["selected_chain_id"].astype(str)
+    )
+    frame["pdb_residue_number"] = pd.to_numeric(
+        frame["pdb_residue_number"],
+        errors="coerce",
+    )
+    frame["insertion_code"] = (
+        frame["insertion_code"].map(canonical_insertion)
+    )
+    frame["assembly_residue_mapped"] = normalize_binary(
+        frame,
+        "assembly_residue_mapped",
+    )
+    frame["direct_metal_ligand_corrected"] = normalize_binary(
+        frame,
+        "direct_metal_ligand_corrected",
+    )
+
+    excluded = frame[
+        frame["assembly_residue_mapped"].eq(0)
+        | frame["pdb_residue_number"].isna()
+    ].copy()
+
+    frame = frame[
+        frame["assembly_residue_mapped"].eq(1)
+        & frame["pdb_residue_number"].notna()
+    ].copy()
+    frame["pdb_residue_number"] = (
+        frame["pdb_residue_number"].astype(int)
+    )
+    frame["reference_amino_acid"] = (
+        frame["reference_amino_acid"]
+        .astype(str)
+        .str.upper()
+    )
+    frame["mutation_event_count"] = pd.to_numeric(
+        frame["mutation_event_count"],
+        errors="coerce",
+    ).fillna(1).astype(int)
+
+    residue_join = residue[
+        [
+            "pdb_id",
+            "selected_chain_id",
+            "pdb_residue_number",
+            "insertion_code",
+            "aa1",
+            "aa_class",
+            "chain_id",
+            "chain_position_decile",
+            "interface_contact_5a",
+            "interface_near_8a",
+            "transition_metal_near_8a",
+            "transition_metal_near_10a",
+            "metal_adjacent_interface_8a",
+            "metal_adjacent_interface_10a",
+            "direct_transition_contact_3a",
+            "interface_only_8a",
+            "metal_near_only_8a",
+            "neither_interface_nor_metal_8a",
+            "assembly_source",
+        ]
+    ].copy()
+
+    # Insertion codes are absent for nearly all mapped mutation rows.
+    # First attempt exact mapping, then recover by residue number only
+    # when that residue number is unique within the selected chain.
+    exact = frame.merge(
+        residue_join,
+        on=[
+            "pdb_id",
+            "selected_chain_id",
+            "pdb_residue_number",
+            "insertion_code",
+        ],
+        how="left",
+        suffixes=("", "_residue"),
+    )
+    missing = exact["chain_id"].isna()
+    if missing.any():
+        unique_number = (
+            residue_join.groupby(
+                [
+                    "pdb_id",
+                    "selected_chain_id",
+                    "pdb_residue_number",
+                ],
+                as_index=False,
+            )
+            .filter(lambda group: len(group) == 1)
+        )
+        recovery = frame.loc[missing, frame.columns].merge(
+            unique_number.drop(
+                columns=["insertion_code"]
+            ),
+            on=[
+                "pdb_id",
+                "selected_chain_id",
+                "pdb_residue_number",
+            ],
+            how="left",
+            suffixes=("", "_residue"),
+        )
+        recovery.index = exact.index[missing]
+        for column in recovery.columns:
+            if column in exact.columns:
+                exact.loc[missing, column] = recovery[column]
+
+    frame = exact
+    frame["mutation_id"] = frame[
+        "stage8f1_site_id"
+    ].astype(str)
+    frame["case_aa1"] = frame[
+        "reference_amino_acid"
+    ].where(
+        frame["reference_amino_acid"].isin(AA_CLASS),
+        frame["aa1"],
+    )
+    frame["case_aa_class"] = (
+        frame["case_aa1"].map(AA_CLASS).fillna("other")
+    )
+    frame["cohorts"] = frame["cohorts"].astype(str)
+    frame["uniprot_accession"] = (
+        frame["uniprot_accession"].astype(str)
+    )
+
+    qc_status = (
+        pdb_qc[
+            ["pdb_id", "status"]
+        ]
+        .drop_duplicates("pdb_id")
+        .rename(columns={"status": "pdb_qc_status"})
+    )
+    qc_status["pdb_id"] = (
+        qc_status["pdb_id"].astype(str).str.upper()
+    )
+    frame = frame.merge(
+        qc_status,
+        on="pdb_id",
+        how="left",
+    )
+    frame["pdb_qc_status"] = (
+        frame["pdb_qc_status"].fillna("unknown")
+    )
+
+    missing_residue = frame["chain_id"].isna()
+    if missing_residue.any():
+        excluded = pd.concat(
+            [
+                excluded,
+                frame.loc[missing_residue].assign(
+                    exclusion_reason=(
+                        "mapped_flag_but_not_recovered_in_null_universe"
+                    )
+                ),
+            ],
+            ignore_index=True,
+            sort=False,
+        )
+        frame = frame.loc[~missing_residue].copy()
+
+    frame = derive_structural_features(frame)
+    return frame, excluded
+
+
+def mark_mutated_residues(
+    residue: pd.DataFrame,
+    mutations: pd.DataFrame,
+) -> pd.DataFrame:
+    frame = residue.copy()
+    mutation_keys = set(
+        mutations[
+            [
+                "pdb_id",
+                "selected_chain_id",
+                "pdb_residue_number",
+                "insertion_code",
+            ]
+        ].itertuples(index=False, name=None)
+    )
+    frame["is_adaptive_mutation"] = [
+        int(key in mutation_keys)
+        for key in frame[
+            [
+                "pdb_id",
+                "selected_chain_id",
+                "pdb_residue_number",
+                "insertion_code",
+            ]
+        ].itertuples(index=False, name=None)
+    ]
+    return frame
+
+
+def deterministic_controls(
+    pool: pd.DataFrame,
+    mutation_id: str,
+    n: int,
+) -> pd.DataFrame:
+    if pool.empty:
+        return pool
+    keys = (
+        pool["pdb_id"].astype(str)
+        + "|"
+        + pool["selected_chain_id"].astype(str)
+        + "|"
+        + pool["pdb_residue_number"].astype(str)
+        + "|"
+        + pool["insertion_code"].astype(str)
+    )
+    scores = keys.map(
+        lambda value: stable_hash(
+            f"{SEED}|{mutation_id}|{value}"
+        )
+    )
+    selected_index = scores.nsmallest(
+        min(n, len(pool))
+    ).index
+    return pool.loc[selected_index].copy()
+
+
+def choose_match_pool(
+    chain_pool: pd.DataFrame,
+    case_aa: str,
+    case_class: str,
+    decile: int,
+    target: int,
+) -> tuple[int, str, pd.DataFrame]:
+    low = max(1, decile - 1)
+    high = min(10, decile + 1)
+
+    candidates = [
+        (
+            1,
+            "exact_amino_acid_same_decile",
+            chain_pool[
+                chain_pool["aa1"].eq(case_aa)
+                & chain_pool[
+                    "chain_position_decile"
+                ].eq(decile)
+            ],
+        ),
+        (
+            2,
+            "exact_amino_acid_adjacent_decile",
+            chain_pool[
+                chain_pool["aa1"].eq(case_aa)
+                & chain_pool[
+                    "chain_position_decile"
+                ].between(low, high)
+            ],
+        ),
+        (
+            3,
+            "exact_amino_acid_any_position",
+            chain_pool[
+                chain_pool["aa1"].eq(case_aa)
+            ],
+        ),
+        (
+            4,
+            "amino_acid_class_adjacent_decile",
+            chain_pool[
+                chain_pool["aa_class"].eq(case_class)
+                & chain_pool[
+                    "chain_position_decile"
+                ].between(low, high)
+            ],
+        ),
+        (
+            5,
+            "amino_acid_class_any_position",
+            chain_pool[
+                chain_pool["aa_class"].eq(case_class)
+            ],
+        ),
+        (
+            6,
+            "any_amino_acid_adjacent_decile",
+            chain_pool[
+                chain_pool[
+                    "chain_position_decile"
+                ].between(low, high)
+            ],
+        ),
+        (
+            7,
+            "any_nonmutated_residue_same_chain",
+            chain_pool,
+        ),
+    ]
+
+    for tier, label, candidate in candidates:
+        if len(candidate) >= target:
+            return tier, label, candidate
+
+    tier, label, candidate = max(
+        candidates,
+        key=lambda item: len(item[2]),
+    )
+    return tier, label, candidate
+
+
+def build_matched_controls(
+    mutations: pd.DataFrame,
+    residue: pd.DataFrame,
+) -> tuple[pd.DataFrame, pd.DataFrame]:
+    nonmutated = residue[
+        residue["is_adaptive_mutation"].eq(0)
+    ].copy()
+    chain_groups = {
+        key: group.copy()
+        for key, group in nonmutated.groupby(
+            "chain_id",
+            sort=False,
+        )
+    }
+
+    controls = []
+    match_rows = []
+
+    control_columns = [
+        "pdb_id",
+        "selected_chain_id",
+        "pdb_residue_number",
+        "insertion_code",
+        "residue_name",
+        "aa1",
+        "aa_class",
+        "chain_id",
+        "chain_position_decile",
+        "assembly_source",
+        "interface_contact_5a",
+        "interface_near_8a",
+        "transition_metal_near_8a",
+        "transition_metal_near_10a",
+        "metal_adjacent_interface_8a",
+        "metal_adjacent_interface_10a",
+        "direct_transition_contact_3a",
+        "interface_only_8a",
+        "metal_near_only_8a",
+        "neither_interface_nor_metal_8a",
+    ]
+
+    for row in mutations.itertuples(index=False):
+        chain_pool = chain_groups.get(
+            row.chain_id,
+            pd.DataFrame(columns=residue.columns),
+        )
+        tier, label, candidate = choose_match_pool(
+            chain_pool=chain_pool,
+            case_aa=str(row.case_aa1),
+            case_class=str(row.case_aa_class),
+            decile=int(row.chain_position_decile),
+            target=N_CONTROLS,
+        )
+        selected = deterministic_controls(
+            candidate,
+            mutation_id=str(row.mutation_id),
+            n=N_CONTROLS,
+        )
+        if not selected.empty:
+            selected = selected[
+                control_columns
+            ].copy()
+            selected["stratum_id"] = row.mutation_id
+            selected["case_uniprot_accession"] = (
+                row.uniprot_accession
+            )
+            selected["case_cohorts"] = row.cohorts
+            selected["case_mutation_event_count"] = (
+                row.mutation_event_count
+            )
+            selected["match_tier"] = tier
+            selected["match_label"] = label
+            selected["control_rank"] = np.arange(
+                1,
+                len(selected) + 1,
+            )
+            controls.append(selected)
+
+        match_rows.append({
+            "stratum_id": row.mutation_id,
+            "uniprot_accession": row.uniprot_accession,
+            "pdb_id": row.pdb_id,
+            "selected_chain_id": row.selected_chain_id,
+            "case_aa1": row.case_aa1,
+            "case_aa_class": row.case_aa_class,
+            "case_position_decile": int(
+                row.chain_position_decile
+            ),
+            "match_tier": tier,
+            "match_label": label,
+            "candidate_pool_size": int(len(candidate)),
+            "selected_control_count": int(len(selected)),
+        })
+
+    control_frame = (
+        pd.concat(controls, ignore_index=True)
+        if controls else pd.DataFrame()
+    )
+    match_frame = pd.DataFrame(match_rows)
+    return control_frame, match_frame
+
+
+def subset_case_ids(
+    cases: pd.DataFrame,
+    subset: str,
+) -> set[str]:
+    if subset == "all":
+        selected = cases
+    elif subset == "ALE":
+        selected = cases[
+            cases["cohorts"].eq("ALE")
+        ]
+    elif subset == "LTEE":
+        selected = cases[
+            cases["cohorts"].eq("LTEE")
+        ]
+    elif subset == "recurrent":
+        selected = cases[
+            cases["mutation_event_count"].ge(2)
+        ]
+    elif subset == "direct_contact_excluded":
+        selected = cases[
+            cases["direct_transition_contact_3a"].eq(0)
+            & cases[
+                "direct_metal_ligand_corrected"
+            ].eq(0)
+        ]
+    elif subset == "annotated_assembly_only":
+        selected = cases[
+            cases["assembly_source"]
+            .astype(str)
+            .str.startswith(
+                (
+                    "preferred_annotated_assembly",
+                    "annotated_assembly_selected",
+                )
+            )
+        ]
+    elif subset == "pdb_qc_pass_only":
+        selected = cases[
+            cases["pdb_qc_status"].eq("pass")
+        ]
+    else:
+        raise ValueError(subset)
+    return set(selected["mutation_id"].astype(str))
+
+
+def monte_carlo_matched_count(
+    probabilities: np.ndarray,
+    observed: int,
+    rng: np.random.Generator,
+    n_draws: int,
+) -> tuple[float, float, float, float]:
+    if probabilities.size == 0:
+        return math.nan, math.nan, math.nan, math.nan
+
+    simulations = np.zeros(n_draws, dtype=np.int32)
+    chunk = 250
+    for start in range(0, n_draws, chunk):
+        stop = min(start + chunk, n_draws)
+        draws = (
+            rng.random(
+                (stop - start, probabilities.size)
+            )
+            < probabilities[None, :]
+        )
+        simulations[start:stop] = draws.sum(axis=1)
+
+    null_mean = float(simulations.mean())
+    low, high = np.quantile(
+        simulations,
+        [0.025, 0.975],
+    )
+    deviation = abs(observed - null_mean)
+    p_value = (
+        1
+        + int(
+            (
+                np.abs(simulations - null_mean)
+                >= deviation
+            ).sum()
+        )
+    ) / (n_draws + 1)
+    return (
+        null_mean,
+        float(low),
+        float(high),
+        float(p_value),
+    )
+
+
+def cluster_bootstrap_enrichment(
+    case_values: np.ndarray,
+    expected_probabilities: np.ndarray,
+    clusters: np.ndarray,
+    rng: np.random.Generator,
+    n_bootstraps: int,
+) -> tuple[float, float]:
+    unique_clusters = np.unique(clusters)
+    if len(unique_clusters) < 2:
+        return math.nan, math.nan
+
+    cluster_rows = []
+    for cluster in unique_clusters:
+        mask = clusters == cluster
+        cluster_rows.append(
+            (
+                int(mask.sum()),
+                float(case_values[mask].sum()),
+                float(
+                    expected_probabilities[mask].sum()
+                ),
+            )
+        )
+    cluster_rows = np.asarray(cluster_rows, dtype=float)
+
+    estimates = []
+    for _ in range(n_bootstraps):
+        chosen = rng.integers(
+            0,
+            len(cluster_rows),
+            size=len(cluster_rows),
+        )
+        sampled = cluster_rows[chosen]
+        n = sampled[:, 0].sum()
+        observed = sampled[:, 1].sum()
+        expected = sampled[:, 2].sum()
+        if n <= 0:
+            continue
+        observed_prop = observed / n
+        expected_prop = expected / n
+        if expected_prop <= 0:
+            continue
+        estimates.append(observed_prop / expected_prop)
+
+    if not estimates:
+        return math.nan, math.nan
+    return tuple(
+        float(value)
+        for value in np.quantile(
+            np.asarray(estimates),
+            [0.025, 0.975],
+        )
+    )
+
+
+def matched_enrichment_results(
+    cases: pd.DataFrame,
+    controls: pd.DataFrame,
+) -> pd.DataFrame:
+    control_probabilities = (
+        controls.groupby("stratum_id")[
+            PRIMARY_OUTCOMES
+        ].mean()
+    )
+    case_indexed = cases.set_index("mutation_id")
+
+    rows = []
+    for subset in PRIMARY_SUBSETS + SENSITIVITY_SUBSETS:
+        case_ids = subset_case_ids(cases, subset)
+        shared_ids = sorted(
+            case_ids
+            & set(control_probabilities.index.astype(str))
+            & set(case_indexed.index.astype(str))
+        )
+        if not shared_ids:
+            continue
+
+        subset_cases = case_indexed.loc[shared_ids]
+        subset_prob = control_probabilities.loc[shared_ids]
+
+        for outcome in PRIMARY_OUTCOMES:
+            case_values = (
+                subset_cases[outcome]
+                .astype(int)
+                .to_numpy()
+            )
+            probabilities = (
+                subset_prob[outcome]
+                .astype(float)
+                .to_numpy()
+            )
+
+            # Direct-contact-excluded analysis removes geometric
+            # direct-contact controls before estimating the null.
+            if subset == "direct_contact_excluded":
+                eligible_controls = controls[
+                    controls["stratum_id"].isin(shared_ids)
+                    & controls[
+                        "direct_transition_contact_3a"
+                    ].eq(0)
+                ]
+                replacement = (
+                    eligible_controls.groupby("stratum_id")[
+                        outcome
+                    ].mean()
+                )
+                valid = [
+                    case_id
+                    for case_id in shared_ids
+                    if case_id in replacement.index
+                ]
+                subset_cases = case_indexed.loc[valid]
+                case_values = (
+                    subset_cases[outcome]
+                    .astype(int)
+                    .to_numpy()
+                )
+                probabilities = (
+                    replacement.loc[valid]
+                    .astype(float)
+                    .to_numpy()
+                )
+                shared_for_clusters = valid
+            else:
+                shared_for_clusters = shared_ids
+
+            n = len(case_values)
+            observed_count = int(case_values.sum())
+            observed_proportion = (
+                observed_count / n if n else math.nan
+            )
+            expected_count = float(
+                probabilities.sum()
+            )
+            expected_proportion = float(
+                probabilities.mean()
+            )
+            enrichment_ratio = (
+                observed_proportion / expected_proportion
+                if expected_proportion > 0
+                else math.nan
+            )
+            matched_odds_ratio = (
+                (
+                    (observed_count + 0.5)
+                    / (n - observed_count + 0.5)
+                )
+                /
+                (
+                    (expected_count + 0.5)
+                    / (n - expected_count + 0.5)
+                )
+            )
+
+            rng = np.random.default_rng(
+                SEED
+                + stable_hash(
+                    f"{subset}|{outcome}"
+                ) % 1000000
+            )
+            (
+                null_mean,
+                null_low,
+                null_high,
+                p_value,
+            ) = monte_carlo_matched_count(
+                probabilities,
+                observed=observed_count,
+                rng=rng,
+                n_draws=N_MONTE_CARLO,
+            )
+
+            clusters = (
+                case_indexed.loc[
+                    shared_for_clusters,
+                    "uniprot_accession",
+                ]
+                .astype(str)
+                .to_numpy()
+            )
+            bootstrap_low, bootstrap_high = (
+                cluster_bootstrap_enrichment(
+                    case_values=case_values,
+                    expected_probabilities=probabilities,
+                    clusters=clusters,
+                    rng=rng,
+                    n_bootstraps=N_CLUSTER_BOOTSTRAPS,
+                )
+            )
+
+            rows.append({
+                "analysis_family": (
+                    "primary"
+                    if subset in PRIMARY_SUBSETS
+                    else "sensitivity"
+                ),
+                "subset": subset,
+                "outcome": outcome,
+                "outcome_label": OUTCOME_LABELS[outcome],
+                "mutation_strata": n,
+                "observed_count": observed_count,
+                "observed_proportion": observed_proportion,
+                "matched_expected_count": expected_count,
+                "matched_expected_proportion": expected_proportion,
+                "enrichment_ratio": enrichment_ratio,
+                "enrichment_cluster_bootstrap_ci_low": (
+                    bootstrap_low
+                ),
+                "enrichment_cluster_bootstrap_ci_high": (
+                    bootstrap_high
+                ),
+                "matched_odds_ratio": matched_odds_ratio,
+                "monte_carlo_null_mean_count": null_mean,
+                "monte_carlo_null_count_ci_low": null_low,
+                "monte_carlo_null_count_ci_high": null_high,
+                "monte_carlo_two_sided_p": p_value,
+                "monte_carlo_draws": N_MONTE_CARLO,
+                "controls_per_stratum_target": N_CONTROLS,
+            })
+
+    result = pd.DataFrame(rows)
+    if result.empty:
+        return result
+
+    result["bh_q_within_subset"] = np.nan
+    for subset, index in result.groupby("subset").groups.items():
+        result.loc[index, "bh_q_within_subset"] = bh_adjust(
+            result.loc[
+                index,
+                "monte_carlo_two_sided_p",
+            ]
+        )
+
+    primary = result["analysis_family"].eq("primary")
+    result.loc[primary, "bh_q_primary_family"] = bh_adjust(
+        result.loc[
+            primary,
+            "monte_carlo_two_sided_p",
+        ]
+    )
+    return result
+
+
+def chain_stratified_permutation(
+    cases: pd.DataFrame,
+    residue: pd.DataFrame,
+) -> pd.DataFrame:
+    rows = []
+
+    for subset in PRIMARY_SUBSETS:
+        case_ids = subset_case_ids(cases, subset)
+        selected_cases = cases[
+            cases["mutation_id"].isin(case_ids)
+        ].copy()
+        if selected_cases.empty:
+            continue
+
+        for outcome in PRIMARY_OUTCOMES:
+            chain_records = []
+            for chain_id, chain_cases in selected_cases.groupby(
+                "chain_id",
+                sort=False,
+            ):
+                universe = residue[
+                    residue["chain_id"].eq(chain_id)
+                ]
+                if universe.empty:
+                    continue
+                n = len(chain_cases)
+                N = len(universe)
+                K = int(universe[outcome].sum())
+                observed = int(chain_cases[outcome].sum())
+                if n > N:
+                    continue
+                chain_records.append(
+                    (N, K, n, observed)
+                )
+
+            if not chain_records:
+                continue
+
+            observed_total = int(
+                sum(record[3] for record in chain_records)
+            )
+            expected_total = float(
+                sum(
+                    record[2] * record[1] / record[0]
+                    for record in chain_records
+                )
+            )
+            rng = np.random.default_rng(
+                SEED
+                + stable_hash(
+                    f"chain|{subset}|{outcome}"
+                ) % 1000000
+            )
+            simulations = np.zeros(
+                N_MONTE_CARLO,
+                dtype=np.int32,
+            )
+            for N, K, n, _ in chain_records:
+                simulations += rng.hypergeometric(
+                    ngood=K,
+                    nbad=N - K,
+                    nsample=n,
+                    size=N_MONTE_CARLO,
+                )
+            null_mean = float(simulations.mean())
+            low, high = np.quantile(
+                simulations,
+                [0.025, 0.975],
+            )
+            deviation = abs(observed_total - null_mean)
+            p_value = (
+                1
+                + int(
+                    (
+                        np.abs(simulations - null_mean)
+                        >= deviation
+                    ).sum()
+                )
+            ) / (N_MONTE_CARLO + 1)
+
+            n_cases = len(selected_cases)
+            obs_prop = observed_total / n_cases
+            exp_prop = expected_total / n_cases
+            rows.append({
+                "subset": subset,
+                "outcome": outcome,
+                "outcome_label": OUTCOME_LABELS[outcome],
+                "mutation_sites": n_cases,
+                "chain_strata": len(chain_records),
+                "observed_count": observed_total,
+                "observed_proportion": obs_prop,
+                "expected_count": expected_total,
+                "expected_proportion": exp_prop,
+                "enrichment_ratio": (
+                    obs_prop / exp_prop
+                    if exp_prop > 0 else math.nan
+                ),
+                "null_mean_count": null_mean,
+                "null_count_ci_low": float(low),
+                "null_count_ci_high": float(high),
+                "two_sided_p": p_value,
+                "monte_carlo_draws": N_MONTE_CARLO,
+            })
+
+    result = pd.DataFrame(rows)
+    if not result.empty:
+        result["bh_q_primary_family"] = bh_adjust(
+            result["two_sided_p"]
+        )
+    return result
+
+
+def conditional_context_tests(
+    cases: pd.DataFrame,
+    residue: pd.DataFrame,
+) -> pd.DataFrame:
+    tests = [
+        (
+            "metal_8a_given_interface",
+            "interface_contact_5a",
+            "transition_metal_near_8a",
+        ),
+        (
+            "metal_10a_given_interface",
+            "interface_contact_5a",
+            "transition_metal_near_10a",
+        ),
+        (
+            "interface_given_metal_8a",
+            "transition_metal_near_8a",
+            "interface_contact_5a",
+        ),
+        (
+            "interface_given_metal_10a",
+            "transition_metal_near_10a",
+            "interface_contact_5a",
+        ),
+    ]
+    rows = []
+
+    for subset in PRIMARY_SUBSETS:
+        ids = subset_case_ids(cases, subset)
+        subset_cases = cases[
+            cases["mutation_id"].isin(ids)
+        ]
+        for test_name, conditioning, outcome in tests:
+            conditioned_cases = subset_cases[
+                subset_cases[conditioning].eq(1)
+            ]
+            chain_records = []
+            for chain_id, chain_cases in conditioned_cases.groupby(
+                "chain_id",
+                sort=False,
+            ):
+                universe = residue[
+                    residue["chain_id"].eq(chain_id)
+                    & residue[conditioning].eq(1)
+                ]
+                if universe.empty:
+                    continue
+                n = len(chain_cases)
+                N = len(universe)
+                K = int(universe[outcome].sum())
+                observed = int(chain_cases[outcome].sum())
+                if n <= N:
+                    chain_records.append(
+                        (N, K, n, observed)
+                    )
+            if not chain_records:
+                continue
+
+            observed_total = int(
+                sum(record[3] for record in chain_records)
+            )
+            expected_total = float(
+                sum(
+                    record[2] * record[1] / record[0]
+                    for record in chain_records
+                )
+            )
+            rng = np.random.default_rng(
+                SEED
+                + stable_hash(
+                    f"conditional|{subset}|{test_name}"
+                ) % 1000000
+            )
+            simulations = np.zeros(
+                N_MONTE_CARLO,
+                dtype=np.int32,
+            )
+            for N, K, n, _ in chain_records:
+                simulations += rng.hypergeometric(
+                    ngood=K,
+                    nbad=N - K,
+                    nsample=n,
+                    size=N_MONTE_CARLO,
+                )
+            null_mean = float(simulations.mean())
+            deviation = abs(observed_total - null_mean)
+            p_value = (
+                1
+                + int(
+                    (
+                        np.abs(simulations - null_mean)
+                        >= deviation
+                    ).sum()
+                )
+            ) / (N_MONTE_CARLO + 1)
+
+            n_cases = int(
+                sum(record[2] for record in chain_records)
+            )
+            obs_prop = observed_total / n_cases
+            exp_prop = expected_total / n_cases
+            rows.append({
+                "subset": subset,
+                "test": test_name,
+                "conditioning_feature": conditioning,
+                "outcome_feature": outcome,
+                "conditioned_mutation_sites": n_cases,
+                "chain_strata": len(chain_records),
+                "observed_count": observed_total,
+                "observed_proportion": obs_prop,
+                "expected_count": expected_total,
+                "expected_proportion": exp_prop,
+                "enrichment_ratio": (
+                    obs_prop / exp_prop
+                    if exp_prop > 0 else math.nan
+                ),
+                "two_sided_p": p_value,
+                "monte_carlo_draws": N_MONTE_CARLO,
+            })
+
+    result = pd.DataFrame(rows)
+    if not result.empty:
+        result["bh_q"] = bh_adjust(
+            result["two_sided_p"]
+        )
+    return result
+
+
+def conditional_logit_fit(
+    strata: list[dict[str, Any]],
+    predictor_names: list[str],
+) -> tuple[pd.DataFrame, dict[str, Any]]:
+    p = len(predictor_names)
+    if not strata:
+        return pd.DataFrame(), {
+            "converged": False,
+            "message": "No strata",
+        }
+
+    def objective(beta: np.ndarray):
+        log_likelihood = 0.0
+        gradient = np.zeros(p, dtype=float)
+        for stratum in strata:
+            X = stratum["X"]
+            scores = X @ beta
+            maximum = float(scores.max())
+            weights = np.exp(scores - maximum)
+            denominator = float(weights.sum())
+            probabilities = weights / denominator
+            log_likelihood += (
+                float(scores[0])
+                - maximum
+                - math.log(denominator)
+            )
+            gradient += X[0] - probabilities @ X
+        return -log_likelihood, -gradient
+
+    fit = minimize(
+        fun=lambda beta: objective(beta)[0],
+        x0=np.zeros(p, dtype=float),
+        jac=lambda beta: objective(beta)[1],
+        method="BFGS",
+        options={
+            "gtol": 1e-7,
+            "maxiter": 500,
+        },
+    )
+    beta = np.asarray(fit.x, dtype=float)
+
+    information = np.zeros((p, p), dtype=float)
+    cluster_scores: dict[str, np.ndarray] = defaultdict(
+        lambda: np.zeros(p, dtype=float)
+    )
+    log_likelihood = 0.0
+
+    for stratum in strata:
+        X = stratum["X"]
+        scores = X @ beta
+        maximum = float(scores.max())
+        weights = np.exp(scores - maximum)
+        probabilities = weights / weights.sum()
+        mean = probabilities @ X
+        centered = X - mean
+        information += (
+            centered.T
+            @ (centered * probabilities[:, None])
+        )
+        score = X[0] - mean
+        cluster_scores[stratum["cluster"]] += score
+        log_likelihood += (
+            float(scores[0])
+            - maximum
+            - math.log(float(weights.sum()))
+        )
+
+    try:
+        bread = np.linalg.inv(information)
+    except np.linalg.LinAlgError:
+        bread = np.linalg.pinv(information)
+
+    meat = np.zeros((p, p), dtype=float)
+    for score in cluster_scores.values():
+        meat += np.outer(score, score)
+
+    cluster_count = len(cluster_scores)
+    stratum_count = len(strata)
+    correction = (
+        cluster_count / (cluster_count - 1)
+        * (stratum_count - 1)
+        / max(stratum_count - p, 1)
+        if cluster_count > 1
+        else 1.0
+    )
+    robust_covariance = bread @ meat @ bread * correction
+    robust_se = np.sqrt(
+        np.clip(
+            np.diag(robust_covariance),
+            0,
+            np.inf,
+        )
+    )
+    model_se = np.sqrt(
+        np.clip(np.diag(bread), 0, np.inf)
+    )
+
+    rows = []
+    for index, predictor in enumerate(predictor_names):
+        coefficient = float(beta[index])
+        se = float(robust_se[index])
+        z = coefficient / se if se > 0 else math.nan
+        p_value = (
+            2 * norm.sf(abs(z))
+            if math.isfinite(z)
+            else math.nan
+        )
+        rows.append({
+            "predictor": predictor,
+            "coefficient_log_odds": coefficient,
+            "odds_ratio": math.exp(coefficient),
+            "cluster_robust_se": se,
+            "model_based_se": float(model_se[index]),
+            "cluster_robust_ci_low": math.exp(
+                coefficient - 1.96 * se
+            ) if se > 0 else math.nan,
+            "cluster_robust_ci_high": math.exp(
+                coefficient + 1.96 * se
+            ) if se > 0 else math.nan,
+            "wald_z": z,
+            "wald_p": p_value,
+        })
+
+    diagnostics = {
+        "converged": bool(fit.success),
+        "message": str(fit.message),
+        "iterations": int(
+            getattr(fit, "nit", -1)
+        ),
+        "strata": stratum_count,
+        "clusters": cluster_count,
+        "predictors": predictor_names,
+        "log_likelihood": float(log_likelihood),
+        "gradient_norm": float(
+            np.linalg.norm(objective(beta)[1])
+        ),
+        "condition_number_information": float(
+            np.linalg.cond(information)
+        ),
+    }
+    return pd.DataFrame(rows), diagnostics
+
+
+def build_conditional_strata(
+    cases: pd.DataFrame,
+    controls: pd.DataFrame,
+    subset: str,
+    threshold: int,
+) -> tuple[list[dict[str, Any]], list[str]]:
+    predictor_names = [
+        "interface_contact_5a",
+        f"transition_metal_near_{threshold}a",
+        f"interface_x_metal_{threshold}a",
+    ]
+
+    ids = subset_case_ids(cases, subset)
+    case_index = cases.set_index("mutation_id")
+    grouped_controls = {
+        key: group.copy()
+        for key, group in controls[
+            controls["stratum_id"].isin(ids)
+        ].groupby("stratum_id", sort=False)
+    }
+
+    strata = []
+    for mutation_id in sorted(ids):
+        if mutation_id not in case_index.index:
+            continue
+        if mutation_id not in grouped_controls:
+            continue
+
+        case = case_index.loc[mutation_id]
+        control = grouped_controls[mutation_id]
+
+        if subset == "direct_contact_excluded":
+            control = control[
+                control["direct_transition_contact_3a"].eq(0)
+            ]
+            if (
+                case["direct_transition_contact_3a"] == 1
+                or case[
+                    "direct_metal_ligand_corrected"
+                ] == 1
+            ):
+                continue
+
+        if len(control) < 5:
+            continue
+
+        metal_column = (
+            f"transition_metal_near_{threshold}a"
+        )
+        case_values = np.asarray([
+            float(case["interface_contact_5a"]),
+            float(case[metal_column]),
+            float(
+                case["interface_contact_5a"]
+                * case[metal_column]
+            ),
+        ])
+        control_values = np.column_stack([
+            control["interface_contact_5a"].to_numpy(
+                dtype=float
+            ),
+            control[metal_column].to_numpy(dtype=float),
+            (
+                control["interface_contact_5a"]
+                * control[metal_column]
+            ).to_numpy(dtype=float),
+        ])
+        X = np.vstack(
+            [case_values[None, :], control_values]
+        )
+        # Strata with no predictor variation do not contribute to the
+        # conditional likelihood.
+        if np.all(
+            np.ptp(X, axis=0) == 0
+        ):
+            continue
+
+        strata.append({
+            "stratum_id": mutation_id,
+            "cluster": str(
+                case["uniprot_accession"]
+            ),
+            "X": X,
+        })
+
+    return strata, predictor_names
+
+
+def conditional_logit_results(
+    cases: pd.DataFrame,
+    controls: pd.DataFrame,
+) -> tuple[pd.DataFrame, dict]:
+    result_frames = []
+    diagnostics = {}
+
+    for subset in (
+        PRIMARY_SUBSETS
+        + [
+            "direct_contact_excluded",
+            "annotated_assembly_only",
+            "pdb_qc_pass_only",
+        ]
+    ):
+        for threshold in [8, 10]:
+            strata, predictors = build_conditional_strata(
+                cases,
+                controls,
+                subset=subset,
+                threshold=threshold,
+            )
+            fit, diagnostic = conditional_logit_fit(
+                strata,
+                predictor_names=predictors,
+            )
+            key = f"{subset}_{threshold}a"
+            diagnostics[key] = diagnostic
+            if fit.empty:
+                continue
+            fit.insert(0, "subset", subset)
+            fit.insert(1, "metal_threshold_a", threshold)
+            fit["converged"] = diagnostic[
+                "converged"
+            ]
+            fit["strata"] = diagnostic["strata"]
+            fit["protein_clusters"] = diagnostic[
+                "clusters"
+            ]
+            result_frames.append(fit)
+
+    result = (
+        pd.concat(result_frames, ignore_index=True)
+        if result_frames else pd.DataFrame()
+    )
+    if not result.empty:
+        result["bh_q"] = bh_adjust(
+            result["wald_p"]
+        )
+    return result, diagnostics
+
+
+def leave_one_group_out(
+    cases: pd.DataFrame,
+    controls: pd.DataFrame,
+    group_column: str,
+) -> tuple[pd.DataFrame, pd.DataFrame]:
+    probabilities = (
+        controls.groupby("stratum_id")[
+            PRIMARY_OUTCOMES
+        ].mean()
+    )
+    indexed = cases.set_index("mutation_id")
+    ids = sorted(
+        set(indexed.index)
+        & set(probabilities.index)
+    )
+    frame = indexed.loc[ids].copy()
+    probability = probabilities.loc[ids].copy()
+
+    rows = []
+    summary_rows = []
+    outcomes = [
+        "interface_contact_5a",
+        "metal_adjacent_interface_8a",
+        "metal_adjacent_interface_10a",
+    ]
+
+    for outcome in outcomes:
+        observed = frame[outcome].astype(float)
+        expected = probability[outcome].astype(float)
+        full_ratio = (
+            observed.mean() / expected.mean()
+            if expected.mean() > 0
+            else math.nan
+        )
+        full_log2 = (
+            math.log2(full_ratio)
+            if full_ratio > 0
+            else math.nan
+        )
+        values = []
+        for group, group_index in frame.groupby(
+            group_column
+        ).groups.items():
+            keep = ~frame.index.isin(group_index)
+            omitted_observed = observed.loc[keep]
+            omitted_expected = expected.loc[keep]
+            if (
+                len(omitted_observed) == 0
+                or omitted_expected.mean() <= 0
+            ):
+                continue
+            ratio = (
+                omitted_observed.mean()
+                / omitted_expected.mean()
+            )
+            log2_ratio = (
+                math.log2(ratio)
+                if ratio > 0 else math.nan
+            )
+            values.append(log2_ratio)
+            rows.append({
+                "group_type": group_column,
+                "omitted_group": group,
+                "outcome": outcome,
+                "full_enrichment_ratio": full_ratio,
+                "full_log2_enrichment": full_log2,
+                "leave_one_out_enrichment_ratio": ratio,
+                "leave_one_out_log2_enrichment": (
+                    log2_ratio
+                ),
+                "delta_log2_from_full": (
+                    log2_ratio - full_log2
+                    if (
+                        math.isfinite(log2_ratio)
+                        and math.isfinite(full_log2)
+                    )
+                    else math.nan
+                ),
+                "omitted_mutation_sites": len(group_index),
+            })
+
+        finite = np.asarray(
+            [value for value in values if math.isfinite(value)]
+        )
+        summary_rows.append({
+            "group_type": group_column,
+            "outcome": outcome,
+            "groups_tested": len(finite),
+            "full_enrichment_ratio": full_ratio,
+            "minimum_leave_one_out_enrichment_ratio": (
+                float(2 ** finite.min())
+                if len(finite) else math.nan
+            ),
+            "maximum_leave_one_out_enrichment_ratio": (
+                float(2 ** finite.max())
+                if len(finite) else math.nan
+            ),
+            "fraction_leave_one_out_same_direction": (
+                float(
+                    (
+                        np.sign(finite)
+                        == np.sign(full_log2)
+                    ).mean()
+                )
+                if len(finite)
+                and math.isfinite(full_log2)
+                else math.nan
+            ),
+            "maximum_absolute_delta_log2": (
+                float(
+                    np.max(
+                        np.abs(finite - full_log2)
+                    )
+                )
+                if len(finite)
+                and math.isfinite(full_log2)
+                else math.nan
+            ),
+        })
+
+    return pd.DataFrame(rows), pd.DataFrame(summary_rows)
+
+
+def category_composition(
+    cases: pd.DataFrame,
+    controls: pd.DataFrame,
+) -> pd.DataFrame:
+    categories = [
+        "neither_interface_nor_metal_8a",
+        "interface_only_8a",
+        "metal_near_only_8a",
+        "metal_adjacent_interface_8a",
+    ]
+    expected = (
+        controls.groupby("stratum_id")[
+            categories
+        ].mean()
+    )
+    indexed = cases.set_index("mutation_id")
+    ids = sorted(
+        set(indexed.index)
+        & set(expected.index)
+    )
+    rows = []
+    for category in categories:
+        rows.append({
+            "category": category,
+            "observed_proportion": float(
+                indexed.loc[ids, category].mean()
+            ),
+            "matched_expected_proportion": float(
+                expected.loc[ids, category].mean()
+            ),
+        })
+    return pd.DataFrame(rows)
+
+
+def plot_enrichment(
+    results: pd.DataFrame,
+    path: Path,
+) -> None:
+    frame = results[
+        results["analysis_family"].eq("primary")
+        & results["outcome"].isin(
+            [
+                "interface_contact_5a",
+                "metal_adjacent_interface_8a",
+                "metal_adjacent_interface_10a",
+            ]
+        )
+    ].copy()
+    if frame.empty:
+        return
+    frame["label"] = (
+        frame["subset"]
+        + " — "
+        + frame["outcome_label"]
+    )
+    frame = frame.sort_values(
+        ["outcome", "subset"]
+    ).reset_index(drop=True)
+    y = np.arange(len(frame))
+    x = frame["enrichment_ratio"].to_numpy()
+    low = frame[
+        "enrichment_cluster_bootstrap_ci_low"
+    ].to_numpy()
+    high = frame[
+        "enrichment_cluster_bootstrap_ci_high"
+    ].to_numpy()
+    xerr = np.vstack([x - low, high - x])
+
+    figure, axis = plt.subplots(
+        figsize=(10, max(6, 0.45 * len(frame)))
+    )
+    axis.errorbar(
+        x,
+        y,
+        xerr=xerr,
+        fmt="o",
+        capsize=3,
+    )
+    axis.axvline(1.0, linestyle="--")
+    axis.set_yticks(y, frame["label"])
+    axis.set_xlabel(
+        "Matched enrichment ratio with protein-cluster bootstrap CI"
+    )
+    axis.set_title(
+        "Adaptive mutation enrichment at experimental interfaces"
+    )
+    figure.tight_layout()
+    figure.savefig(path, dpi=300, bbox_inches="tight")
+    plt.close(figure)
+
+
+def plot_joint_model(
+    results: pd.DataFrame,
+    path: Path,
+) -> None:
+    frame = results[
+        results["subset"].isin(PRIMARY_SUBSETS)
+        & results["metal_threshold_a"].eq(8)
+    ].copy()
+    if frame.empty:
+        return
+    frame["label"] = (
+        frame["subset"]
+        + " — "
+        + frame["predictor"]
+    )
+    frame = frame.sort_values(
+        ["predictor", "subset"]
+    ).reset_index(drop=True)
+    y = np.arange(len(frame))
+    x = frame["odds_ratio"].to_numpy()
+    low = frame[
+        "cluster_robust_ci_low"
+    ].to_numpy()
+    high = frame[
+        "cluster_robust_ci_high"
+    ].to_numpy()
+    xerr = np.vstack([x - low, high - x])
+
+    figure, axis = plt.subplots(
+        figsize=(10, max(6, 0.5 * len(frame)))
+    )
+    axis.errorbar(
+        x,
+        y,
+        xerr=xerr,
+        fmt="o",
+        capsize=3,
+    )
+    axis.axvline(1.0, linestyle="--")
+    axis.set_yticks(y, frame["label"])
+    axis.set_xscale("log")
+    axis.set_xlabel(
+        "Conditional odds ratio (protein-cluster robust CI)"
+    )
+    axis.set_title(
+        "Joint interface and metal-context model"
+    )
+    figure.tight_layout()
+    figure.savefig(path, dpi=300, bbox_inches="tight")
+    plt.close(figure)
+
+
+def plot_leave_one_out(
+    summary: pd.DataFrame,
+    path: Path,
+) -> None:
+    frame = summary[
+        summary["group_type"].eq(
+            "uniprot_accession"
+        )
+    ].copy()
+    if frame.empty:
+        return
+    x = np.arange(len(frame))
+    full = frame[
+        "full_enrichment_ratio"
+    ].to_numpy()
+    low = frame[
+        "minimum_leave_one_out_enrichment_ratio"
+    ].to_numpy()
+    high = frame[
+        "maximum_leave_one_out_enrichment_ratio"
+    ].to_numpy()
+    figure, axis = plt.subplots(figsize=(9, 5))
+    axis.errorbar(
+        x,
+        full,
+        yerr=np.vstack([full - low, high - full]),
+        fmt="o",
+        capsize=4,
+    )
+    axis.axhline(1.0, linestyle="--")
+    axis.set_xticks(
+        x,
+        [
+            OUTCOME_LABELS.get(value, value)
+            for value in frame["outcome"]
+        ],
+        rotation=25,
+        ha="right",
+    )
+    axis.set_ylabel("Enrichment ratio")
+    axis.set_title(
+        "Leave-one-protein-out robustness range"
+    )
+    figure.tight_layout()
+    figure.savefig(path, dpi=300, bbox_inches="tight")
+    plt.close(figure)
+
+
+def plot_category_composition(
+    category: pd.DataFrame,
+    path: Path,
+) -> None:
+    if category.empty:
+        return
+    x = np.arange(len(category))
+    width = 0.38
+    figure, axis = plt.subplots(figsize=(10, 5))
+    axis.bar(
+        x - width / 2,
+        category["observed_proportion"],
+        width,
+        label="Adaptive mutations",
+    )
+    axis.bar(
+        x + width / 2,
+        category["matched_expected_proportion"],
+        width,
+        label="Matched controls",
+    )
+    axis.set_xticks(
+        x,
+        category["category"],
+        rotation=25,
+        ha="right",
+    )
+    axis.set_ylabel("Proportion")
+    axis.set_title(
+        "Interface and transition-metal context composition"
+    )
+    axis.legend()
+    figure.tight_layout()
+    figure.savefig(path, dpi=300, bbox_inches="tight")
+    plt.close(figure)
+
+
+def manuscript_summary(
+    matched: pd.DataFrame,
+    joint: pd.DataFrame,
+    conditional: pd.DataFrame,
+    path: Path,
+) -> None:
+    lines = [
+        "# Stage 8F.2 manuscript-facing summary",
+        "",
+        "Stage 8F.2 uses unique mapped adaptive mutation sites as the "
+        "primary unit of analysis. Controls are selected from the same "
+        "experimental PDB chain, excluding all adaptive mutation sites, "
+        "and matched by amino-acid identity or biochemical class and "
+        "chain-position decile.",
+        "",
+        "## Primary matched results",
+        "",
+    ]
+    primary = matched[
+        matched["analysis_family"].eq("primary")
+    ].copy()
+    for row in primary.to_dict("records"):
+        lines.append(
+            "- **{subset}; {label}:** observed {observed_count}/"
+            "{n} ({observed:.4f}); matched expectation "
+            "{expected:.4f}; enrichment {ratio:.3f}; "
+            "protein-cluster bootstrap 95% CI "
+            "{low:.3f}–{high:.3f}; Monte Carlo "
+            "P={p:.4g}; within-subset q={q:.4g}.".format(
+                subset=row["subset"],
+                label=row["outcome_label"],
+                observed_count=int(row["observed_count"]),
+                n=int(row["mutation_strata"]),
+                observed=float(row["observed_proportion"]),
+                expected=float(
+                    row["matched_expected_proportion"]
+                ),
+                ratio=float(row["enrichment_ratio"]),
+                low=float(
+                    row[
+                        "enrichment_cluster_bootstrap_ci_low"
+                    ]
+                ),
+                high=float(
+                    row[
+                        "enrichment_cluster_bootstrap_ci_high"
+                    ]
+                ),
+                p=float(
+                    row["monte_carlo_two_sided_p"]
+                ),
+                q=float(row["bh_q_within_subset"]),
+            )
+        )
+
+    lines.extend([
+        "",
+        "## Joint model",
+        "",
+        "The joint conditional model estimates interface, "
+        "transition-metal-neighbourhood and interaction terms within "
+        "matched mutation-control strata. Cluster-robust uncertainty is "
+        "calculated at the UniProt protein level.",
+        "",
+    ])
+    for row in joint[
+        joint["subset"].isin(PRIMARY_SUBSETS)
+        & joint["metal_threshold_a"].eq(8)
+    ].to_dict("records"):
+        lines.append(
+            "- **{subset}; {predictor}:** OR {odds:.3f}, "
+            "95% CI {low:.3f}–{high:.3f}, P={p:.4g}.".format(
+                subset=row["subset"],
+                predictor=row["predictor"],
+                odds=float(row["odds_ratio"]),
+                low=float(row["cluster_robust_ci_low"]),
+                high=float(row["cluster_robust_ci_high"]),
+                p=float(row["wald_p"]),
+            )
+        )
+
+    lines.extend([
+        "",
+        "## Interpretation boundary",
+        "",
+        "These analyses test positional enrichment in experimental "
+        "biological assemblies. They do not establish that an adaptive "
+        "substitution changes metal affinity, catalytic activity, "
+        "oligomerization or fitness through a particular structural "
+        "mechanism. Predicted multimer evidence is not included in this "
+        "stage.",
+        "",
+    ])
+    path.write_text(
+        "\n".join(lines),
+        encoding="utf-8",
+    )
+
+
+def main() -> int:
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--repo-root", required=True)
+    parser.add_argument("--atlas-run", required=True)
+    parser.add_argument("--run-dir", required=True)
+    args = parser.parse_args()
+
+    repo = Path(args.repo_root).resolve()
+    atlas = Path(args.atlas_run).resolve()
+    run_dir = Path(args.run_dir).resolve()
+    for directory in ["outputs", "figures", "qc", "audit"]:
+        (run_dir / directory).mkdir(parents=True, exist_ok=True)
+
+    mutation_path = (
+        atlas
+        / "outputs/stage8f1_mutation_interface_features.tsv.gz"
+    )
+    residue_path = (
+        atlas
+        / "outputs/stage8f1_residue_interface_universe.tsv.gz"
+    )
+    pdb_qc_path = atlas / "outputs/stage8f1_pdb_qc.tsv"
+    atlas_summary_path = atlas / "outputs/summary.json"
+
+    mutation_raw = pd.read_csv(
+        mutation_path,
+        sep="\t",
+        low_memory=False,
+        compression="gzip",
+    )
+    residue_raw = pd.read_csv(
+        residue_path,
+        sep="\t",
+        low_memory=False,
+        compression="gzip",
+    )
+    pdb_qc = pd.read_csv(
+        pdb_qc_path,
+        sep="\t",
+        low_memory=False,
+    )
+    atlas_summary = json.load(
+        atlas_summary_path.open()
+    )
+
+    residue, residue_duplicates = (
+        prepare_residue_universe(residue_raw)
+    )
+    mutations, excluded_mutations = prepare_mutations(
+        mutation_raw,
+        residue,
+        pdb_qc,
+    )
+    residue = mark_mutated_residues(
+        residue,
+        mutations,
+    )
+
+    controls, match_quality = build_matched_controls(
+        mutations,
+        residue,
+    )
+
+    matched = matched_enrichment_results(
+        mutations,
+        controls,
+    )
+    chain_results = chain_stratified_permutation(
+        mutations,
+        residue,
+    )
+    conditional_context = conditional_context_tests(
+        mutations,
+        residue,
+    )
+    joint_results, joint_diagnostics = (
+        conditional_logit_results(
+            mutations,
+            controls,
+        )
+    )
+
+    protein_loo, protein_loo_summary = (
+        leave_one_group_out(
+            mutations,
+            controls,
+            "uniprot_accession",
+        )
+    )
+    pdb_loo, pdb_loo_summary = leave_one_group_out(
+        mutations,
+        controls,
+        "pdb_id",
+    )
+    loo = pd.concat(
+        [protein_loo, pdb_loo],
+        ignore_index=True,
+    )
+    loo_summary = pd.concat(
+        [protein_loo_summary, pdb_loo_summary],
+        ignore_index=True,
+    )
+    category = category_composition(
+        mutations,
+        controls,
+    )
+
+    write_tsv_gz(
+        run_dir / "outputs/stage8f2_matched_control_sets.tsv.gz",
+        controls,
+    )
+    write_tsv(
+        run_dir / "outputs/stage8f2_match_quality.tsv",
+        match_quality,
+    )
+    write_tsv(
+        run_dir / "outputs/stage8f2_matched_enrichment.tsv",
+        matched,
+    )
+    write_tsv(
+        run_dir / "outputs/stage8f2_chain_stratified_null.tsv",
+        chain_results,
+    )
+    write_tsv(
+        run_dir / "outputs/stage8f2_conditional_context_tests.tsv",
+        conditional_context,
+    )
+    write_tsv(
+        run_dir / "outputs/stage8f2_joint_conditional_logit.tsv",
+        joint_results,
+    )
+    write_json(
+        run_dir
+        / "outputs/stage8f2_joint_model_diagnostics.json",
+        joint_diagnostics,
+    )
+    write_tsv_gz(
+        run_dir / "outputs/stage8f2_leave_one_group_out.tsv.gz",
+        loo,
+    )
+    write_tsv(
+        run_dir / "outputs/stage8f2_leave_one_group_out_summary.tsv",
+        loo_summary,
+    )
+    write_tsv(
+        run_dir / "outputs/stage8f2_category_composition.tsv",
+        category,
+    )
+    write_tsv(
+        run_dir / "outputs/stage8f2_excluded_mutations.tsv",
+        excluded_mutations,
+    )
+    write_tsv(
+        run_dir / "audit/residue_deduplication_register.tsv",
+        residue_duplicates,
+    )
+
+    plot_enrichment(
+        matched,
+        run_dir / "figures/stage8f2_matched_enrichment.png",
+    )
+    plot_joint_model(
+        joint_results,
+        run_dir / "figures/stage8f2_joint_model.png",
+    )
+    plot_leave_one_out(
+        loo_summary,
+        run_dir / "figures/stage8f2_leave_one_protein_out.png",
+    )
+    plot_category_composition(
+        category,
+        run_dir / "figures/stage8f2_category_composition.png",
+    )
+    manuscript_summary(
+        matched,
+        joint_results,
+        conditional_context,
+        run_dir / "outputs/manuscript_results_summary.md",
+    )
+
+    selected_controls = (
+        match_quality["selected_control_count"]
+        if not match_quality.empty
+        else pd.Series(dtype=float)
+    )
+    converged_models = (
+        sum(
+            bool(value.get("converged"))
+            for value in joint_diagnostics.values()
+        )
+    )
+    total_models = len(joint_diagnostics)
+
+    hard_checks = {
+        "repaired_atlas_stage_verified": (
+            atlas_summary.get("stage")
+            == "stage8f1r_experimental_assembly_repair"
+        ),
+        "repaired_atlas_status_pass": (
+            atlas_summary.get("status") == "pass"
+        ),
+        "atlas_mapping_fraction_at_least_0_98": (
+            float(
+                atlas_summary["fractions"][
+                    "mutation_mapping_fraction"
+                ]
+            )
+            >= 0.98
+        ),
+        "mapped_mutation_sites_at_least_6200": (
+            len(mutations) >= 6200
+        ),
+        "null_residue_universe_at_least_220000": (
+            len(residue) >= 220000
+        ),
+        "all_mapped_mutations_have_match_rows": (
+            len(match_quality) == len(mutations)
+        ),
+        "all_strata_have_at_least_10_controls": (
+            not selected_controls.empty
+            and int(selected_controls.min()) >= 10
+        ),
+        "matched_enrichment_available": (
+            not matched.empty
+        ),
+        "chain_stratified_null_available": (
+            not chain_results.empty
+        ),
+        "conditional_context_tests_available": (
+            not conditional_context.empty
+        ),
+        "joint_models_available": (
+            not joint_results.empty
+        ),
+        "all_joint_models_converged": (
+            total_models > 0
+            and converged_models == total_models
+        ),
+        "leave_one_protein_and_pdb_available": (
+            set(loo_summary["group_type"])
+            == {"uniprot_accession", "pdb_id"}
+        ),
+        "four_figures_generated": (
+            len(list((run_dir / "figures").glob("*.png")))
+            == 4
+        ),
+    }
+
+    critical = [
+        "repaired_atlas_stage_verified",
+        "repaired_atlas_status_pass",
+        "mapped_mutation_sites_at_least_6200",
+        "null_residue_universe_at_least_220000",
+        "all_mapped_mutations_have_match_rows",
+        "all_strata_have_at_least_10_controls",
+        "matched_enrichment_available",
+        "chain_stratified_null_available",
+        "joint_models_available",
+        "leave_one_protein_and_pdb_available",
+    ]
+    status = (
+        "pass"
+        if all(hard_checks.values())
+        else "pass_with_warning"
+        if all(hard_checks[key] for key in critical)
+        else "fail"
+    )
+    warnings = [
+        key for key, value in hard_checks.items()
+        if not value
+    ]
+
+    primary_results = matched[
+        matched["analysis_family"].eq("primary")
+    ]
+    summary = {
+        "stage": "stage8f2_matched_null_statistics",
+        "completed_utc": utc_iso(),
+        "status": status,
+        "warnings": warnings,
+        "upstream_atlas": str(atlas),
+        "counts": {
+            "input_mutation_rows": len(mutation_raw),
+            "mapped_mutation_sites_analyzed": len(mutations),
+            "excluded_mutation_rows": len(excluded_mutations),
+            "deduplicated_null_residue_rows": len(residue),
+            "matched_control_rows": len(controls),
+            "matched_strata": len(match_quality),
+            "minimum_controls_per_stratum": int(
+                selected_controls.min()
+            ),
+            "maximum_controls_per_stratum": int(
+                selected_controls.max()
+            ),
+            "primary_matched_tests": len(primary_results),
+            "sensitivity_matched_tests": int(
+                matched[
+                    matched["analysis_family"]
+                    .eq("sensitivity")
+                ].shape[0]
+            ),
+            "chain_stratified_tests": len(chain_results),
+            "conditional_context_tests": len(
+                conditional_context
+            ),
+            "joint_model_rows": len(joint_results),
+            "joint_models_converged": converged_models,
+            "joint_models_total": total_models,
+            "leave_one_group_out_rows": len(loo),
+        },
+        "match_tier_counts": (
+            match_quality[
+                ["match_tier", "match_label"]
+            ]
+            .value_counts()
+            .rename("mutation_strata")
+            .reset_index()
+            .to_dict("records")
+        ),
+        "hard_checks": hard_checks,
+        "scientific_guardrails": [
+            "Unique mapped mutation sites, not mutation-event counts, "
+            "are the primary analysis unit.",
+            "All adaptive mutation positions are excluded from the "
+            "control universe.",
+            "Controls are selected from the same experimental PDB chain "
+            "and matched by residue identity or biochemical class and "
+            "chain-position decile.",
+            "The primary 8 Å metal-adjacent interface definition is the "
+            "interaction between a 5 Å protein interface and transition/"
+            "cofactor-metal proximity within 8 Å.",
+            "A 10 Å threshold is reported as sensitivity analysis.",
+            "Monte Carlo matched-null P values are corrected within "
+            "subsets and across the prespecified primary family.",
+            "Joint conditional models use protein-cluster robust "
+            "uncertainty.",
+            "Leave-one-protein and leave-one-PDB analyses are descriptive "
+            "robustness diagnostics.",
+            "Statistical enrichment does not establish mutation-specific "
+            "effects on metal affinity, catalysis, assembly or fitness.",
+            "Predicted multimer models are excluded from Stage 8F.2.",
+        ],
+    }
+    write_json(run_dir / "outputs/summary.json", summary)
+    write_json(
+        run_dir / "qc/status.json",
+        {
+            "stage": summary["stage"],
+            "completed_utc": summary["completed_utc"],
+            "status": status,
+            "warnings": warnings,
+            "hard_checks": hard_checks,
+        },
+    )
+
+    source_rows = []
+    for source_path in [
+        mutation_path,
+        residue_path,
+        pdb_qc_path,
+        atlas_summary_path,
+    ]:
+        source_rows.append({
+            "path": str(source_path),
+            "size_bytes": source_path.stat().st_size,
+            "sha256": sha256_file(source_path),
+        })
+    write_tsv(
+        run_dir / "audit/source_manifest.tsv",
+        pd.DataFrame(source_rows),
+    )
+    write_json(
+        run_dir / "audit/run_manifest.json",
+        {
+            "stage": summary["stage"],
+            "completed_utc": summary["completed_utc"],
+            "repo_root": str(repo),
+            "run_dir": str(run_dir),
+            "upstream_atlas": str(atlas),
+            "seed": SEED,
+            "controls_per_stratum": N_CONTROLS,
+            "monte_carlo_draws": N_MONTE_CARLO,
+            "cluster_bootstraps": N_CLUSTER_BOOTSTRAPS,
+            "scientific_guardrails": summary[
+                "scientific_guardrails"
+            ],
+        },
+    )
+
+    checksum_rows = []
+    for directory in ["outputs", "figures", "qc", "audit"]:
+        for output_path in sorted(
+            (run_dir / directory).glob("*")
+        ):
+            if (
+                output_path.is_file()
+                and output_path.name
+                != "output_checksums.tsv"
+            ):
+                checksum_rows.append({
+                    "path": str(
+                        output_path.relative_to(run_dir)
+                    ),
+                    "size_bytes": output_path.stat().st_size,
+                    "sha256": sha256_file(output_path),
+                })
+    write_tsv(
+        run_dir / "audit/output_checksums.tsv",
+        pd.DataFrame(checksum_rows),
+    )
+
+    review_bundle = (
+        repo
+        / "reports/review_bundles"
+        / (
+            "gps2m_stage8f2_matched_null_statistics_"
+            f"{utc_stamp()}.tar.gz"
+        )
+    )
+    review_bundle.parent.mkdir(parents=True, exist_ok=True)
+    with tarfile.open(review_bundle, "w:gz") as archive:
+        for directory in ["outputs", "figures", "qc", "audit"]:
+            for output_path in sorted(
+                (run_dir / directory).glob("*")
+            ):
+                if output_path.is_file():
+                    archive.add(
+                        output_path,
+                        arcname=str(
+                            output_path.relative_to(run_dir)
+                        ),
+                    )
+
+    if status in {"pass", "pass_with_warning"}:
+        current = (
+            repo
+            / "data/interim/interface_enrichment/current"
+        )
+        current.parent.mkdir(parents=True, exist_ok=True)
+        temporary = current.with_name(
+            ".current_stage8f2_tmp"
+        )
+        try:
+            temporary.unlink()
+        except FileNotFoundError:
+            pass
+        temporary.symlink_to(run_dir)
+        os.replace(temporary, current)
+
+    print(
+        json.dumps(
+            summary,
+            indent=2,
+            sort_keys=True,
+            default=json_default,
+            allow_nan=False,
+        )
+    )
+    print(f"REVIEW_BUNDLE={review_bundle}")
+    return 0 if status in {"pass", "pass_with_warning"} else 2
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

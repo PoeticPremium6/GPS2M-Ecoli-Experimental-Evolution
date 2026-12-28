@@ -1,0 +1,15 @@
+platform,processing_method,short_label,available_n,discordant_n,discordant_fraction
+GPL1246,raw_11g_log2_effect,Raw,34,0,0
+GPL1246,loess040_mapped_log2_effect,LOWESS mapped,34,12,0.352941176470588
+GPL1246,loess040_all_log2_effect,LOWESS all,34,12,0.352941176470588
+GPL1246,floor10_loess040_mapped_log2_effect,Floor+mapped,34,12,0.352941176470588
+GPL1246,floor10_loess040_all_log2_effect,Floor+all,34,12,0.352941176470588
+GPL1246,floor10_loess040_all_filter40_log2_effect,Floor + ≥40,34,12,0.352941176470588
+GPL1246,floor10_loess040_all_filter70_log2_effect,Floor + ≥70,34,11,0.323529411764706
+GPL3051,raw_11g_log2_effect,Raw,68,1,0.0147058823529412
+GPL3051,loess040_mapped_log2_effect,LOWESS mapped,68,15,0.220588235294118
+GPL3051,loess040_all_log2_effect,LOWESS all,68,13,0.191176470588235
+GPL3051,floor10_loess040_mapped_log2_effect,Floor+mapped,68,15,0.220588235294118
+GPL3051,floor10_loess040_all_log2_effect,Floor+all,68,13,0.191176470588235
+GPL3051,floor10_loess040_all_filter40_log2_effect,Floor + ≥40,66,13,0.196969696969697
+GPL3051,floor10_loess040_all_filter70_log2_effect,Floor + ≥70,59,11,0.186440677966102

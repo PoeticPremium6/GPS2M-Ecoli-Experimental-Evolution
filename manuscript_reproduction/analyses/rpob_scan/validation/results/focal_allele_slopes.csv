@@ -1,0 +1,9 @@
+stock,allele,cluster,aa_change,focal_PAM_only,contains_PAM,MSE_both_le_0p1,glucose_reads_total,slope,mse,notebook_IQR_class,untrimmed_class,PAM_only_IQR_class,MSE_both_IQR_class,notebook_lower,notebook_upper,outside_central_95pct_threshold_resamples
+A,E546V,"A83T,C135G","E546V,T563T",True,True,True,1402163,0.147045857,0.010578543,above,above,above,above,-0.0166320801598,0.0105694138918,True
+A,I572N,"T161A,C135G","I572N,T563T",True,True,True,111660,0.031593432,0.003684123,above,above,above,above,-0.0166320801598,0.0105694138918,True
+A,I572F,"A160T,C135G","I572F,T563T",True,True,True,30910,-0.052247361,0.02274167,below,below,below,below,-0.0166320801598,0.0105694138918,True
+A,I572L,"A160C,C135G","I572L,T563T",True,True,True,8096,0.016290466,0.013007103,above,within,above,above,-0.0166320801598,0.0105694138918,True
+B,E546V,"A83T,C135G","E546V,T563T",True,True,True,1402163,0.137471642,0.019165433,above,above,above,above,-0.0170729161983,0.012977752737,True
+B,I572N,"T161A,C135G","I572N,T563T",True,True,True,111660,0.029552643,0.001901099,above,above,above,above,-0.0170729161983,0.012977752737,True
+B,I572F,"A160T,C135G","I572F,T563T",True,True,True,30910,-0.053641316,0.010003118,below,below,below,below,-0.0170729161983,0.012977752737,True
+B,I572L,"A160C,C135G","I572L,T563T",True,True,True,8096,0.023865325,0.001936503,above,within,above,above,-0.0170729161983,0.012977752737,True

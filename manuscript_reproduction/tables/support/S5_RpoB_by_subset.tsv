@@ -1,0 +1,5 @@
+subset	sites	observed	expected	ratio	RpoB_sites	RpoB_observed	RpoB_expected	RpoB_excess	share_of_excess	remaining_sites	remaining_observed	remaining_expected	remaining_ratio	remaining_proteins	remaining_valid_draws	remaining_protein_low	remaining_protein_high
+full	553	177	154.2	1.14785992218	67	36	20.35	15.65	0.686403508772	486	141	133.85	1.05341800523	NA	NA	NA	NA
+original	516	168	146.15	1.14950393431	67	36	20.35	15.65	0.716247139588	449	132	125.8	1.0492845787	270	5000	0.910740787991	1.20697704416
+repair	37	9	8.05	1.11801242236	0	0	0	0	NA	37	9	8.05	1.11801242236	NA	NA	NA	NA
+identity	310	89	67.9	1.31075110457	65	35	19.75	15.25	0.722748815166	245	54	48.15	1.1214953271	162	5000	0.856529810056	1.43836483879

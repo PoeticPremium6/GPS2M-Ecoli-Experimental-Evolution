@@ -1,0 +1,7 @@
+source_selection,counting_unit,metal_near_8A,eligible_denominator,percent
+primary_exact_SIFTS,structural_sites,18,519,3.468208092485549
+primary_exact_SIFTS,mapped_proteins,16,291,5.498281786941581
+sensitivity_all_public_structure,structural_sites,18,553,3.2549728752260396
+sensitivity_all_public_structure,mapped_proteins,16,296,5.405405405405405
+sensitivity_exact_excluding_LTEE_named,structural_sites,16,425,3.764705882352941
+sensitivity_exact_excluding_LTEE_named,mapped_proteins,14,267,5.2434456928838955

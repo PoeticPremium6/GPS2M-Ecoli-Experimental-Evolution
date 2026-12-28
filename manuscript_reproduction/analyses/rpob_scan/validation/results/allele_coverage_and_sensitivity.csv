@@ -1,0 +1,6 @@
+allele,status,qualifying_sequence_backgrounds,backgrounds_passing_both_MSE,slope_A,notebook_IQR_A,untrimmed_A,PAM_only_IQR_A,MSE_both_IQR_A,slope_B,notebook_IQR_B,untrimmed_B,PAM_only_IQR_B,MSE_both_IQR_B,notebook_IQR_both_above,notebook_IQR_both_below,notebook_IQR_both_within,notebook_IQR_discordant,untrimmed_both_above,untrimmed_both_below,untrimmed_both_within,untrimmed_discordant,PAM_only_IQR_both_above,PAM_only_IQR_both_below,PAM_only_IQR_both_within,PAM_only_IQR_discordant,MSE_both_IQR_both_above,MSE_both_IQR_both_below,MSE_both_IQR_both_within,MSE_both_IQR_discordant
+E546V,exact_PAM_matched_glucose,25,24,0.147045857,above,above,above,above,0.137471642,above,above,above,above,25,0,0,0,25,0,0,0,25,0,0,0,25,0,0,0
+I572F,exact_PAM_matched_glucose,2,1,-0.052247361,below,below,below,below,-0.053641316,below,below,below,below,0,2,0,0,0,2,0,0,0,2,0,0,0,2,0,0
+I572L,exact_PAM_matched_glucose,1,1,0.016290466,above,within,above,above,0.023865325,above,within,above,above,1,0,0,0,0,0,1,0,1,0,0,0,1,0,0,0
+I572N,exact_PAM_matched_glucose,8,7,0.031593432,above,above,above,above,0.029552643,above,above,above,above,5,1,0,2,4,0,3,1,5,1,0,2,5,1,0,2
+I966S,outside_assayed_region,0,0,,,,,,,,,,,,,,,,,,,,,,,,,,

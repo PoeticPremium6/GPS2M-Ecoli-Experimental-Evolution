@@ -1,0 +1,40 @@
+{
+  "historical_public_repo_commit": "0ab4107fcb1a4e9ef93c8f97b153853728224d13",
+  "archived_workbook_sha256": "938f855545821fadc71a55850475bd88bb91c098bbbbb2ed2608da7a765929e1",
+  "compared_fields": [
+    "Blattner Number",
+    "gene",
+    "AA_orig",
+    "AA_residue",
+    "AA_final",
+    "Codon_Orig",
+    "Codon_Final"
+  ],
+  "ALE": {
+    "worksheet": "DataS5A_ALE_mutations",
+    "source_flags": {
+      "pub": 7392,
+      "priv": 38021
+    },
+    "workbook_rows": 45413,
+    "git_rows": 45413,
+    "multiset_overlap": 45413,
+    "workbook_rows_with_missing_comparison_fields": 0,
+    "source_unique_keys": 45413,
+    "git_unique_keys": 45413,
+    "git_file_sha256": "e494d3e06fc95ea3455f8f39423b91c0dbfb1dbefb7d83855aa7d4ea0cf0becd"
+  },
+  "LTEE": {
+    "worksheet": "DataS5B_LTEE_mutations",
+    "source_flags": {
+      "no_flag": 10574
+    },
+    "workbook_rows": 10574,
+    "git_rows": 10574,
+    "multiset_overlap": 10574,
+    "workbook_rows_with_missing_comparison_fields": 0,
+    "source_unique_keys": 10574,
+    "git_unique_keys": 10574,
+    "git_file_sha256": "60ed6d79ef852af451752ded4aa9b3a569e77218131a3c9360da5aaa2fa9773f"
+  }
+}

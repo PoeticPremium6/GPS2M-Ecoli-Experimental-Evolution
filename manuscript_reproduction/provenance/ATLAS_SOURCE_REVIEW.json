@@ -1,0 +1,24 @@
+{
+  "status": "FINGERPRINTS_PASS",
+  "audit_archive_sha256": "0fe627567e39049763817be876d321b976fbafc1e0e930ea2359f748505c75af",
+  "required_file_sha256": {
+    "data/interim/experimental_assembly_atlas/20260730T190758Z_stage8f1r/outputs/stage8f1_mutation_interface_features.tsv.gz": "e22ec83c2b1aedcd219f891872d94dc9cc2c9510c1e6eceb8540b907632d3538",
+    "data/interim/experimental_assembly_atlas/20260730T190758Z_stage8f1r/outputs/stage8f1_pdb_qc.tsv": "4041039cfb5157ddd4fbaf0fd1f17add7a934aa4f905bb502d132a98893d0206",
+    "data/interim/experimental_assembly_atlas/20260730T190758Z_stage8f1r/outputs/stage8f1_residue_interface_universe.tsv.gz": "58538b92f465913a5d9bfd682a7c2c2a4549fd240b071d30d0661385e0e80198",
+    "scripts/analysis/analyze_stage8f1_assembly_shard.py": "16ea97a3b6efc38695a13d490ffa1f3ca795403d55d1b7d0b218b39b7f1c4254",
+    "scripts/analysis/analyze_stage8f1r_repair_shard.py": "6e1480de942ae8e5ad7ae735420f1f13db845a087dc0b2040ca8670f471b3ab6",
+    "scripts/analysis/run_stage8f2_matched_null_statistics.py": "5e1869c8dde5e74f59e6d6dc18fed353855320a06b0109c46c618599849a8c10"
+  },
+  "captured_source_sha256": {
+    "run_stage8f2_matched_null_statistics.py": "5e1869c8dde5e74f59e6d6dc18fed353855320a06b0109c46c618599849a8c10",
+    "analyze_stage8f1_assembly_shard.py": "16ea97a3b6efc38695a13d490ffa1f3ca795403d55d1b7d0b218b39b7f1c4254",
+    "analyze_stage8f1r_repair_shard.py": "6e1480de942ae8e5ad7ae735420f1f13db845a087dc0b2040ca8670f471b3ab6",
+    "gps2m_stage8e_atomic_metal_validation_v1.py": "c9879c50ece074e5229a7870cc223e067ad86410134abc92def9827ae4021412"
+  },
+  "atlas_row_counts": {
+    "stage8f1_mutation_interface_features.tsv.gz": 6330,
+    "stage8f1_pdb_qc.tsv": 666,
+    "stage8f1_residue_interface_universe.tsv.gz": 226786
+  },
+  "scope": "Static source review and frozen-file fingerprints; no atlas reconstruction. See ATLAS_COHORT_COVERAGE_REPORTED.json for author-reported cohort coverage."
+}

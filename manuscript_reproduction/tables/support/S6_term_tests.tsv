@@ -1,0 +1,1021 @@
+cohort	denominator	source	term_id	query_hits	query_proteins	background_hits	background_proteins	p_value	fdr_bh_within_source	fdr_bh_all_sources
+primary_exact_SIFTS	all_structurally_mapped_proteins	KEGG	eco02026	2	16	6	291	0.0374219884688548	1	0.93554971172137
+primary_exact_SIFTS	all_structurally_mapped_proteins	KEGG	eco00230	2	16	13	291	0.155106445408975	1	1
+primary_exact_SIFTS	all_structurally_mapped_proteins	KEGG	eco01232	2	16	13	291	0.155106445408975	1	1
+primary_exact_SIFTS	all_structurally_mapped_proteins	KEGG	eco00053	1	16	5	291	0.247821553830854	1	1
+primary_exact_SIFTS	all_structurally_mapped_proteins	KEGG	eco00010	1	16	6	291	0.289901466903253	1	1
+primary_exact_SIFTS	all_structurally_mapped_proteins	KEGG	eco00020	1	16	6	291	0.289901466903253	1	1
+primary_exact_SIFTS	all_structurally_mapped_proteins	KEGG	eco00040	1	16	6	291	0.289901466903253	1	1
+primary_exact_SIFTS	all_structurally_mapped_proteins	KEGG	eco00650	1	16	6	291	0.289901466903253	1	1
+primary_exact_SIFTS	all_structurally_mapped_proteins	KEGG	eco00710	1	16	6	291	0.289901466903253	1	1
+primary_exact_SIFTS	all_structurally_mapped_proteins	KEGG	eco02024	1	16	6	291	0.289901466903253	1	1
+primary_exact_SIFTS	all_structurally_mapped_proteins	KEGG	eco01230	1	16	9	291	0.403284505094345	1	1
+primary_exact_SIFTS	all_structurally_mapped_proteins	KEGG	eco01120	3	16	44	291	0.446252800891868	1	1
+primary_exact_SIFTS	all_structurally_mapped_proteins	KEGG	eco01110	3	16	49	291	0.524713407392475	1	1
+primary_exact_SIFTS	all_structurally_mapped_proteins	KEGG	eco00620	1	16	13	291	0.52822291962327	1	1
+primary_exact_SIFTS	all_structurally_mapped_proteins	KEGG	eco01100	7	16	122	291	0.537875985972312	1	1
+primary_exact_SIFTS	all_structurally_mapped_proteins	KEGG	eco02020	1	16	17	291	0.62830612187859	1	1
+primary_exact_SIFTS	all_structurally_mapped_proteins	KEGG	eco01200	1	16	18	291	0.65001087388568	1	1
+primary_exact_SIFTS	all_structurally_mapped_proteins	KEGG	eco01240	1	16	19	291	0.670523057101171	1	1
+primary_exact_SIFTS	all_structurally_mapped_proteins	KEGG	eco00030	0	16	5	291	1	1	1
+primary_exact_SIFTS	all_structurally_mapped_proteins	KEGG	eco00051	0	16	6	291	1	1	1
+primary_exact_SIFTS	all_structurally_mapped_proteins	KEGG	eco00190	0	16	6	291	1	1	1
+primary_exact_SIFTS	all_structurally_mapped_proteins	KEGG	eco00240	0	16	11	291	1	1	1
+primary_exact_SIFTS	all_structurally_mapped_proteins	KEGG	eco00250	0	16	5	291	1	1	1
+primary_exact_SIFTS	all_structurally_mapped_proteins	KEGG	eco00480	0	16	6	291	1	1	1
+primary_exact_SIFTS	all_structurally_mapped_proteins	KEGG	eco00520	0	16	6	291	1	1	1
+primary_exact_SIFTS	all_structurally_mapped_proteins	KEGG	eco00630	0	16	7	291	1	1	1
+primary_exact_SIFTS	all_structurally_mapped_proteins	KEGG	eco00640	0	16	5	291	1	1	1
+primary_exact_SIFTS	all_structurally_mapped_proteins	KEGG	eco00680	0	16	5	291	1	1	1
+primary_exact_SIFTS	all_structurally_mapped_proteins	KEGG	eco00720	0	16	7	291	1	1	1
+primary_exact_SIFTS	all_structurally_mapped_proteins	KEGG	eco00910	0	16	5	291	1	1	1
+primary_exact_SIFTS	all_structurally_mapped_proteins	KEGG	eco01250	0	16	5	291	1	1	1
+primary_exact_SIFTS	all_structurally_mapped_proteins	KEGG	eco01501	0	16	6	291	1	1	1
+primary_exact_SIFTS	all_structurally_mapped_proteins	KEGG	eco02010	0	16	14	291	1	1	1
+primary_exact_SIFTS	all_structurally_mapped_proteins	KEGG	eco03010	0	16	7	291	1	1	1
+primary_exact_SIFTS	all_structurally_mapped_proteins	KEGG	eco03018	0	16	7	291	1	1	1
+primary_exact_SIFTS	all_structurally_mapped_proteins	KEGG	eco03440	0	16	5	291	1	1	1
+primary_exact_SIFTS	all_structurally_mapped_proteins	UniProt_GO_BP	GO:0009410	2	16	7	291	0.0507103820706652	0.785391232083348	1
+primary_exact_SIFTS	all_structurally_mapped_proteins	UniProt_GO_BP	GO:0006351	2	16	8	291	0.0654492693402789	0.785391232083348	1
+primary_exact_SIFTS	all_structurally_mapped_proteins	UniProt_GO_BP	GO:0045893	2	16	13	291	0.155106445408975	1	1
+primary_exact_SIFTS	all_structurally_mapped_proteins	UniProt_GO_BP	GO:0005975	1	16	5	291	0.247821553830854	1	1
+primary_exact_SIFTS	all_structurally_mapped_proteins	UniProt_GO_BP	GO:0019645	1	16	5	291	0.247821553830854	1	1
+primary_exact_SIFTS	all_structurally_mapped_proteins	UniProt_GO_BP	GO:0009061	1	16	7	291	0.329766647708685	1	1
+primary_exact_SIFTS	all_structurally_mapped_proteins	UniProt_GO_BP	GO:0006974	1	16	24	291	0.757243471174366	1	1
+primary_exact_SIFTS	all_structurally_mapped_proteins	UniProt_GO_BP	GO:0002181	0	16	7	291	1	1	1
+primary_exact_SIFTS	all_structurally_mapped_proteins	UniProt_GO_BP	GO:0006099	0	16	6	291	1	1	1
+primary_exact_SIFTS	all_structurally_mapped_proteins	UniProt_GO_BP	GO:0006261	0	16	7	291	1	1	1
+primary_exact_SIFTS	all_structurally_mapped_proteins	UniProt_GO_BP	GO:0006355	0	16	11	291	1	1	1
+primary_exact_SIFTS	all_structurally_mapped_proteins	UniProt_GO_BP	GO:0006508	0	16	9	291	1	1	1
+primary_exact_SIFTS	all_structurally_mapped_proteins	UniProt_GO_BP	GO:0006879	0	16	5	291	1	1	1
+primary_exact_SIFTS	all_structurally_mapped_proteins	UniProt_GO_BP	GO:0006979	0	16	8	291	1	1	1
+primary_exact_SIFTS	all_structurally_mapped_proteins	UniProt_GO_BP	GO:0009314	0	16	6	291	1	1	1
+primary_exact_SIFTS	all_structurally_mapped_proteins	UniProt_GO_BP	GO:0009408	0	16	10	291	1	1	1
+primary_exact_SIFTS	all_structurally_mapped_proteins	UniProt_GO_BP	GO:0015949	0	16	5	291	1	1	1
+primary_exact_SIFTS	all_structurally_mapped_proteins	UniProt_GO_BP	GO:0031564	0	16	6	291	1	1	1
+primary_exact_SIFTS	all_structurally_mapped_proteins	UniProt_GO_BP	GO:0032784	0	16	6	291	1	1	1
+primary_exact_SIFTS	all_structurally_mapped_proteins	UniProt_GO_BP	GO:0036460	0	16	5	291	1	1	1
+primary_exact_SIFTS	all_structurally_mapped_proteins	UniProt_GO_BP	GO:0042128	0	16	5	291	1	1	1
+primary_exact_SIFTS	all_structurally_mapped_proteins	UniProt_GO_BP	GO:0045892	0	16	12	291	1	1	1
+primary_exact_SIFTS	all_structurally_mapped_proteins	UniProt_GO_BP	GO:0051289	0	16	9	291	1	1	1
+primary_exact_SIFTS	all_structurally_mapped_proteins	UniProt_GO_BP	GO:0051301	0	16	5	291	1	1	1
+primary_exact_SIFTS	all_structurally_mapped_proteins	UniProt_GO_MF	GO:0071949	2	16	5	291	0.0257762560687441	0.50519684432954	0.93554971172137
+primary_exact_SIFTS	all_structurally_mapped_proteins	UniProt_GO_MF	GO:0003676	2	16	6	291	0.0374219884688548	0.50519684432954	0.93554971172137
+primary_exact_SIFTS	all_structurally_mapped_proteins	UniProt_GO_MF	GO:0005506	2	16	11	291	0.116651424176537	1	1
+primary_exact_SIFTS	all_structurally_mapped_proteins	UniProt_GO_MF	GO:0051539	2	16	14	291	0.175238629269458	1	1
+primary_exact_SIFTS	all_structurally_mapped_proteins	UniProt_GO_MF	GO:0008270	4	16	42	291	0.185561917462867	1	1
+primary_exact_SIFTS	all_structurally_mapped_proteins	UniProt_GO_MF	GO:0016491	1	16	5	291	0.247821553830854	1	1
+primary_exact_SIFTS	all_structurally_mapped_proteins	UniProt_GO_MF	GO:0005509	1	16	6	291	0.289901466903253	1	1
+primary_exact_SIFTS	all_structurally_mapped_proteins	UniProt_GO_MF	GO:0000987	1	16	7	291	0.329766647708685	1	1
+primary_exact_SIFTS	all_structurally_mapped_proteins	UniProt_GO_MF	GO:0003677	2	16	22	291	0.345098721126067	1	1
+primary_exact_SIFTS	all_structurally_mapped_proteins	UniProt_GO_MF	GO:0003700	1	16	12	291	0.499521652376017	1	1
+primary_exact_SIFTS	all_structurally_mapped_proteins	UniProt_GO_MF	GO:0000287	2	16	47	291	0.76455947725731	1	1
+primary_exact_SIFTS	all_structurally_mapped_proteins	UniProt_GO_MF	GO:0042803	2	16	52	291	0.815955214261019	1	1
+primary_exact_SIFTS	all_structurally_mapped_proteins	UniProt_GO_MF	GO:0042802	2	16	67	291	0.918111429762477	1	1
+primary_exact_SIFTS	all_structurally_mapped_proteins	UniProt_GO_MF	GO:0005524	1	16	44	291	0.932753368480551	1	1
+primary_exact_SIFTS	all_structurally_mapped_proteins	UniProt_GO_MF	GO:0000049	0	16	6	291	1	1	1
+primary_exact_SIFTS	all_structurally_mapped_proteins	UniProt_GO_MF	GO:0000976	0	16	6	291	1	1	1
+primary_exact_SIFTS	all_structurally_mapped_proteins	UniProt_GO_MF	GO:0003723	0	16	9	291	1	1	1
+primary_exact_SIFTS	all_structurally_mapped_proteins	UniProt_GO_MF	GO:0003735	0	16	7	291	1	1	1
+primary_exact_SIFTS	all_structurally_mapped_proteins	UniProt_GO_MF	GO:0003887	0	16	5	291	1	1	1
+primary_exact_SIFTS	all_structurally_mapped_proteins	UniProt_GO_MF	GO:0004222	0	16	5	291	1	1	1
+primary_exact_SIFTS	all_structurally_mapped_proteins	UniProt_GO_MF	GO:0008198	0	16	5	291	1	1	1
+primary_exact_SIFTS	all_structurally_mapped_proteins	UniProt_GO_MF	GO:0009055	0	16	7	291	1	1	1
+primary_exact_SIFTS	all_structurally_mapped_proteins	UniProt_GO_MF	GO:0016887	0	16	22	291	1	1	1
+primary_exact_SIFTS	all_structurally_mapped_proteins	UniProt_GO_MF	GO:0020037	0	16	6	291	1	1	1
+primary_exact_SIFTS	all_structurally_mapped_proteins	UniProt_GO_MF	GO:0030145	0	16	15	291	1	1	1
+primary_exact_SIFTS	all_structurally_mapped_proteins	UniProt_GO_MF	GO:0046872	0	16	12	291	1	1	1
+primary_exact_SIFTS	all_structurally_mapped_proteins	UniProt_GO_MF	GO:0051287	0	16	5	291	1	1	1
+primary_exact_SIFTS	all_structurally_mapped_proteins	UniProt_keyword	Metal-binding	12	16	139	291	0.0225516580820695	0.823283746314806	0.93554971172137
+primary_exact_SIFTS	all_structurally_mapped_proteins	UniProt_keyword	4Fe-4S	3	16	14	291	0.0343133422460731	0.823283746314806	0.93554971172137
+primary_exact_SIFTS	all_structurally_mapped_proteins	UniProt_keyword	Zinc	6	16	49	291	0.0351141219702414	0.823283746314806	0.93554971172137
+primary_exact_SIFTS	all_structurally_mapped_proteins	UniProt_keyword	FAD	2	16	6	291	0.0374219884688548	0.823283746314806	0.93554971172137
+primary_exact_SIFTS	all_structurally_mapped_proteins	UniProt_keyword	Iron-sulfur	3	16	17	291	0.0577941046135335	0.959922616990758	1
+primary_exact_SIFTS	all_structurally_mapped_proteins	UniProt_keyword	Nuclease	2	16	8	291	0.0654492693402789	0.959922616990758	1
+primary_exact_SIFTS	all_structurally_mapped_proteins	UniProt_keyword	Flavoprotein	2	16	9	291	0.0814604179542157	1	1
+primary_exact_SIFTS	all_structurally_mapped_proteins	UniProt_keyword	Repeat	2	16	12	291	0.135537399558574	1	1
+primary_exact_SIFTS	all_structurally_mapped_proteins	UniProt_keyword	Iron	4	16	38	291	0.140950147971426	1	1
+primary_exact_SIFTS	all_structurally_mapped_proteins	UniProt_keyword	Phosphoprotein	2	16	14	291	0.175238629269458	1	1
+primary_exact_SIFTS	all_structurally_mapped_proteins	UniProt_keyword	Manganese	2	16	17	291	0.237955794276183	1	1
+primary_exact_SIFTS	all_structurally_mapped_proteins	UniProt_keyword	2Fe-2S	1	16	5	291	0.247821553830854	1	1
+primary_exact_SIFTS	all_structurally_mapped_proteins	UniProt_keyword	Cobalt	1	16	5	291	0.247821553830854	1	1
+primary_exact_SIFTS	all_structurally_mapped_proteins	UniProt_keyword	Fatty acid metabolism	1	16	5	291	0.247821553830854	1	1
+primary_exact_SIFTS	all_structurally_mapped_proteins	UniProt_keyword	Lipid biosynthesis	1	16	5	291	0.247821553830854	1	1
+primary_exact_SIFTS	all_structurally_mapped_proteins	UniProt_keyword	Lipoprotein	1	16	5	291	0.247821553830854	1	1
+primary_exact_SIFTS	all_structurally_mapped_proteins	UniProt_keyword	Palmitate	1	16	5	291	0.247821553830854	1	1
+primary_exact_SIFTS	all_structurally_mapped_proteins	UniProt_keyword	Isomerase	2	16	18	291	0.259325337758067	1	1
+primary_exact_SIFTS	all_structurally_mapped_proteins	UniProt_keyword	DNA-binding	3	16	33	291	0.267317387945498	1	1
+primary_exact_SIFTS	all_structurally_mapped_proteins	UniProt_keyword	Acetylation	2	16	19	291	0.280791576006837	1	1
+primary_exact_SIFTS	all_structurally_mapped_proteins	UniProt_keyword	S-adenosyl-L-methionine	1	16	6	291	0.289901466903253	1	1
+primary_exact_SIFTS	all_structurally_mapped_proteins	UniProt_keyword	Calcium	1	16	8	291	0.367526273189886	1	1
+primary_exact_SIFTS	all_structurally_mapped_proteins	UniProt_keyword	Electron transport	1	16	8	291	0.367526273189886	1	1
+primary_exact_SIFTS	all_structurally_mapped_proteins	UniProt_keyword	Lipid metabolism	1	16	8	291	0.367526273189886	1	1
+primary_exact_SIFTS	all_structurally_mapped_proteins	UniProt_keyword	tRNA processing	1	16	8	291	0.367526273189886	1	1
+primary_exact_SIFTS	all_structurally_mapped_proteins	UniProt_keyword	Transcription regulation	2	16	24	291	0.387328760582923	1	1
+primary_exact_SIFTS	all_structurally_mapped_proteins	UniProt_keyword	Cytoplasm	5	16	75	291	0.396894829589368	1	1
+primary_exact_SIFTS	all_structurally_mapped_proteins	UniProt_keyword	Allosteric enzyme	1	16	9	291	0.403284505094345	1	1
+primary_exact_SIFTS	all_structurally_mapped_proteins	UniProt_keyword	Amino-acid biosynthesis	1	16	9	291	0.403284505094345	1	1
+primary_exact_SIFTS	all_structurally_mapped_proteins	UniProt_keyword	Cell outer membrane	1	16	9	291	0.403284505094345	1	1
+primary_exact_SIFTS	all_structurally_mapped_proteins	UniProt_keyword	Hydrolase	4	16	60	291	0.42723512152097	1	1
+primary_exact_SIFTS	all_structurally_mapped_proteins	UniProt_keyword	Oxidoreductase	3	16	44	291	0.446252800891868	1	1
+primary_exact_SIFTS	all_structurally_mapped_proteins	UniProt_keyword	Transcription	2	16	27	291	0.448820585639761	1	1
+primary_exact_SIFTS	all_structurally_mapped_proteins	UniProt_keyword	Activator	1	16	11	291	0.469189631307897	1	1
+primary_exact_SIFTS	all_structurally_mapped_proteins	UniProt_keyword	NADP	1	16	11	291	0.469189631307897	1	1
+primary_exact_SIFTS	all_structurally_mapped_proteins	UniProt_keyword	Carbohydrate metabolism	1	16	12	291	0.499521652376017	1	1
+primary_exact_SIFTS	all_structurally_mapped_proteins	UniProt_keyword	Lyase	1	16	19	291	0.670523057101171	1	1
+primary_exact_SIFTS	all_structurally_mapped_proteins	UniProt_keyword	Magnesium	3	16	62	291	0.701557574033983	1	1
+primary_exact_SIFTS	all_structurally_mapped_proteins	UniProt_keyword	Direct protein sequencing	7	16	140	291	0.729885798787226	1	1
+primary_exact_SIFTS	all_structurally_mapped_proteins	UniProt_keyword	Periplasm	1	16	24	291	0.757243471174366	1	1
+primary_exact_SIFTS	all_structurally_mapped_proteins	UniProt_keyword	Nucleotide-binding	3	16	75	291	0.829082163402568	1	1
+primary_exact_SIFTS	all_structurally_mapped_proteins	UniProt_keyword	Signal	1	16	36	291	0.886219609675123	1	1
+primary_exact_SIFTS	all_structurally_mapped_proteins	UniProt_keyword	Transferase	2	16	63	291	0.897334560723794	1	1
+primary_exact_SIFTS	all_structurally_mapped_proteins	UniProt_keyword	Transport	1	16	39	291	0.906395612660247	1	1
+primary_exact_SIFTS	all_structurally_mapped_proteins	UniProt_keyword	Membrane	1	16	52	291	0.960960196964459	1	1
+primary_exact_SIFTS	all_structurally_mapped_proteins	UniProt_keyword	ATP-binding	1	16	63	291	0.982090304204888	1	1
+primary_exact_SIFTS	all_structurally_mapped_proteins	UniProt_keyword	3D-structure	16	16	291	291	1	1	1
+primary_exact_SIFTS	all_structurally_mapped_proteins	UniProt_keyword	Acyltransferase	0	16	6	291	1	1	1
+primary_exact_SIFTS	all_structurally_mapped_proteins	UniProt_keyword	Antibiotic resistance	0	16	9	291	1	1	1
+primary_exact_SIFTS	all_structurally_mapped_proteins	UniProt_keyword	Cell cycle	0	16	5	291	1	1	1
+primary_exact_SIFTS	all_structurally_mapped_proteins	UniProt_keyword	Cell division	0	16	5	291	1	1	1
+primary_exact_SIFTS	all_structurally_mapped_proteins	UniProt_keyword	Cell inner membrane	0	16	40	291	1	1	1
+primary_exact_SIFTS	all_structurally_mapped_proteins	UniProt_keyword	Cell membrane	0	16	43	291	1	1	1
+primary_exact_SIFTS	all_structurally_mapped_proteins	UniProt_keyword	Chaperone	0	16	6	291	1	1	1
+primary_exact_SIFTS	all_structurally_mapped_proteins	UniProt_keyword	Copper	0	16	5	291	1	1	1
+primary_exact_SIFTS	all_structurally_mapped_proteins	UniProt_keyword	DNA damage	0	16	11	291	1	1	1
+primary_exact_SIFTS	all_structurally_mapped_proteins	UniProt_keyword	DNA repair	0	16	11	291	1	1	1
+primary_exact_SIFTS	all_structurally_mapped_proteins	UniProt_keyword	DNA replication	0	16	8	291	1	1	1
+primary_exact_SIFTS	all_structurally_mapped_proteins	UniProt_keyword	DNA-directed DNA polymerase	0	16	5	291	1	1	1
+primary_exact_SIFTS	all_structurally_mapped_proteins	UniProt_keyword	Disulfide bond	0	16	7	291	1	1	1
+primary_exact_SIFTS	all_structurally_mapped_proteins	UniProt_keyword	Helicase	0	16	5	291	1	1	1
+primary_exact_SIFTS	all_structurally_mapped_proteins	UniProt_keyword	Heme	0	16	5	291	1	1	1
+primary_exact_SIFTS	all_structurally_mapped_proteins	UniProt_keyword	Ion transport	0	16	12	291	1	1	1
+primary_exact_SIFTS	all_structurally_mapped_proteins	UniProt_keyword	Iron transport	0	16	5	291	1	1	1
+primary_exact_SIFTS	all_structurally_mapped_proteins	UniProt_keyword	Kinase	0	16	14	291	1	1	1
+primary_exact_SIFTS	all_structurally_mapped_proteins	UniProt_keyword	Ligase	0	16	14	291	1	1	1
+primary_exact_SIFTS	all_structurally_mapped_proteins	UniProt_keyword	Metalloprotease	0	16	9	291	1	1	1
+primary_exact_SIFTS	all_structurally_mapped_proteins	UniProt_keyword	Methyltransferase	0	16	5	291	1	1	1
+primary_exact_SIFTS	all_structurally_mapped_proteins	UniProt_keyword	Molybdenum	0	16	5	291	1	1	1
+primary_exact_SIFTS	all_structurally_mapped_proteins	UniProt_keyword	Multifunctional enzyme	0	16	6	291	1	1	1
+primary_exact_SIFTS	all_structurally_mapped_proteins	UniProt_keyword	NAD	0	16	14	291	1	1	1
+primary_exact_SIFTS	all_structurally_mapped_proteins	UniProt_keyword	Nucleotidyltransferase	0	16	12	291	1	1	1
+primary_exact_SIFTS	all_structurally_mapped_proteins	UniProt_keyword	Peptide transport	0	16	5	291	1	1	1
+primary_exact_SIFTS	all_structurally_mapped_proteins	UniProt_keyword	Protease	0	16	11	291	1	1	1
+primary_exact_SIFTS	all_structurally_mapped_proteins	UniProt_keyword	Protein transport	0	16	5	291	1	1	1
+primary_exact_SIFTS	all_structurally_mapped_proteins	UniProt_keyword	RNA-binding	0	16	17	291	1	1	1
+primary_exact_SIFTS	all_structurally_mapped_proteins	UniProt_keyword	Reference proteome	16	16	291	291	1	1	1
+primary_exact_SIFTS	all_structurally_mapped_proteins	UniProt_keyword	Repressor	0	16	12	291	1	1	1
+primary_exact_SIFTS	all_structurally_mapped_proteins	UniProt_keyword	Ribonucleoprotein	0	16	7	291	1	1	1
+primary_exact_SIFTS	all_structurally_mapped_proteins	UniProt_keyword	Ribosomal protein	0	16	7	291	1	1	1
+primary_exact_SIFTS	all_structurally_mapped_proteins	UniProt_keyword	Stress response	0	16	14	291	1	1	1
+primary_exact_SIFTS	all_structurally_mapped_proteins	UniProt_keyword	Translocase	0	16	10	291	1	1	1
+primary_exact_SIFTS	all_structurally_mapped_proteins	UniProt_keyword	Transmembrane	0	16	26	291	1	1	1
+primary_exact_SIFTS	all_structurally_mapped_proteins	UniProt_keyword	Transmembrane beta strand	0	16	6	291	1	1	1
+primary_exact_SIFTS	all_structurally_mapped_proteins	UniProt_keyword	Transmembrane helix	0	16	20	291	1	1	1
+primary_exact_SIFTS	all_structurally_mapped_proteins	UniProt_keyword	Tricarboxylic acid cycle	0	16	8	291	1	1	1
+primary_exact_SIFTS	all_structurally_mapped_proteins	UniProt_keyword	Two-component regulatory system	0	16	5	291	1	1	1
+primary_exact_SIFTS	all_structurally_mapped_proteins	UniProt_keyword	rRNA-binding	0	16	6	291	1	1	1
+primary_exact_SIFTS	source_annotated_proteins_only	KEGG	eco02026	2	11	6	190	0.0403591553585922	1	1
+primary_exact_SIFTS	source_annotated_proteins_only	KEGG	eco00230	2	11	13	190	0.167355574391464	1	1
+primary_exact_SIFTS	source_annotated_proteins_only	KEGG	eco01232	2	11	13	190	0.167355574391464	1	1
+primary_exact_SIFTS	source_annotated_proteins_only	KEGG	eco00053	1	11	5	190	0.260276848922248	1	1
+primary_exact_SIFTS	source_annotated_proteins_only	KEGG	eco00010	1	11	6	190	0.304260387634979	1	1
+primary_exact_SIFTS	source_annotated_proteins_only	KEGG	eco00020	1	11	6	190	0.304260387634979	1	1
+primary_exact_SIFTS	source_annotated_proteins_only	KEGG	eco00040	1	11	6	190	0.304260387634979	1	1
+primary_exact_SIFTS	source_annotated_proteins_only	KEGG	eco00650	1	11	6	190	0.304260387634979	1	1
+primary_exact_SIFTS	source_annotated_proteins_only	KEGG	eco00710	1	11	6	190	0.304260387634979	1	1
+primary_exact_SIFTS	source_annotated_proteins_only	KEGG	eco02024	1	11	6	190	0.304260387634979	1	1
+primary_exact_SIFTS	source_annotated_proteins_only	KEGG	eco01230	1	11	9	190	0.42233362250857	1	1
+primary_exact_SIFTS	source_annotated_proteins_only	KEGG	eco01120	3	11	44	190	0.489236732183097	1	1
+primary_exact_SIFTS	source_annotated_proteins_only	KEGG	eco00620	1	11	13	190	0.551446390075402	1	1
+primary_exact_SIFTS	source_annotated_proteins_only	KEGG	eco01110	3	11	49	190	0.573756588096103	1	1
+primary_exact_SIFTS	source_annotated_proteins_only	KEGG	eco01100	7	11	122	190	0.650592034680418	1	1
+primary_exact_SIFTS	source_annotated_proteins_only	KEGG	eco02020	1	11	17	190	0.65377006855436	1	1
+primary_exact_SIFTS	source_annotated_proteins_only	KEGG	eco01200	1	11	18	190	0.675784688472869	1	1
+primary_exact_SIFTS	source_annotated_proteins_only	KEGG	eco01240	1	11	19	190	0.696519388628674	1	1
+primary_exact_SIFTS	source_annotated_proteins_only	KEGG	eco00030	0	11	5	190	1	1	1
+primary_exact_SIFTS	source_annotated_proteins_only	KEGG	eco00051	0	11	6	190	1	1	1
+primary_exact_SIFTS	source_annotated_proteins_only	KEGG	eco00190	0	11	6	190	1	1	1
+primary_exact_SIFTS	source_annotated_proteins_only	KEGG	eco00240	0	11	11	190	1	1	1
+primary_exact_SIFTS	source_annotated_proteins_only	KEGG	eco00250	0	11	5	190	1	1	1
+primary_exact_SIFTS	source_annotated_proteins_only	KEGG	eco00480	0	11	6	190	1	1	1
+primary_exact_SIFTS	source_annotated_proteins_only	KEGG	eco00520	0	11	6	190	1	1	1
+primary_exact_SIFTS	source_annotated_proteins_only	KEGG	eco00630	0	11	7	190	1	1	1
+primary_exact_SIFTS	source_annotated_proteins_only	KEGG	eco00640	0	11	5	190	1	1	1
+primary_exact_SIFTS	source_annotated_proteins_only	KEGG	eco00680	0	11	5	190	1	1	1
+primary_exact_SIFTS	source_annotated_proteins_only	KEGG	eco00720	0	11	7	190	1	1	1
+primary_exact_SIFTS	source_annotated_proteins_only	KEGG	eco00910	0	11	5	190	1	1	1
+primary_exact_SIFTS	source_annotated_proteins_only	KEGG	eco01250	0	11	5	190	1	1	1
+primary_exact_SIFTS	source_annotated_proteins_only	KEGG	eco01501	0	11	6	190	1	1	1
+primary_exact_SIFTS	source_annotated_proteins_only	KEGG	eco02010	0	11	14	190	1	1	1
+primary_exact_SIFTS	source_annotated_proteins_only	KEGG	eco03010	0	11	7	190	1	1	1
+primary_exact_SIFTS	source_annotated_proteins_only	KEGG	eco03018	0	11	7	190	1	1	1
+primary_exact_SIFTS	source_annotated_proteins_only	KEGG	eco03440	0	11	5	190	1	1	1
+primary_exact_SIFTS	source_annotated_proteins_only	UniProt_GO_BP	GO:0009410	2	16	7	273	0.0569999165140931	0.880884618035684	1
+primary_exact_SIFTS	source_annotated_proteins_only	UniProt_GO_BP	GO:0006351	2	16	8	273	0.0734070515029736	0.880884618035684	1
+primary_exact_SIFTS	source_annotated_proteins_only	UniProt_GO_BP	GO:0045893	2	16	13	273	0.172112849531369	1	1
+primary_exact_SIFTS	source_annotated_proteins_only	UniProt_GO_BP	GO:0005975	1	16	5	273	0.262349534589209	1	1
+primary_exact_SIFTS	source_annotated_proteins_only	UniProt_GO_BP	GO:0019645	1	16	5	273	0.262349534589209	1	1
+primary_exact_SIFTS	source_annotated_proteins_only	UniProt_GO_BP	GO:0009061	1	16	7	273	0.347953110316907	1	1
+primary_exact_SIFTS	source_annotated_proteins_only	UniProt_GO_BP	GO:0006974	1	16	24	273	0.780505771368033	1	1
+primary_exact_SIFTS	source_annotated_proteins_only	UniProt_GO_BP	GO:0002181	0	16	7	273	1	1	1
+primary_exact_SIFTS	source_annotated_proteins_only	UniProt_GO_BP	GO:0006099	0	16	6	273	1	1	1
+primary_exact_SIFTS	source_annotated_proteins_only	UniProt_GO_BP	GO:0006261	0	16	7	273	1	1	1
+primary_exact_SIFTS	source_annotated_proteins_only	UniProt_GO_BP	GO:0006355	0	16	11	273	1	1	1
+primary_exact_SIFTS	source_annotated_proteins_only	UniProt_GO_BP	GO:0006508	0	16	9	273	1	1	1
+primary_exact_SIFTS	source_annotated_proteins_only	UniProt_GO_BP	GO:0006879	0	16	5	273	1	1	1
+primary_exact_SIFTS	source_annotated_proteins_only	UniProt_GO_BP	GO:0006979	0	16	8	273	1	1	1
+primary_exact_SIFTS	source_annotated_proteins_only	UniProt_GO_BP	GO:0009314	0	16	6	273	1	1	1
+primary_exact_SIFTS	source_annotated_proteins_only	UniProt_GO_BP	GO:0009408	0	16	10	273	1	1	1
+primary_exact_SIFTS	source_annotated_proteins_only	UniProt_GO_BP	GO:0015949	0	16	5	273	1	1	1
+primary_exact_SIFTS	source_annotated_proteins_only	UniProt_GO_BP	GO:0031564	0	16	6	273	1	1	1
+primary_exact_SIFTS	source_annotated_proteins_only	UniProt_GO_BP	GO:0032784	0	16	6	273	1	1	1
+primary_exact_SIFTS	source_annotated_proteins_only	UniProt_GO_BP	GO:0036460	0	16	5	273	1	1	1
+primary_exact_SIFTS	source_annotated_proteins_only	UniProt_GO_BP	GO:0042128	0	16	5	273	1	1	1
+primary_exact_SIFTS	source_annotated_proteins_only	UniProt_GO_BP	GO:0045892	0	16	12	273	1	1	1
+primary_exact_SIFTS	source_annotated_proteins_only	UniProt_GO_BP	GO:0051289	0	16	9	273	1	1	1
+primary_exact_SIFTS	source_annotated_proteins_only	UniProt_GO_BP	GO:0051301	0	16	5	273	1	1	1
+primary_exact_SIFTS	source_annotated_proteins_only	UniProt_GO_MF	GO:0071949	2	15	5	284	0.023795840219032	0.467118752981129	1
+primary_exact_SIFTS	source_annotated_proteins_only	UniProt_GO_MF	GO:0003676	2	15	6	284	0.0346013891097132	0.467118752981129	1
+primary_exact_SIFTS	source_annotated_proteins_only	UniProt_GO_MF	GO:0005506	2	15	11	284	0.108693276840806	0.894710102434907	1
+primary_exact_SIFTS	source_annotated_proteins_only	UniProt_GO_MF	GO:0051539	2	15	14	284	0.164014020299341	0.894710102434907	1
+primary_exact_SIFTS	source_annotated_proteins_only	UniProt_GO_MF	GO:0008270	4	15	42	284	0.165687056006464	0.894710102434907	1
+primary_exact_SIFTS	source_annotated_proteins_only	UniProt_GO_MF	GO:0016491	1	15	5	284	0.239134993111893	0.979955733595437	1
+primary_exact_SIFTS	source_annotated_proteins_only	UniProt_GO_MF	GO:0005509	1	15	6	284	0.280041713912329	0.979955733595437	1
+primary_exact_SIFTS	source_annotated_proteins_only	UniProt_GO_MF	GO:0000987	1	15	7	284	0.318888384024973	0.979955733595437	1
+primary_exact_SIFTS	source_annotated_proteins_only	UniProt_GO_MF	GO:0003677	2	15	22	284	0.326651911198479	0.979955733595437	1
+primary_exact_SIFTS	source_annotated_proteins_only	UniProt_GO_MF	GO:0003700	1	15	12	284	0.485461176870001	1	1
+primary_exact_SIFTS	source_annotated_proteins_only	UniProt_GO_MF	GO:0000287	2	15	47	284	0.744372848508567	1	1
+primary_exact_SIFTS	source_annotated_proteins_only	UniProt_GO_MF	GO:0042803	2	15	52	284	0.797788215019262	1	1
+primary_exact_SIFTS	source_annotated_proteins_only	UniProt_GO_MF	GO:0042802	2	15	67	284	0.906657993118738	1	1
+primary_exact_SIFTS	source_annotated_proteins_only	UniProt_GO_MF	GO:0005524	1	15	44	284	0.925386988756488	1	1
+primary_exact_SIFTS	source_annotated_proteins_only	UniProt_GO_MF	GO:0000049	0	15	6	284	1	1	1
+primary_exact_SIFTS	source_annotated_proteins_only	UniProt_GO_MF	GO:0000976	0	15	6	284	1	1	1
+primary_exact_SIFTS	source_annotated_proteins_only	UniProt_GO_MF	GO:0003723	0	15	9	284	1	1	1
+primary_exact_SIFTS	source_annotated_proteins_only	UniProt_GO_MF	GO:0003735	0	15	7	284	1	1	1
+primary_exact_SIFTS	source_annotated_proteins_only	UniProt_GO_MF	GO:0003887	0	15	5	284	1	1	1
+primary_exact_SIFTS	source_annotated_proteins_only	UniProt_GO_MF	GO:0004222	0	15	5	284	1	1	1
+primary_exact_SIFTS	source_annotated_proteins_only	UniProt_GO_MF	GO:0008198	0	15	5	284	1	1	1
+primary_exact_SIFTS	source_annotated_proteins_only	UniProt_GO_MF	GO:0009055	0	15	7	284	1	1	1
+primary_exact_SIFTS	source_annotated_proteins_only	UniProt_GO_MF	GO:0016887	0	15	22	284	1	1	1
+primary_exact_SIFTS	source_annotated_proteins_only	UniProt_GO_MF	GO:0020037	0	15	6	284	1	1	1
+primary_exact_SIFTS	source_annotated_proteins_only	UniProt_GO_MF	GO:0030145	0	15	15	284	1	1	1
+primary_exact_SIFTS	source_annotated_proteins_only	UniProt_GO_MF	GO:0046872	0	15	12	284	1	1	1
+primary_exact_SIFTS	source_annotated_proteins_only	UniProt_GO_MF	GO:0051287	0	15	5	284	1	1	1
+primary_exact_SIFTS	source_annotated_proteins_only	UniProt_keyword	Metal-binding	12	16	139	291	0.0225516580820695	0.823283746314806	1
+primary_exact_SIFTS	source_annotated_proteins_only	UniProt_keyword	4Fe-4S	3	16	14	291	0.0343133422460731	0.823283746314806	1
+primary_exact_SIFTS	source_annotated_proteins_only	UniProt_keyword	Zinc	6	16	49	291	0.0351141219702414	0.823283746314806	1
+primary_exact_SIFTS	source_annotated_proteins_only	UniProt_keyword	FAD	2	16	6	291	0.0374219884688548	0.823283746314806	1
+primary_exact_SIFTS	source_annotated_proteins_only	UniProt_keyword	Iron-sulfur	3	16	17	291	0.0577941046135335	0.959922616990758	1
+primary_exact_SIFTS	source_annotated_proteins_only	UniProt_keyword	Nuclease	2	16	8	291	0.0654492693402789	0.959922616990758	1
+primary_exact_SIFTS	source_annotated_proteins_only	UniProt_keyword	Flavoprotein	2	16	9	291	0.0814604179542157	1	1
+primary_exact_SIFTS	source_annotated_proteins_only	UniProt_keyword	Repeat	2	16	12	291	0.135537399558574	1	1
+primary_exact_SIFTS	source_annotated_proteins_only	UniProt_keyword	Iron	4	16	38	291	0.140950147971426	1	1
+primary_exact_SIFTS	source_annotated_proteins_only	UniProt_keyword	Phosphoprotein	2	16	14	291	0.175238629269458	1	1
+primary_exact_SIFTS	source_annotated_proteins_only	UniProt_keyword	Manganese	2	16	17	291	0.237955794276183	1	1
+primary_exact_SIFTS	source_annotated_proteins_only	UniProt_keyword	2Fe-2S	1	16	5	291	0.247821553830854	1	1
+primary_exact_SIFTS	source_annotated_proteins_only	UniProt_keyword	Cobalt	1	16	5	291	0.247821553830854	1	1
+primary_exact_SIFTS	source_annotated_proteins_only	UniProt_keyword	Fatty acid metabolism	1	16	5	291	0.247821553830854	1	1
+primary_exact_SIFTS	source_annotated_proteins_only	UniProt_keyword	Lipid biosynthesis	1	16	5	291	0.247821553830854	1	1
+primary_exact_SIFTS	source_annotated_proteins_only	UniProt_keyword	Lipoprotein	1	16	5	291	0.247821553830854	1	1
+primary_exact_SIFTS	source_annotated_proteins_only	UniProt_keyword	Palmitate	1	16	5	291	0.247821553830854	1	1
+primary_exact_SIFTS	source_annotated_proteins_only	UniProt_keyword	Isomerase	2	16	18	291	0.259325337758067	1	1
+primary_exact_SIFTS	source_annotated_proteins_only	UniProt_keyword	DNA-binding	3	16	33	291	0.267317387945498	1	1
+primary_exact_SIFTS	source_annotated_proteins_only	UniProt_keyword	Acetylation	2	16	19	291	0.280791576006837	1	1
+primary_exact_SIFTS	source_annotated_proteins_only	UniProt_keyword	S-adenosyl-L-methionine	1	16	6	291	0.289901466903253	1	1
+primary_exact_SIFTS	source_annotated_proteins_only	UniProt_keyword	Calcium	1	16	8	291	0.367526273189886	1	1
+primary_exact_SIFTS	source_annotated_proteins_only	UniProt_keyword	Electron transport	1	16	8	291	0.367526273189886	1	1
+primary_exact_SIFTS	source_annotated_proteins_only	UniProt_keyword	Lipid metabolism	1	16	8	291	0.367526273189886	1	1
+primary_exact_SIFTS	source_annotated_proteins_only	UniProt_keyword	tRNA processing	1	16	8	291	0.367526273189886	1	1
+primary_exact_SIFTS	source_annotated_proteins_only	UniProt_keyword	Transcription regulation	2	16	24	291	0.387328760582923	1	1
+primary_exact_SIFTS	source_annotated_proteins_only	UniProt_keyword	Cytoplasm	5	16	75	291	0.396894829589368	1	1
+primary_exact_SIFTS	source_annotated_proteins_only	UniProt_keyword	Allosteric enzyme	1	16	9	291	0.403284505094345	1	1
+primary_exact_SIFTS	source_annotated_proteins_only	UniProt_keyword	Amino-acid biosynthesis	1	16	9	291	0.403284505094345	1	1
+primary_exact_SIFTS	source_annotated_proteins_only	UniProt_keyword	Cell outer membrane	1	16	9	291	0.403284505094345	1	1
+primary_exact_SIFTS	source_annotated_proteins_only	UniProt_keyword	Hydrolase	4	16	60	291	0.42723512152097	1	1
+primary_exact_SIFTS	source_annotated_proteins_only	UniProt_keyword	Oxidoreductase	3	16	44	291	0.446252800891868	1	1
+primary_exact_SIFTS	source_annotated_proteins_only	UniProt_keyword	Transcription	2	16	27	291	0.448820585639761	1	1
+primary_exact_SIFTS	source_annotated_proteins_only	UniProt_keyword	Activator	1	16	11	291	0.469189631307897	1	1
+primary_exact_SIFTS	source_annotated_proteins_only	UniProt_keyword	NADP	1	16	11	291	0.469189631307897	1	1
+primary_exact_SIFTS	source_annotated_proteins_only	UniProt_keyword	Carbohydrate metabolism	1	16	12	291	0.499521652376017	1	1
+primary_exact_SIFTS	source_annotated_proteins_only	UniProt_keyword	Lyase	1	16	19	291	0.670523057101171	1	1
+primary_exact_SIFTS	source_annotated_proteins_only	UniProt_keyword	Magnesium	3	16	62	291	0.701557574033983	1	1
+primary_exact_SIFTS	source_annotated_proteins_only	UniProt_keyword	Direct protein sequencing	7	16	140	291	0.729885798787226	1	1
+primary_exact_SIFTS	source_annotated_proteins_only	UniProt_keyword	Periplasm	1	16	24	291	0.757243471174366	1	1
+primary_exact_SIFTS	source_annotated_proteins_only	UniProt_keyword	Nucleotide-binding	3	16	75	291	0.829082163402568	1	1
+primary_exact_SIFTS	source_annotated_proteins_only	UniProt_keyword	Signal	1	16	36	291	0.886219609675123	1	1
+primary_exact_SIFTS	source_annotated_proteins_only	UniProt_keyword	Transferase	2	16	63	291	0.897334560723794	1	1
+primary_exact_SIFTS	source_annotated_proteins_only	UniProt_keyword	Transport	1	16	39	291	0.906395612660247	1	1
+primary_exact_SIFTS	source_annotated_proteins_only	UniProt_keyword	Membrane	1	16	52	291	0.960960196964459	1	1
+primary_exact_SIFTS	source_annotated_proteins_only	UniProt_keyword	ATP-binding	1	16	63	291	0.982090304204888	1	1
+primary_exact_SIFTS	source_annotated_proteins_only	UniProt_keyword	3D-structure	16	16	291	291	1	1	1
+primary_exact_SIFTS	source_annotated_proteins_only	UniProt_keyword	Acyltransferase	0	16	6	291	1	1	1
+primary_exact_SIFTS	source_annotated_proteins_only	UniProt_keyword	Antibiotic resistance	0	16	9	291	1	1	1
+primary_exact_SIFTS	source_annotated_proteins_only	UniProt_keyword	Cell cycle	0	16	5	291	1	1	1
+primary_exact_SIFTS	source_annotated_proteins_only	UniProt_keyword	Cell division	0	16	5	291	1	1	1
+primary_exact_SIFTS	source_annotated_proteins_only	UniProt_keyword	Cell inner membrane	0	16	40	291	1	1	1
+primary_exact_SIFTS	source_annotated_proteins_only	UniProt_keyword	Cell membrane	0	16	43	291	1	1	1
+primary_exact_SIFTS	source_annotated_proteins_only	UniProt_keyword	Chaperone	0	16	6	291	1	1	1
+primary_exact_SIFTS	source_annotated_proteins_only	UniProt_keyword	Copper	0	16	5	291	1	1	1
+primary_exact_SIFTS	source_annotated_proteins_only	UniProt_keyword	DNA damage	0	16	11	291	1	1	1
+primary_exact_SIFTS	source_annotated_proteins_only	UniProt_keyword	DNA repair	0	16	11	291	1	1	1
+primary_exact_SIFTS	source_annotated_proteins_only	UniProt_keyword	DNA replication	0	16	8	291	1	1	1
+primary_exact_SIFTS	source_annotated_proteins_only	UniProt_keyword	DNA-directed DNA polymerase	0	16	5	291	1	1	1
+primary_exact_SIFTS	source_annotated_proteins_only	UniProt_keyword	Disulfide bond	0	16	7	291	1	1	1
+primary_exact_SIFTS	source_annotated_proteins_only	UniProt_keyword	Helicase	0	16	5	291	1	1	1
+primary_exact_SIFTS	source_annotated_proteins_only	UniProt_keyword	Heme	0	16	5	291	1	1	1
+primary_exact_SIFTS	source_annotated_proteins_only	UniProt_keyword	Ion transport	0	16	12	291	1	1	1
+primary_exact_SIFTS	source_annotated_proteins_only	UniProt_keyword	Iron transport	0	16	5	291	1	1	1
+primary_exact_SIFTS	source_annotated_proteins_only	UniProt_keyword	Kinase	0	16	14	291	1	1	1
+primary_exact_SIFTS	source_annotated_proteins_only	UniProt_keyword	Ligase	0	16	14	291	1	1	1
+primary_exact_SIFTS	source_annotated_proteins_only	UniProt_keyword	Metalloprotease	0	16	9	291	1	1	1
+primary_exact_SIFTS	source_annotated_proteins_only	UniProt_keyword	Methyltransferase	0	16	5	291	1	1	1
+primary_exact_SIFTS	source_annotated_proteins_only	UniProt_keyword	Molybdenum	0	16	5	291	1	1	1
+primary_exact_SIFTS	source_annotated_proteins_only	UniProt_keyword	Multifunctional enzyme	0	16	6	291	1	1	1
+primary_exact_SIFTS	source_annotated_proteins_only	UniProt_keyword	NAD	0	16	14	291	1	1	1
+primary_exact_SIFTS	source_annotated_proteins_only	UniProt_keyword	Nucleotidyltransferase	0	16	12	291	1	1	1
+primary_exact_SIFTS	source_annotated_proteins_only	UniProt_keyword	Peptide transport	0	16	5	291	1	1	1
+primary_exact_SIFTS	source_annotated_proteins_only	UniProt_keyword	Protease	0	16	11	291	1	1	1
+primary_exact_SIFTS	source_annotated_proteins_only	UniProt_keyword	Protein transport	0	16	5	291	1	1	1
+primary_exact_SIFTS	source_annotated_proteins_only	UniProt_keyword	RNA-binding	0	16	17	291	1	1	1
+primary_exact_SIFTS	source_annotated_proteins_only	UniProt_keyword	Reference proteome	16	16	291	291	1	1	1
+primary_exact_SIFTS	source_annotated_proteins_only	UniProt_keyword	Repressor	0	16	12	291	1	1	1
+primary_exact_SIFTS	source_annotated_proteins_only	UniProt_keyword	Ribonucleoprotein	0	16	7	291	1	1	1
+primary_exact_SIFTS	source_annotated_proteins_only	UniProt_keyword	Ribosomal protein	0	16	7	291	1	1	1
+primary_exact_SIFTS	source_annotated_proteins_only	UniProt_keyword	Stress response	0	16	14	291	1	1	1
+primary_exact_SIFTS	source_annotated_proteins_only	UniProt_keyword	Translocase	0	16	10	291	1	1	1
+primary_exact_SIFTS	source_annotated_proteins_only	UniProt_keyword	Transmembrane	0	16	26	291	1	1	1
+primary_exact_SIFTS	source_annotated_proteins_only	UniProt_keyword	Transmembrane beta strand	0	16	6	291	1	1	1
+primary_exact_SIFTS	source_annotated_proteins_only	UniProt_keyword	Transmembrane helix	0	16	20	291	1	1	1
+primary_exact_SIFTS	source_annotated_proteins_only	UniProt_keyword	Tricarboxylic acid cycle	0	16	8	291	1	1	1
+primary_exact_SIFTS	source_annotated_proteins_only	UniProt_keyword	Two-component regulatory system	0	16	5	291	1	1	1
+primary_exact_SIFTS	source_annotated_proteins_only	UniProt_keyword	rRNA-binding	0	16	6	291	1	1	1
+sensitivity_all_public_structure	all_structurally_mapped_proteins	KEGG	eco02026	2	16	6	296	0.0362480427775331	1	0.916557653089052
+sensitivity_all_public_structure	all_structurally_mapped_proteins	KEGG	eco00230	2	16	13	296	0.150821479148519	1	1
+sensitivity_all_public_structure	all_structurally_mapped_proteins	KEGG	eco01232	2	16	13	296	0.150821479148519	1	1
+sensitivity_all_public_structure	all_structurally_mapped_proteins	KEGG	eco00053	1	16	5	296	0.24406517641041	1	1
+sensitivity_all_public_structure	all_structurally_mapped_proteins	KEGG	eco00010	1	16	6	296	0.285628603136985	1	1
+sensitivity_all_public_structure	all_structurally_mapped_proteins	KEGG	eco00020	1	16	6	296	0.285628603136985	1	1
+sensitivity_all_public_structure	all_structurally_mapped_proteins	KEGG	eco00040	1	16	6	296	0.285628603136985	1	1
+sensitivity_all_public_structure	all_structurally_mapped_proteins	KEGG	eco00650	1	16	6	296	0.285628603136985	1	1
+sensitivity_all_public_structure	all_structurally_mapped_proteins	KEGG	eco00710	1	16	6	296	0.285628603136985	1	1
+sensitivity_all_public_structure	all_structurally_mapped_proteins	KEGG	eco02024	1	16	6	296	0.285628603136985	1	1
+sensitivity_all_public_structure	all_structurally_mapped_proteins	KEGG	eco01230	1	16	9	296	0.397831764388695	1	1
+sensitivity_all_public_structure	all_structurally_mapped_proteins	KEGG	eco01120	3	16	44	296	0.434243085623898	1	1
+sensitivity_all_public_structure	all_structurally_mapped_proteins	KEGG	eco01110	3	16	49	296	0.511964334815274	1	1
+sensitivity_all_public_structure	all_structurally_mapped_proteins	KEGG	eco01100	7	16	122	296	0.514014436888698	1	1
+sensitivity_all_public_structure	all_structurally_mapped_proteins	KEGG	eco00620	1	16	13	296	0.521891084898746	1	1
+sensitivity_all_public_structure	all_structurally_mapped_proteins	KEGG	eco02020	1	16	17	296	0.621670988578455	1	1
+sensitivity_all_public_structure	all_structurally_mapped_proteins	KEGG	eco01200	1	16	18	296	0.643367275971805	1	1
+sensitivity_all_public_structure	all_structurally_mapped_proteins	KEGG	eco01240	1	16	19	296	0.663892900376305	1	1
+sensitivity_all_public_structure	all_structurally_mapped_proteins	KEGG	eco00030	0	16	5	296	1	1	1
+sensitivity_all_public_structure	all_structurally_mapped_proteins	KEGG	eco00051	0	16	6	296	1	1	1
+sensitivity_all_public_structure	all_structurally_mapped_proteins	KEGG	eco00190	0	16	6	296	1	1	1
+sensitivity_all_public_structure	all_structurally_mapped_proteins	KEGG	eco00240	0	16	11	296	1	1	1
+sensitivity_all_public_structure	all_structurally_mapped_proteins	KEGG	eco00250	0	16	5	296	1	1	1
+sensitivity_all_public_structure	all_structurally_mapped_proteins	KEGG	eco00480	0	16	6	296	1	1	1
+sensitivity_all_public_structure	all_structurally_mapped_proteins	KEGG	eco00520	0	16	6	296	1	1	1
+sensitivity_all_public_structure	all_structurally_mapped_proteins	KEGG	eco00630	0	16	7	296	1	1	1
+sensitivity_all_public_structure	all_structurally_mapped_proteins	KEGG	eco00640	0	16	5	296	1	1	1
+sensitivity_all_public_structure	all_structurally_mapped_proteins	KEGG	eco00680	0	16	5	296	1	1	1
+sensitivity_all_public_structure	all_structurally_mapped_proteins	KEGG	eco00720	0	16	7	296	1	1	1
+sensitivity_all_public_structure	all_structurally_mapped_proteins	KEGG	eco00910	0	16	5	296	1	1	1
+sensitivity_all_public_structure	all_structurally_mapped_proteins	KEGG	eco01250	0	16	5	296	1	1	1
+sensitivity_all_public_structure	all_structurally_mapped_proteins	KEGG	eco01501	0	16	6	296	1	1	1
+sensitivity_all_public_structure	all_structurally_mapped_proteins	KEGG	eco02010	0	16	14	296	1	1	1
+sensitivity_all_public_structure	all_structurally_mapped_proteins	KEGG	eco03010	0	16	10	296	1	1	1
+sensitivity_all_public_structure	all_structurally_mapped_proteins	KEGG	eco03018	0	16	8	296	1	1	1
+sensitivity_all_public_structure	all_structurally_mapped_proteins	KEGG	eco03440	0	16	5	296	1	1	1
+sensitivity_all_public_structure	all_structurally_mapped_proteins	UniProt_GO_BP	GO:0009410	2	16	7	296	0.0491470372788841	0.761602263368067	1
+sensitivity_all_public_structure	all_structurally_mapped_proteins	UniProt_GO_BP	GO:0006351	2	16	8	296	0.0634668552806722	0.761602263368067	1
+sensitivity_all_public_structure	all_structurally_mapped_proteins	UniProt_GO_BP	GO:0045893	2	16	13	296	0.150821479148519	1	1
+sensitivity_all_public_structure	all_structurally_mapped_proteins	UniProt_GO_BP	GO:0005975	1	16	5	296	0.24406517641041	1	1
+sensitivity_all_public_structure	all_structurally_mapped_proteins	UniProt_GO_BP	GO:0019645	1	16	5	296	0.24406517641041	1	1
+sensitivity_all_public_structure	all_structurally_mapped_proteins	UniProt_GO_BP	GO:0009061	1	16	7	296	0.325042197446669	1	1
+sensitivity_all_public_structure	all_structurally_mapped_proteins	UniProt_GO_BP	GO:0006974	1	16	24	296	0.750936905292936	1	1
+sensitivity_all_public_structure	all_structurally_mapped_proteins	UniProt_GO_BP	GO:0002181	0	16	10	296	1	1	1
+sensitivity_all_public_structure	all_structurally_mapped_proteins	UniProt_GO_BP	GO:0006099	0	16	6	296	1	1	1
+sensitivity_all_public_structure	all_structurally_mapped_proteins	UniProt_GO_BP	GO:0006261	0	16	7	296	1	1	1
+sensitivity_all_public_structure	all_structurally_mapped_proteins	UniProt_GO_BP	GO:0006355	0	16	11	296	1	1	1
+sensitivity_all_public_structure	all_structurally_mapped_proteins	UniProt_GO_BP	GO:0006508	0	16	9	296	1	1	1
+sensitivity_all_public_structure	all_structurally_mapped_proteins	UniProt_GO_BP	GO:0006879	0	16	5	296	1	1	1
+sensitivity_all_public_structure	all_structurally_mapped_proteins	UniProt_GO_BP	GO:0006979	0	16	8	296	1	1	1
+sensitivity_all_public_structure	all_structurally_mapped_proteins	UniProt_GO_BP	GO:0009314	0	16	6	296	1	1	1
+sensitivity_all_public_structure	all_structurally_mapped_proteins	UniProt_GO_BP	GO:0009408	0	16	10	296	1	1	1
+sensitivity_all_public_structure	all_structurally_mapped_proteins	UniProt_GO_BP	GO:0015949	0	16	5	296	1	1	1
+sensitivity_all_public_structure	all_structurally_mapped_proteins	UniProt_GO_BP	GO:0031564	0	16	7	296	1	1	1
+sensitivity_all_public_structure	all_structurally_mapped_proteins	UniProt_GO_BP	GO:0032784	0	16	6	296	1	1	1
+sensitivity_all_public_structure	all_structurally_mapped_proteins	UniProt_GO_BP	GO:0036460	0	16	5	296	1	1	1
+sensitivity_all_public_structure	all_structurally_mapped_proteins	UniProt_GO_BP	GO:0042128	0	16	5	296	1	1	1
+sensitivity_all_public_structure	all_structurally_mapped_proteins	UniProt_GO_BP	GO:0045892	0	16	12	296	1	1	1
+sensitivity_all_public_structure	all_structurally_mapped_proteins	UniProt_GO_BP	GO:0051289	0	16	9	296	1	1	1
+sensitivity_all_public_structure	all_structurally_mapped_proteins	UniProt_GO_BP	GO:0051301	0	16	5	296	1	1	1
+sensitivity_all_public_structure	all_structurally_mapped_proteins	UniProt_GO_MF	GO:0071949	2	16	5	296	0.0249536333409637	0.507472598885464	0.916557653089052
+sensitivity_all_public_structure	all_structurally_mapped_proteins	UniProt_GO_MF	GO:0003676	2	16	6	296	0.0362480427775331	0.507472598885464	0.916557653089052
+sensitivity_all_public_structure	all_structurally_mapped_proteins	UniProt_GO_MF	GO:0005506	2	16	11	296	0.113305402336736	1	1
+sensitivity_all_public_structure	all_structurally_mapped_proteins	UniProt_GO_MF	GO:0051539	2	16	14	296	0.170489479453301	1	1
+sensitivity_all_public_structure	all_structurally_mapped_proteins	UniProt_GO_MF	GO:0008270	4	16	43	296	0.18888470437392	1	1
+sensitivity_all_public_structure	all_structurally_mapped_proteins	UniProt_GO_MF	GO:0016491	1	16	5	296	0.24406517641041	1	1
+sensitivity_all_public_structure	all_structurally_mapped_proteins	UniProt_GO_MF	GO:0005509	1	16	6	296	0.285628603136985	1	1
+sensitivity_all_public_structure	all_structurally_mapped_proteins	UniProt_GO_MF	GO:0000987	1	16	7	296	0.325042197446669	1	1
+sensitivity_all_public_structure	all_structurally_mapped_proteins	UniProt_GO_MF	GO:0003677	2	16	22	296	0.337156187180384	1	1
+sensitivity_all_public_structure	all_structurally_mapped_proteins	UniProt_GO_MF	GO:0003700	1	16	12	296	0.493347269071805	1	1
+sensitivity_all_public_structure	all_structurally_mapped_proteins	UniProt_GO_MF	GO:0000287	2	16	47	296	0.75530614292329	1	1
+sensitivity_all_public_structure	all_structurally_mapped_proteins	UniProt_GO_MF	GO:0042803	2	16	52	296	0.807508329136716	1	1
+sensitivity_all_public_structure	all_structurally_mapped_proteins	UniProt_GO_MF	GO:0042802	2	16	68	296	0.917306713081788	1	1
+sensitivity_all_public_structure	all_structurally_mapped_proteins	UniProt_GO_MF	GO:0005524	1	16	45	296	0.933733807209168	1	1
+sensitivity_all_public_structure	all_structurally_mapped_proteins	UniProt_GO_MF	GO:0000049	0	16	7	296	1	1	1
+sensitivity_all_public_structure	all_structurally_mapped_proteins	UniProt_GO_MF	GO:0000976	0	16	6	296	1	1	1
+sensitivity_all_public_structure	all_structurally_mapped_proteins	UniProt_GO_MF	GO:0003723	0	16	10	296	1	1	1
+sensitivity_all_public_structure	all_structurally_mapped_proteins	UniProt_GO_MF	GO:0003735	0	16	10	296	1	1	1
+sensitivity_all_public_structure	all_structurally_mapped_proteins	UniProt_GO_MF	GO:0003887	0	16	5	296	1	1	1
+sensitivity_all_public_structure	all_structurally_mapped_proteins	UniProt_GO_MF	GO:0004222	0	16	5	296	1	1	1
+sensitivity_all_public_structure	all_structurally_mapped_proteins	UniProt_GO_MF	GO:0008198	0	16	5	296	1	1	1
+sensitivity_all_public_structure	all_structurally_mapped_proteins	UniProt_GO_MF	GO:0009055	0	16	7	296	1	1	1
+sensitivity_all_public_structure	all_structurally_mapped_proteins	UniProt_GO_MF	GO:0016887	0	16	22	296	1	1	1
+sensitivity_all_public_structure	all_structurally_mapped_proteins	UniProt_GO_MF	GO:0019843	0	16	5	296	1	1	1
+sensitivity_all_public_structure	all_structurally_mapped_proteins	UniProt_GO_MF	GO:0020037	0	16	6	296	1	1	1
+sensitivity_all_public_structure	all_structurally_mapped_proteins	UniProt_GO_MF	GO:0030145	0	16	15	296	1	1	1
+sensitivity_all_public_structure	all_structurally_mapped_proteins	UniProt_GO_MF	GO:0046872	0	16	12	296	1	1	1
+sensitivity_all_public_structure	all_structurally_mapped_proteins	UniProt_GO_MF	GO:0051287	0	16	5	296	1	1	1
+sensitivity_all_public_structure	all_structurally_mapped_proteins	UniProt_keyword	Metal-binding	12	16	140	296	0.0206005632849188	0.806518951800112	0.916557653089052
+sensitivity_all_public_structure	all_structurally_mapped_proteins	UniProt_keyword	Zinc	6	16	49	296	0.0324877404425624	0.806518951800112	0.916557653089052
+sensitivity_all_public_structure	all_structurally_mapped_proteins	UniProt_keyword	4Fe-4S	3	16	14	296	0.0328134773198245	0.806518951800112	0.916557653089052
+sensitivity_all_public_structure	all_structurally_mapped_proteins	UniProt_keyword	FAD	2	16	6	296	0.0362480427775331	0.806518951800112	0.916557653089052
+sensitivity_all_public_structure	all_structurally_mapped_proteins	UniProt_keyword	Iron-sulfur	3	16	17	296	0.0553671853185318	0.941425019996639	1
+sensitivity_all_public_structure	all_structurally_mapped_proteins	UniProt_keyword	Nuclease	2	16	8	296	0.0634668552806722	0.941425019996639	1
+sensitivity_all_public_structure	all_structurally_mapped_proteins	UniProt_keyword	Flavoprotein	2	16	9	296	0.0790368161238863	1	1
+sensitivity_all_public_structure	all_structurally_mapped_proteins	UniProt_keyword	Repeat	2	16	12	296	0.131721528037555	1	1
+sensitivity_all_public_structure	all_structurally_mapped_proteins	UniProt_keyword	Iron	4	16	38	296	0.134392798375614	1	1
+sensitivity_all_public_structure	all_structurally_mapped_proteins	UniProt_keyword	Phosphoprotein	2	16	14	296	0.170489479453301	1	1
+sensitivity_all_public_structure	all_structurally_mapped_proteins	UniProt_keyword	Manganese	2	16	17	296	0.231877461659287	1	1
+sensitivity_all_public_structure	all_structurally_mapped_proteins	UniProt_keyword	2Fe-2S	1	16	5	296	0.24406517641041	1	1
+sensitivity_all_public_structure	all_structurally_mapped_proteins	UniProt_keyword	Cobalt	1	16	5	296	0.24406517641041	1	1
+sensitivity_all_public_structure	all_structurally_mapped_proteins	UniProt_keyword	Fatty acid metabolism	1	16	5	296	0.24406517641041	1	1
+sensitivity_all_public_structure	all_structurally_mapped_proteins	UniProt_keyword	Lipid biosynthesis	1	16	5	296	0.24406517641041	1	1
+sensitivity_all_public_structure	all_structurally_mapped_proteins	UniProt_keyword	Lipoprotein	1	16	5	296	0.24406517641041	1	1
+sensitivity_all_public_structure	all_structurally_mapped_proteins	UniProt_keyword	Palmitate	1	16	5	296	0.24406517641041	1	1
+sensitivity_all_public_structure	all_structurally_mapped_proteins	UniProt_keyword	DNA-binding	3	16	33	296	0.258518580321661	1	1
+sensitivity_all_public_structure	all_structurally_mapped_proteins	UniProt_keyword	Isomerase	2	16	19	296	0.273906036690797	1	1
+sensitivity_all_public_structure	all_structurally_mapped_proteins	UniProt_keyword	S-adenosyl-L-methionine	1	16	6	296	0.285628603136985	1	1
+sensitivity_all_public_structure	all_structurally_mapped_proteins	UniProt_keyword	Acetylation	2	16	22	296	0.337156187180384	1	1
+sensitivity_all_public_structure	all_structurally_mapped_proteins	UniProt_keyword	Calcium	1	16	8	296	0.362410103470383	1	1
+sensitivity_all_public_structure	all_structurally_mapped_proteins	UniProt_keyword	Electron transport	1	16	8	296	0.362410103470383	1	1
+sensitivity_all_public_structure	all_structurally_mapped_proteins	UniProt_keyword	Lipid metabolism	1	16	8	296	0.362410103470383	1	1
+sensitivity_all_public_structure	all_structurally_mapped_proteins	UniProt_keyword	tRNA processing	1	16	8	296	0.362410103470383	1	1
+sensitivity_all_public_structure	all_structurally_mapped_proteins	UniProt_keyword	Cytoplasm	5	16	76	296	0.39327794224261	1	1
+sensitivity_all_public_structure	all_structurally_mapped_proteins	UniProt_keyword	Allosteric enzyme	1	16	9	296	0.397831764388695	1	1
+sensitivity_all_public_structure	all_structurally_mapped_proteins	UniProt_keyword	Amino-acid biosynthesis	1	16	9	296	0.397831764388695	1	1
+sensitivity_all_public_structure	all_structurally_mapped_proteins	UniProt_keyword	Cell outer membrane	1	16	9	296	0.397831764388695	1	1
+sensitivity_all_public_structure	all_structurally_mapped_proteins	UniProt_keyword	Transcription regulation	2	16	26	296	0.419591624750372	1	1
+sensitivity_all_public_structure	all_structurally_mapped_proteins	UniProt_keyword	Hydrolase	4	16	61	296	0.426796217262779	1	1
+sensitivity_all_public_structure	all_structurally_mapped_proteins	UniProt_keyword	Oxidoreductase	3	16	44	296	0.434243085623898	1	1
+sensitivity_all_public_structure	all_structurally_mapped_proteins	UniProt_keyword	Activator	1	16	11	296	0.463211790652284	1	1
+sensitivity_all_public_structure	all_structurally_mapped_proteins	UniProt_keyword	NADP	1	16	11	296	0.463211790652284	1	1
+sensitivity_all_public_structure	all_structurally_mapped_proteins	UniProt_keyword	Transcription	2	16	29	296	0.478603930651558	1	1
+sensitivity_all_public_structure	all_structurally_mapped_proteins	UniProt_keyword	Carbohydrate metabolism	1	16	12	296	0.493347269071805	1	1
+sensitivity_all_public_structure	all_structurally_mapped_proteins	UniProt_keyword	Lyase	1	16	19	296	0.663892900376305	1	1
+sensitivity_all_public_structure	all_structurally_mapped_proteins	UniProt_keyword	Magnesium	3	16	63	296	0.700677468420957	1	1
+sensitivity_all_public_structure	all_structurally_mapped_proteins	UniProt_keyword	Periplasm	1	16	24	296	0.750936905292936	1	1
+sensitivity_all_public_structure	all_structurally_mapped_proteins	UniProt_keyword	Direct protein sequencing	7	16	145	296	0.753339956939637	1	1
+sensitivity_all_public_structure	all_structurally_mapped_proteins	UniProt_keyword	Nucleotide-binding	3	16	76	296	0.826694200276429	1	1
+sensitivity_all_public_structure	all_structurally_mapped_proteins	UniProt_keyword	Signal	1	16	36	296	0.881538308891262	1	1
+sensitivity_all_public_structure	all_structurally_mapped_proteins	UniProt_keyword	Transferase	2	16	63	296	0.890986465539472	1	1
+sensitivity_all_public_structure	all_structurally_mapped_proteins	UniProt_keyword	Transport	1	16	39	296	0.902164475852548	1	1
+sensitivity_all_public_structure	all_structurally_mapped_proteins	UniProt_keyword	Membrane	1	16	52	296	0.958453729851374	1	1
+sensitivity_all_public_structure	all_structurally_mapped_proteins	UniProt_keyword	ATP-binding	1	16	64	296	0.981946963637672	1	1
+sensitivity_all_public_structure	all_structurally_mapped_proteins	UniProt_keyword	3D-structure	16	16	296	296	1	1	1
+sensitivity_all_public_structure	all_structurally_mapped_proteins	UniProt_keyword	Acyltransferase	0	16	6	296	1	1	1
+sensitivity_all_public_structure	all_structurally_mapped_proteins	UniProt_keyword	Antibiotic resistance	0	16	11	296	1	1	1
+sensitivity_all_public_structure	all_structurally_mapped_proteins	UniProt_keyword	Cell cycle	0	16	5	296	1	1	1
+sensitivity_all_public_structure	all_structurally_mapped_proteins	UniProt_keyword	Cell division	0	16	5	296	1	1	1
+sensitivity_all_public_structure	all_structurally_mapped_proteins	UniProt_keyword	Cell inner membrane	0	16	40	296	1	1	1
+sensitivity_all_public_structure	all_structurally_mapped_proteins	UniProt_keyword	Cell membrane	0	16	43	296	1	1	1
+sensitivity_all_public_structure	all_structurally_mapped_proteins	UniProt_keyword	Chaperone	0	16	6	296	1	1	1
+sensitivity_all_public_structure	all_structurally_mapped_proteins	UniProt_keyword	Copper	0	16	5	296	1	1	1
+sensitivity_all_public_structure	all_structurally_mapped_proteins	UniProt_keyword	DNA damage	0	16	11	296	1	1	1
+sensitivity_all_public_structure	all_structurally_mapped_proteins	UniProt_keyword	DNA repair	0	16	11	296	1	1	1
+sensitivity_all_public_structure	all_structurally_mapped_proteins	UniProt_keyword	DNA replication	0	16	8	296	1	1	1
+sensitivity_all_public_structure	all_structurally_mapped_proteins	UniProt_keyword	DNA-directed DNA polymerase	0	16	5	296	1	1	1
+sensitivity_all_public_structure	all_structurally_mapped_proteins	UniProt_keyword	Disulfide bond	0	16	7	296	1	1	1
+sensitivity_all_public_structure	all_structurally_mapped_proteins	UniProt_keyword	Helicase	0	16	6	296	1	1	1
+sensitivity_all_public_structure	all_structurally_mapped_proteins	UniProt_keyword	Heme	0	16	5	296	1	1	1
+sensitivity_all_public_structure	all_structurally_mapped_proteins	UniProt_keyword	Ion transport	0	16	12	296	1	1	1
+sensitivity_all_public_structure	all_structurally_mapped_proteins	UniProt_keyword	Iron transport	0	16	5	296	1	1	1
+sensitivity_all_public_structure	all_structurally_mapped_proteins	UniProt_keyword	Kinase	0	16	14	296	1	1	1
+sensitivity_all_public_structure	all_structurally_mapped_proteins	UniProt_keyword	Ligase	0	16	14	296	1	1	1
+sensitivity_all_public_structure	all_structurally_mapped_proteins	UniProt_keyword	Metalloprotease	0	16	9	296	1	1	1
+sensitivity_all_public_structure	all_structurally_mapped_proteins	UniProt_keyword	Methyltransferase	0	16	5	296	1	1	1
+sensitivity_all_public_structure	all_structurally_mapped_proteins	UniProt_keyword	Molybdenum	0	16	5	296	1	1	1
+sensitivity_all_public_structure	all_structurally_mapped_proteins	UniProt_keyword	Multifunctional enzyme	0	16	6	296	1	1	1
+sensitivity_all_public_structure	all_structurally_mapped_proteins	UniProt_keyword	NAD	0	16	14	296	1	1	1
+sensitivity_all_public_structure	all_structurally_mapped_proteins	UniProt_keyword	Nucleotidyltransferase	0	16	12	296	1	1	1
+sensitivity_all_public_structure	all_structurally_mapped_proteins	UniProt_keyword	Peptide transport	0	16	5	296	1	1	1
+sensitivity_all_public_structure	all_structurally_mapped_proteins	UniProt_keyword	Protease	0	16	11	296	1	1	1
+sensitivity_all_public_structure	all_structurally_mapped_proteins	UniProt_keyword	Protein transport	0	16	5	296	1	1	1
+sensitivity_all_public_structure	all_structurally_mapped_proteins	UniProt_keyword	RNA-binding	0	16	22	296	1	1	1
+sensitivity_all_public_structure	all_structurally_mapped_proteins	UniProt_keyword	Reference proteome	16	16	296	296	1	1	1
+sensitivity_all_public_structure	all_structurally_mapped_proteins	UniProt_keyword	Repressor	0	16	13	296	1	1	1
+sensitivity_all_public_structure	all_structurally_mapped_proteins	UniProt_keyword	Ribonucleoprotein	0	16	10	296	1	1	1
+sensitivity_all_public_structure	all_structurally_mapped_proteins	UniProt_keyword	Ribosomal protein	0	16	10	296	1	1	1
+sensitivity_all_public_structure	all_structurally_mapped_proteins	UniProt_keyword	Stress response	0	16	15	296	1	1	1
+sensitivity_all_public_structure	all_structurally_mapped_proteins	UniProt_keyword	Translation regulation	0	16	5	296	1	1	1
+sensitivity_all_public_structure	all_structurally_mapped_proteins	UniProt_keyword	Translocase	0	16	10	296	1	1	1
+sensitivity_all_public_structure	all_structurally_mapped_proteins	UniProt_keyword	Transmembrane	0	16	26	296	1	1	1
+sensitivity_all_public_structure	all_structurally_mapped_proteins	UniProt_keyword	Transmembrane beta strand	0	16	6	296	1	1	1
+sensitivity_all_public_structure	all_structurally_mapped_proteins	UniProt_keyword	Transmembrane helix	0	16	20	296	1	1	1
+sensitivity_all_public_structure	all_structurally_mapped_proteins	UniProt_keyword	Tricarboxylic acid cycle	0	16	8	296	1	1	1
+sensitivity_all_public_structure	all_structurally_mapped_proteins	UniProt_keyword	Two-component regulatory system	0	16	5	296	1	1	1
+sensitivity_all_public_structure	all_structurally_mapped_proteins	UniProt_keyword	rRNA-binding	0	16	10	296	1	1	1
+sensitivity_all_public_structure	source_annotated_proteins_only	KEGG	eco02026	2	11	6	194	0.0388141362017036	1	0.981443158243077
+sensitivity_all_public_structure	source_annotated_proteins_only	KEGG	eco00230	2	11	13	194	0.161717208237115	1	1
+sensitivity_all_public_structure	source_annotated_proteins_only	KEGG	eco01232	2	11	13	194	0.161717208237115	1	1
+sensitivity_all_public_structure	source_annotated_proteins_only	KEGG	eco00053	1	11	5	194	0.255474884189024	1	1
+sensitivity_all_public_structure	source_annotated_proteins_only	KEGG	eco00010	1	11	6	194	0.298807033786489	1	1
+sensitivity_all_public_structure	source_annotated_proteins_only	KEGG	eco00020	1	11	6	194	0.298807033786489	1	1
+sensitivity_all_public_structure	source_annotated_proteins_only	KEGG	eco00040	1	11	6	194	0.298807033786489	1	1
+sensitivity_all_public_structure	source_annotated_proteins_only	KEGG	eco00650	1	11	6	194	0.298807033786489	1	1
+sensitivity_all_public_structure	source_annotated_proteins_only	KEGG	eco00710	1	11	6	194	0.298807033786489	1	1
+sensitivity_all_public_structure	source_annotated_proteins_only	KEGG	eco02024	1	11	6	194	0.298807033786489	1	1
+sensitivity_all_public_structure	source_annotated_proteins_only	KEGG	eco01230	1	11	9	194	0.415413026270378	1	1
+sensitivity_all_public_structure	source_annotated_proteins_only	KEGG	eco01120	3	11	44	194	0.473311226639615	1	1
+sensitivity_all_public_structure	source_annotated_proteins_only	KEGG	eco00620	1	11	13	194	0.543482938243779	1	1
+sensitivity_all_public_structure	source_annotated_proteins_only	KEGG	eco01110	3	11	49	194	0.557059979716637	1	1
+sensitivity_all_public_structure	source_annotated_proteins_only	KEGG	eco01100	7	11	122	194	0.61407235336245	1	1
+sensitivity_all_public_structure	source_annotated_proteins_only	KEGG	eco02020	1	11	17	194	0.64551792518691	1	1
+sensitivity_all_public_structure	source_annotated_proteins_only	KEGG	eco01200	1	11	18	194	0.667547884638571	1	1
+sensitivity_all_public_structure	source_annotated_proteins_only	KEGG	eco01240	1	11	19	194	0.68832614184866	1	1
+sensitivity_all_public_structure	source_annotated_proteins_only	KEGG	eco00030	0	11	5	194	1	1	1
+sensitivity_all_public_structure	source_annotated_proteins_only	KEGG	eco00051	0	11	6	194	1	1	1
+sensitivity_all_public_structure	source_annotated_proteins_only	KEGG	eco00190	0	11	6	194	1	1	1
+sensitivity_all_public_structure	source_annotated_proteins_only	KEGG	eco00240	0	11	11	194	1	1	1
+sensitivity_all_public_structure	source_annotated_proteins_only	KEGG	eco00250	0	11	5	194	1	1	1
+sensitivity_all_public_structure	source_annotated_proteins_only	KEGG	eco00480	0	11	6	194	1	1	1
+sensitivity_all_public_structure	source_annotated_proteins_only	KEGG	eco00520	0	11	6	194	1	1	1
+sensitivity_all_public_structure	source_annotated_proteins_only	KEGG	eco00630	0	11	7	194	1	1	1
+sensitivity_all_public_structure	source_annotated_proteins_only	KEGG	eco00640	0	11	5	194	1	1	1
+sensitivity_all_public_structure	source_annotated_proteins_only	KEGG	eco00680	0	11	5	194	1	1	1
+sensitivity_all_public_structure	source_annotated_proteins_only	KEGG	eco00720	0	11	7	194	1	1	1
+sensitivity_all_public_structure	source_annotated_proteins_only	KEGG	eco00910	0	11	5	194	1	1	1
+sensitivity_all_public_structure	source_annotated_proteins_only	KEGG	eco01250	0	11	5	194	1	1	1
+sensitivity_all_public_structure	source_annotated_proteins_only	KEGG	eco01501	0	11	6	194	1	1	1
+sensitivity_all_public_structure	source_annotated_proteins_only	KEGG	eco02010	0	11	14	194	1	1	1
+sensitivity_all_public_structure	source_annotated_proteins_only	KEGG	eco03010	0	11	10	194	1	1	1
+sensitivity_all_public_structure	source_annotated_proteins_only	KEGG	eco03018	0	11	8	194	1	1	1
+sensitivity_all_public_structure	source_annotated_proteins_only	KEGG	eco03440	0	11	5	194	1	1	1
+sensitivity_all_public_structure	source_annotated_proteins_only	UniProt_GO_BP	GO:0009410	2	16	7	278	0.0551407830377901	0.852692543152083	1
+sensitivity_all_public_structure	source_annotated_proteins_only	UniProt_GO_BP	GO:0006351	2	16	8	278	0.0710577119293402	0.852692543152083	1
+sensitivity_all_public_structure	source_annotated_proteins_only	UniProt_GO_BP	GO:0045893	2	16	13	278	0.167123934291511	1	1
+sensitivity_all_public_structure	source_annotated_proteins_only	UniProt_GO_BP	GO:0005975	1	16	5	278	0.258147246502856	1	1
+sensitivity_all_public_structure	source_annotated_proteins_only	UniProt_GO_BP	GO:0019645	1	16	5	278	0.258147246502856	1	1
+sensitivity_all_public_structure	source_annotated_proteins_only	UniProt_GO_BP	GO:0009061	1	16	7	278	0.342706631678463	1	1
+sensitivity_all_public_structure	source_annotated_proteins_only	UniProt_GO_BP	GO:0006974	1	16	24	278	0.773958437120672	1	1
+sensitivity_all_public_structure	source_annotated_proteins_only	UniProt_GO_BP	GO:0002181	0	16	10	278	1	1	1
+sensitivity_all_public_structure	source_annotated_proteins_only	UniProt_GO_BP	GO:0006099	0	16	6	278	1	1	1
+sensitivity_all_public_structure	source_annotated_proteins_only	UniProt_GO_BP	GO:0006261	0	16	7	278	1	1	1
+sensitivity_all_public_structure	source_annotated_proteins_only	UniProt_GO_BP	GO:0006355	0	16	11	278	1	1	1
+sensitivity_all_public_structure	source_annotated_proteins_only	UniProt_GO_BP	GO:0006508	0	16	9	278	1	1	1
+sensitivity_all_public_structure	source_annotated_proteins_only	UniProt_GO_BP	GO:0006879	0	16	5	278	1	1	1
+sensitivity_all_public_structure	source_annotated_proteins_only	UniProt_GO_BP	GO:0006979	0	16	8	278	1	1	1
+sensitivity_all_public_structure	source_annotated_proteins_only	UniProt_GO_BP	GO:0009314	0	16	6	278	1	1	1
+sensitivity_all_public_structure	source_annotated_proteins_only	UniProt_GO_BP	GO:0009408	0	16	10	278	1	1	1
+sensitivity_all_public_structure	source_annotated_proteins_only	UniProt_GO_BP	GO:0015949	0	16	5	278	1	1	1
+sensitivity_all_public_structure	source_annotated_proteins_only	UniProt_GO_BP	GO:0031564	0	16	7	278	1	1	1
+sensitivity_all_public_structure	source_annotated_proteins_only	UniProt_GO_BP	GO:0032784	0	16	6	278	1	1	1
+sensitivity_all_public_structure	source_annotated_proteins_only	UniProt_GO_BP	GO:0036460	0	16	5	278	1	1	1
+sensitivity_all_public_structure	source_annotated_proteins_only	UniProt_GO_BP	GO:0042128	0	16	5	278	1	1	1
+sensitivity_all_public_structure	source_annotated_proteins_only	UniProt_GO_BP	GO:0045892	0	16	12	278	1	1	1
+sensitivity_all_public_structure	source_annotated_proteins_only	UniProt_GO_BP	GO:0051289	0	16	9	278	1	1	1
+sensitivity_all_public_structure	source_annotated_proteins_only	UniProt_GO_BP	GO:0051301	0	16	5	278	1	1	1
+sensitivity_all_public_structure	source_annotated_proteins_only	UniProt_GO_MF	GO:0071949	2	15	5	289	0.0230161617687102	0.468803754270006	0.981443158243077
+sensitivity_all_public_structure	source_annotated_proteins_only	UniProt_GO_MF	GO:0003676	2	15	6	289	0.0334859824478576	0.468803754270006	0.981443158243077
+sensitivity_all_public_structure	source_annotated_proteins_only	UniProt_GO_MF	GO:0005506	2	15	11	289	0.105474452870897	0.943952853099012	1
+sensitivity_all_public_structure	source_annotated_proteins_only	UniProt_GO_MF	GO:0051539	2	15	14	289	0.159411038029262	0.943952853099012	1
+sensitivity_all_public_structure	source_annotated_proteins_only	UniProt_GO_MF	GO:0008270	4	15	43	289	0.168563009481966	0.943952853099012	1
+sensitivity_all_public_structure	source_annotated_proteins_only	UniProt_GO_MF	GO:0016491	1	15	5	289	0.235403952688556	0.991812143107305	1
+sensitivity_all_public_structure	source_annotated_proteins_only	UniProt_GO_MF	GO:0005509	1	15	6	289	0.275787546736696	0.991812143107305	1
+sensitivity_all_public_structure	source_annotated_proteins_only	UniProt_GO_MF	GO:0000987	1	15	7	289	0.314173365814256	0.991812143107305	1
+sensitivity_all_public_structure	source_annotated_proteins_only	UniProt_GO_MF	GO:0003677	2	15	22	289	0.318796760284491	0.991812143107305	1
+sensitivity_all_public_structure	source_annotated_proteins_only	UniProt_GO_MF	GO:0003700	1	15	12	289	0.479224750647584	1	1
+sensitivity_all_public_structure	source_annotated_proteins_only	UniProt_GO_MF	GO:0000287	2	15	47	289	0.734605740276534	1	1
+sensitivity_all_public_structure	source_annotated_proteins_only	UniProt_GO_MF	GO:0042803	2	15	52	289	0.788752301568232	1	1
+sensitivity_all_public_structure	source_annotated_proteins_only	UniProt_GO_MF	GO:0042802	2	15	68	289	0.905641554019084	1	1
+sensitivity_all_public_structure	source_annotated_proteins_only	UniProt_GO_MF	GO:0005524	1	15	45	289	0.926350381932145	1	1
+sensitivity_all_public_structure	source_annotated_proteins_only	UniProt_GO_MF	GO:0000049	0	15	7	289	1	1	1
+sensitivity_all_public_structure	source_annotated_proteins_only	UniProt_GO_MF	GO:0000976	0	15	6	289	1	1	1
+sensitivity_all_public_structure	source_annotated_proteins_only	UniProt_GO_MF	GO:0003723	0	15	10	289	1	1	1
+sensitivity_all_public_structure	source_annotated_proteins_only	UniProt_GO_MF	GO:0003735	0	15	10	289	1	1	1
+sensitivity_all_public_structure	source_annotated_proteins_only	UniProt_GO_MF	GO:0003887	0	15	5	289	1	1	1
+sensitivity_all_public_structure	source_annotated_proteins_only	UniProt_GO_MF	GO:0004222	0	15	5	289	1	1	1
+sensitivity_all_public_structure	source_annotated_proteins_only	UniProt_GO_MF	GO:0008198	0	15	5	289	1	1	1
+sensitivity_all_public_structure	source_annotated_proteins_only	UniProt_GO_MF	GO:0009055	0	15	7	289	1	1	1
+sensitivity_all_public_structure	source_annotated_proteins_only	UniProt_GO_MF	GO:0016887	0	15	22	289	1	1	1
+sensitivity_all_public_structure	source_annotated_proteins_only	UniProt_GO_MF	GO:0019843	0	15	5	289	1	1	1
+sensitivity_all_public_structure	source_annotated_proteins_only	UniProt_GO_MF	GO:0020037	0	15	6	289	1	1	1
+sensitivity_all_public_structure	source_annotated_proteins_only	UniProt_GO_MF	GO:0030145	0	15	15	289	1	1	1
+sensitivity_all_public_structure	source_annotated_proteins_only	UniProt_GO_MF	GO:0046872	0	15	12	289	1	1	1
+sensitivity_all_public_structure	source_annotated_proteins_only	UniProt_GO_MF	GO:0051287	0	15	5	289	1	1	1
+sensitivity_all_public_structure	source_annotated_proteins_only	UniProt_keyword	Metal-binding	12	16	140	296	0.0206005632849188	0.806518951800112	0.981443158243077
+sensitivity_all_public_structure	source_annotated_proteins_only	UniProt_keyword	Zinc	6	16	49	296	0.0324877404425624	0.806518951800112	0.981443158243077
+sensitivity_all_public_structure	source_annotated_proteins_only	UniProt_keyword	4Fe-4S	3	16	14	296	0.0328134773198245	0.806518951800112	0.981443158243077
+sensitivity_all_public_structure	source_annotated_proteins_only	UniProt_keyword	FAD	2	16	6	296	0.0362480427775331	0.806518951800112	0.981443158243077
+sensitivity_all_public_structure	source_annotated_proteins_only	UniProt_keyword	Iron-sulfur	3	16	17	296	0.0553671853185318	0.941425019996639	1
+sensitivity_all_public_structure	source_annotated_proteins_only	UniProt_keyword	Nuclease	2	16	8	296	0.0634668552806722	0.941425019996639	1
+sensitivity_all_public_structure	source_annotated_proteins_only	UniProt_keyword	Flavoprotein	2	16	9	296	0.0790368161238863	1	1
+sensitivity_all_public_structure	source_annotated_proteins_only	UniProt_keyword	Repeat	2	16	12	296	0.131721528037555	1	1
+sensitivity_all_public_structure	source_annotated_proteins_only	UniProt_keyword	Iron	4	16	38	296	0.134392798375614	1	1
+sensitivity_all_public_structure	source_annotated_proteins_only	UniProt_keyword	Phosphoprotein	2	16	14	296	0.170489479453301	1	1
+sensitivity_all_public_structure	source_annotated_proteins_only	UniProt_keyword	Manganese	2	16	17	296	0.231877461659287	1	1
+sensitivity_all_public_structure	source_annotated_proteins_only	UniProt_keyword	2Fe-2S	1	16	5	296	0.24406517641041	1	1
+sensitivity_all_public_structure	source_annotated_proteins_only	UniProt_keyword	Cobalt	1	16	5	296	0.24406517641041	1	1
+sensitivity_all_public_structure	source_annotated_proteins_only	UniProt_keyword	Fatty acid metabolism	1	16	5	296	0.24406517641041	1	1
+sensitivity_all_public_structure	source_annotated_proteins_only	UniProt_keyword	Lipid biosynthesis	1	16	5	296	0.24406517641041	1	1
+sensitivity_all_public_structure	source_annotated_proteins_only	UniProt_keyword	Lipoprotein	1	16	5	296	0.24406517641041	1	1
+sensitivity_all_public_structure	source_annotated_proteins_only	UniProt_keyword	Palmitate	1	16	5	296	0.24406517641041	1	1
+sensitivity_all_public_structure	source_annotated_proteins_only	UniProt_keyword	DNA-binding	3	16	33	296	0.258518580321661	1	1
+sensitivity_all_public_structure	source_annotated_proteins_only	UniProt_keyword	Isomerase	2	16	19	296	0.273906036690797	1	1
+sensitivity_all_public_structure	source_annotated_proteins_only	UniProt_keyword	S-adenosyl-L-methionine	1	16	6	296	0.285628603136985	1	1
+sensitivity_all_public_structure	source_annotated_proteins_only	UniProt_keyword	Acetylation	2	16	22	296	0.337156187180384	1	1
+sensitivity_all_public_structure	source_annotated_proteins_only	UniProt_keyword	Calcium	1	16	8	296	0.362410103470383	1	1
+sensitivity_all_public_structure	source_annotated_proteins_only	UniProt_keyword	Electron transport	1	16	8	296	0.362410103470383	1	1
+sensitivity_all_public_structure	source_annotated_proteins_only	UniProt_keyword	Lipid metabolism	1	16	8	296	0.362410103470383	1	1
+sensitivity_all_public_structure	source_annotated_proteins_only	UniProt_keyword	tRNA processing	1	16	8	296	0.362410103470383	1	1
+sensitivity_all_public_structure	source_annotated_proteins_only	UniProt_keyword	Cytoplasm	5	16	76	296	0.39327794224261	1	1
+sensitivity_all_public_structure	source_annotated_proteins_only	UniProt_keyword	Allosteric enzyme	1	16	9	296	0.397831764388695	1	1
+sensitivity_all_public_structure	source_annotated_proteins_only	UniProt_keyword	Amino-acid biosynthesis	1	16	9	296	0.397831764388695	1	1
+sensitivity_all_public_structure	source_annotated_proteins_only	UniProt_keyword	Cell outer membrane	1	16	9	296	0.397831764388695	1	1
+sensitivity_all_public_structure	source_annotated_proteins_only	UniProt_keyword	Transcription regulation	2	16	26	296	0.419591624750372	1	1
+sensitivity_all_public_structure	source_annotated_proteins_only	UniProt_keyword	Hydrolase	4	16	61	296	0.426796217262779	1	1
+sensitivity_all_public_structure	source_annotated_proteins_only	UniProt_keyword	Oxidoreductase	3	16	44	296	0.434243085623898	1	1
+sensitivity_all_public_structure	source_annotated_proteins_only	UniProt_keyword	Activator	1	16	11	296	0.463211790652284	1	1
+sensitivity_all_public_structure	source_annotated_proteins_only	UniProt_keyword	NADP	1	16	11	296	0.463211790652284	1	1
+sensitivity_all_public_structure	source_annotated_proteins_only	UniProt_keyword	Transcription	2	16	29	296	0.478603930651558	1	1
+sensitivity_all_public_structure	source_annotated_proteins_only	UniProt_keyword	Carbohydrate metabolism	1	16	12	296	0.493347269071805	1	1
+sensitivity_all_public_structure	source_annotated_proteins_only	UniProt_keyword	Lyase	1	16	19	296	0.663892900376305	1	1
+sensitivity_all_public_structure	source_annotated_proteins_only	UniProt_keyword	Magnesium	3	16	63	296	0.700677468420957	1	1
+sensitivity_all_public_structure	source_annotated_proteins_only	UniProt_keyword	Periplasm	1	16	24	296	0.750936905292936	1	1
+sensitivity_all_public_structure	source_annotated_proteins_only	UniProt_keyword	Direct protein sequencing	7	16	145	296	0.753339956939637	1	1
+sensitivity_all_public_structure	source_annotated_proteins_only	UniProt_keyword	Nucleotide-binding	3	16	76	296	0.826694200276429	1	1
+sensitivity_all_public_structure	source_annotated_proteins_only	UniProt_keyword	Signal	1	16	36	296	0.881538308891262	1	1
+sensitivity_all_public_structure	source_annotated_proteins_only	UniProt_keyword	Transferase	2	16	63	296	0.890986465539472	1	1
+sensitivity_all_public_structure	source_annotated_proteins_only	UniProt_keyword	Transport	1	16	39	296	0.902164475852548	1	1
+sensitivity_all_public_structure	source_annotated_proteins_only	UniProt_keyword	Membrane	1	16	52	296	0.958453729851374	1	1
+sensitivity_all_public_structure	source_annotated_proteins_only	UniProt_keyword	ATP-binding	1	16	64	296	0.981946963637672	1	1
+sensitivity_all_public_structure	source_annotated_proteins_only	UniProt_keyword	3D-structure	16	16	296	296	1	1	1
+sensitivity_all_public_structure	source_annotated_proteins_only	UniProt_keyword	Acyltransferase	0	16	6	296	1	1	1
+sensitivity_all_public_structure	source_annotated_proteins_only	UniProt_keyword	Antibiotic resistance	0	16	11	296	1	1	1
+sensitivity_all_public_structure	source_annotated_proteins_only	UniProt_keyword	Cell cycle	0	16	5	296	1	1	1
+sensitivity_all_public_structure	source_annotated_proteins_only	UniProt_keyword	Cell division	0	16	5	296	1	1	1
+sensitivity_all_public_structure	source_annotated_proteins_only	UniProt_keyword	Cell inner membrane	0	16	40	296	1	1	1
+sensitivity_all_public_structure	source_annotated_proteins_only	UniProt_keyword	Cell membrane	0	16	43	296	1	1	1
+sensitivity_all_public_structure	source_annotated_proteins_only	UniProt_keyword	Chaperone	0	16	6	296	1	1	1
+sensitivity_all_public_structure	source_annotated_proteins_only	UniProt_keyword	Copper	0	16	5	296	1	1	1
+sensitivity_all_public_structure	source_annotated_proteins_only	UniProt_keyword	DNA damage	0	16	11	296	1	1	1
+sensitivity_all_public_structure	source_annotated_proteins_only	UniProt_keyword	DNA repair	0	16	11	296	1	1	1
+sensitivity_all_public_structure	source_annotated_proteins_only	UniProt_keyword	DNA replication	0	16	8	296	1	1	1
+sensitivity_all_public_structure	source_annotated_proteins_only	UniProt_keyword	DNA-directed DNA polymerase	0	16	5	296	1	1	1
+sensitivity_all_public_structure	source_annotated_proteins_only	UniProt_keyword	Disulfide bond	0	16	7	296	1	1	1
+sensitivity_all_public_structure	source_annotated_proteins_only	UniProt_keyword	Helicase	0	16	6	296	1	1	1
+sensitivity_all_public_structure	source_annotated_proteins_only	UniProt_keyword	Heme	0	16	5	296	1	1	1
+sensitivity_all_public_structure	source_annotated_proteins_only	UniProt_keyword	Ion transport	0	16	12	296	1	1	1
+sensitivity_all_public_structure	source_annotated_proteins_only	UniProt_keyword	Iron transport	0	16	5	296	1	1	1
+sensitivity_all_public_structure	source_annotated_proteins_only	UniProt_keyword	Kinase	0	16	14	296	1	1	1
+sensitivity_all_public_structure	source_annotated_proteins_only	UniProt_keyword	Ligase	0	16	14	296	1	1	1
+sensitivity_all_public_structure	source_annotated_proteins_only	UniProt_keyword	Metalloprotease	0	16	9	296	1	1	1
+sensitivity_all_public_structure	source_annotated_proteins_only	UniProt_keyword	Methyltransferase	0	16	5	296	1	1	1
+sensitivity_all_public_structure	source_annotated_proteins_only	UniProt_keyword	Molybdenum	0	16	5	296	1	1	1
+sensitivity_all_public_structure	source_annotated_proteins_only	UniProt_keyword	Multifunctional enzyme	0	16	6	296	1	1	1
+sensitivity_all_public_structure	source_annotated_proteins_only	UniProt_keyword	NAD	0	16	14	296	1	1	1
+sensitivity_all_public_structure	source_annotated_proteins_only	UniProt_keyword	Nucleotidyltransferase	0	16	12	296	1	1	1
+sensitivity_all_public_structure	source_annotated_proteins_only	UniProt_keyword	Peptide transport	0	16	5	296	1	1	1
+sensitivity_all_public_structure	source_annotated_proteins_only	UniProt_keyword	Protease	0	16	11	296	1	1	1
+sensitivity_all_public_structure	source_annotated_proteins_only	UniProt_keyword	Protein transport	0	16	5	296	1	1	1
+sensitivity_all_public_structure	source_annotated_proteins_only	UniProt_keyword	RNA-binding	0	16	22	296	1	1	1
+sensitivity_all_public_structure	source_annotated_proteins_only	UniProt_keyword	Reference proteome	16	16	296	296	1	1	1
+sensitivity_all_public_structure	source_annotated_proteins_only	UniProt_keyword	Repressor	0	16	13	296	1	1	1
+sensitivity_all_public_structure	source_annotated_proteins_only	UniProt_keyword	Ribonucleoprotein	0	16	10	296	1	1	1
+sensitivity_all_public_structure	source_annotated_proteins_only	UniProt_keyword	Ribosomal protein	0	16	10	296	1	1	1
+sensitivity_all_public_structure	source_annotated_proteins_only	UniProt_keyword	Stress response	0	16	15	296	1	1	1
+sensitivity_all_public_structure	source_annotated_proteins_only	UniProt_keyword	Translation regulation	0	16	5	296	1	1	1
+sensitivity_all_public_structure	source_annotated_proteins_only	UniProt_keyword	Translocase	0	16	10	296	1	1	1
+sensitivity_all_public_structure	source_annotated_proteins_only	UniProt_keyword	Transmembrane	0	16	26	296	1	1	1
+sensitivity_all_public_structure	source_annotated_proteins_only	UniProt_keyword	Transmembrane beta strand	0	16	6	296	1	1	1
+sensitivity_all_public_structure	source_annotated_proteins_only	UniProt_keyword	Transmembrane helix	0	16	20	296	1	1	1
+sensitivity_all_public_structure	source_annotated_proteins_only	UniProt_keyword	Tricarboxylic acid cycle	0	16	8	296	1	1	1
+sensitivity_all_public_structure	source_annotated_proteins_only	UniProt_keyword	Two-component regulatory system	0	16	5	296	1	1	1
+sensitivity_all_public_structure	source_annotated_proteins_only	UniProt_keyword	rRNA-binding	0	16	10	296	1	1	1
+sensitivity_exact_excluding_LTEE_named	all_structurally_mapped_proteins	KEGG	eco02026	2	14	5	267	0.0233768202409679	0.654550966747103	1
+sensitivity_exact_excluding_LTEE_named	all_structurally_mapped_proteins	KEGG	eco00230	2	14	12	267	0.124698306331311	1	1
+sensitivity_exact_excluding_LTEE_named	all_structurally_mapped_proteins	KEGG	eco01232	2	14	12	267	0.124698306331311	1	1
+sensitivity_exact_excluding_LTEE_named	all_structurally_mapped_proteins	KEGG	eco00053	1	14	5	267	0.237682847147339	1	1
+sensitivity_exact_excluding_LTEE_named	all_structurally_mapped_proteins	KEGG	eco00040	1	14	6	267	0.278417351498244	1	1
+sensitivity_exact_excluding_LTEE_named	all_structurally_mapped_proteins	KEGG	eco00650	1	14	6	267	0.278417351498244	1	1
+sensitivity_exact_excluding_LTEE_named	all_structurally_mapped_proteins	KEGG	eco02024	1	14	6	267	0.278417351498244	1	1
+sensitivity_exact_excluding_LTEE_named	all_structurally_mapped_proteins	KEGG	eco01230	1	14	9	267	0.388817927573769	1	1
+sensitivity_exact_excluding_LTEE_named	all_structurally_mapped_proteins	KEGG	eco01100	6	14	112	267	0.576467563723114	1	1
+sensitivity_exact_excluding_LTEE_named	all_structurally_mapped_proteins	KEGG	eco02020	1	14	16	267	0.588379058818183	1	1
+sensitivity_exact_excluding_LTEE_named	all_structurally_mapped_proteins	KEGG	eco01240	1	14	18	267	0.633103068013045	1	1
+sensitivity_exact_excluding_LTEE_named	all_structurally_mapped_proteins	KEGG	eco01120	2	14	39	267	0.634749202932734	1	1
+sensitivity_exact_excluding_LTEE_named	all_structurally_mapped_proteins	KEGG	eco01110	2	14	44	267	0.705193512718069	1	1
+sensitivity_exact_excluding_LTEE_named	all_structurally_mapped_proteins	KEGG	eco00020	0	14	5	267	1	1	1
+sensitivity_exact_excluding_LTEE_named	all_structurally_mapped_proteins	KEGG	eco00051	0	14	5	267	1	1	1
+sensitivity_exact_excluding_LTEE_named	all_structurally_mapped_proteins	KEGG	eco00190	0	14	6	267	1	1	1
+sensitivity_exact_excluding_LTEE_named	all_structurally_mapped_proteins	KEGG	eco00240	0	14	10	267	1	1	1
+sensitivity_exact_excluding_LTEE_named	all_structurally_mapped_proteins	KEGG	eco00480	0	14	6	267	1	1	1
+sensitivity_exact_excluding_LTEE_named	all_structurally_mapped_proteins	KEGG	eco00520	0	14	5	267	1	1	1
+sensitivity_exact_excluding_LTEE_named	all_structurally_mapped_proteins	KEGG	eco00620	0	14	11	267	1	1	1
+sensitivity_exact_excluding_LTEE_named	all_structurally_mapped_proteins	KEGG	eco00630	0	14	7	267	1	1	1
+sensitivity_exact_excluding_LTEE_named	all_structurally_mapped_proteins	KEGG	eco00720	0	14	6	267	1	1	1
+sensitivity_exact_excluding_LTEE_named	all_structurally_mapped_proteins	KEGG	eco01200	0	14	15	267	1	1	1
+sensitivity_exact_excluding_LTEE_named	all_structurally_mapped_proteins	KEGG	eco01501	0	14	6	267	1	1	1
+sensitivity_exact_excluding_LTEE_named	all_structurally_mapped_proteins	KEGG	eco02010	0	14	12	267	1	1	1
+sensitivity_exact_excluding_LTEE_named	all_structurally_mapped_proteins	KEGG	eco03010	0	14	6	267	1	1	1
+sensitivity_exact_excluding_LTEE_named	all_structurally_mapped_proteins	KEGG	eco03018	0	14	7	267	1	1	1
+sensitivity_exact_excluding_LTEE_named	all_structurally_mapped_proteins	KEGG	eco03440	0	14	5	267	1	1	1
+sensitivity_exact_excluding_LTEE_named	all_structurally_mapped_proteins	UniProt_GO_BP	GO:0009410	2	14	7	267	0.0461838554287136	0.62717349834408	1
+sensitivity_exact_excluding_LTEE_named	all_structurally_mapped_proteins	UniProt_GO_BP	GO:0006351	2	14	8	267	0.0597308093661028	0.62717349834408	1
+sensitivity_exact_excluding_LTEE_named	all_structurally_mapped_proteins	UniProt_GO_BP	GO:0045893	2	14	12	267	0.124698306331311	0.872888144319179	1
+sensitivity_exact_excluding_LTEE_named	all_structurally_mapped_proteins	UniProt_GO_BP	GO:0009061	1	14	6	267	0.278417351498244	1	1
+sensitivity_exact_excluding_LTEE_named	all_structurally_mapped_proteins	UniProt_GO_BP	GO:0006974	1	14	23	267	0.725947030003202	1	1
+sensitivity_exact_excluding_LTEE_named	all_structurally_mapped_proteins	UniProt_GO_BP	GO:0002181	0	14	6	267	1	1	1
+sensitivity_exact_excluding_LTEE_named	all_structurally_mapped_proteins	UniProt_GO_BP	GO:0006099	0	14	6	267	1	1	1
+sensitivity_exact_excluding_LTEE_named	all_structurally_mapped_proteins	UniProt_GO_BP	GO:0006261	0	14	6	267	1	1	1
+sensitivity_exact_excluding_LTEE_named	all_structurally_mapped_proteins	UniProt_GO_BP	GO:0006355	0	14	11	267	1	1	1
+sensitivity_exact_excluding_LTEE_named	all_structurally_mapped_proteins	UniProt_GO_BP	GO:0006508	0	14	8	267	1	1	1
+sensitivity_exact_excluding_LTEE_named	all_structurally_mapped_proteins	UniProt_GO_BP	GO:0006879	0	14	5	267	1	1	1
+sensitivity_exact_excluding_LTEE_named	all_structurally_mapped_proteins	UniProt_GO_BP	GO:0006979	0	14	7	267	1	1	1
+sensitivity_exact_excluding_LTEE_named	all_structurally_mapped_proteins	UniProt_GO_BP	GO:0009314	0	14	6	267	1	1	1
+sensitivity_exact_excluding_LTEE_named	all_structurally_mapped_proteins	UniProt_GO_BP	GO:0009408	0	14	9	267	1	1	1
+sensitivity_exact_excluding_LTEE_named	all_structurally_mapped_proteins	UniProt_GO_BP	GO:0031564	0	14	6	267	1	1	1
+sensitivity_exact_excluding_LTEE_named	all_structurally_mapped_proteins	UniProt_GO_BP	GO:0032784	0	14	6	267	1	1	1
+sensitivity_exact_excluding_LTEE_named	all_structurally_mapped_proteins	UniProt_GO_BP	GO:0036460	0	14	5	267	1	1	1
+sensitivity_exact_excluding_LTEE_named	all_structurally_mapped_proteins	UniProt_GO_BP	GO:0042128	0	14	5	267	1	1	1
+sensitivity_exact_excluding_LTEE_named	all_structurally_mapped_proteins	UniProt_GO_BP	GO:0045892	0	14	11	267	1	1	1
+sensitivity_exact_excluding_LTEE_named	all_structurally_mapped_proteins	UniProt_GO_BP	GO:0051289	0	14	9	267	1	1	1
+sensitivity_exact_excluding_LTEE_named	all_structurally_mapped_proteins	UniProt_GO_BP	GO:0051301	0	14	5	267	1	1	1
+sensitivity_exact_excluding_LTEE_named	all_structurally_mapped_proteins	UniProt_GO_MF	GO:0071949	2	14	5	267	0.0233768202409679	0.607797326265167	1
+sensitivity_exact_excluding_LTEE_named	all_structurally_mapped_proteins	UniProt_GO_MF	GO:0005506	2	14	10	267	0.0903336596446796	0.849530697256495	1
+sensitivity_exact_excluding_LTEE_named	all_structurally_mapped_proteins	UniProt_GO_MF	GO:0051539	2	14	11	267	0.10710968853823	0.849530697256495	1
+sensitivity_exact_excluding_LTEE_named	all_structurally_mapped_proteins	UniProt_GO_MF	GO:0008270	4	14	39	267	0.130697030347153	0.849530697256495	1
+sensitivity_exact_excluding_LTEE_named	all_structurally_mapped_proteins	UniProt_GO_MF	GO:0003676	1	14	5	267	0.237682847147339	1	1
+sensitivity_exact_excluding_LTEE_named	all_structurally_mapped_proteins	UniProt_GO_MF	GO:0016491	1	14	5	267	0.237682847147339	1	1
+sensitivity_exact_excluding_LTEE_named	all_structurally_mapped_proteins	UniProt_GO_MF	GO:0003677	2	14	21	267	0.302907461974691	1	1
+sensitivity_exact_excluding_LTEE_named	all_structurally_mapped_proteins	UniProt_GO_MF	GO:0000987	1	14	7	267	0.317122934176499	1	1
+sensitivity_exact_excluding_LTEE_named	all_structurally_mapped_proteins	UniProt_GO_MF	GO:0003700	1	14	12	267	0.483358512517506	1	1
+sensitivity_exact_excluding_LTEE_named	all_structurally_mapped_proteins	UniProt_GO_MF	GO:0042803	2	14	49	267	0.765153405141848	1	1
+sensitivity_exact_excluding_LTEE_named	all_structurally_mapped_proteins	UniProt_GO_MF	GO:0042802	2	14	61	267	0.870649459795362	1	1
+sensitivity_exact_excluding_LTEE_named	all_structurally_mapped_proteins	UniProt_GO_MF	GO:0000287	1	14	42	267	0.914747903107482	1	1
+sensitivity_exact_excluding_LTEE_named	all_structurally_mapped_proteins	UniProt_GO_MF	GO:0000049	0	14	6	267	1	1	1
+sensitivity_exact_excluding_LTEE_named	all_structurally_mapped_proteins	UniProt_GO_MF	GO:0000976	0	14	5	267	1	1	1
+sensitivity_exact_excluding_LTEE_named	all_structurally_mapped_proteins	UniProt_GO_MF	GO:0003723	0	14	9	267	1	1	1
+sensitivity_exact_excluding_LTEE_named	all_structurally_mapped_proteins	UniProt_GO_MF	GO:0003735	0	14	6	267	1	1	1
+sensitivity_exact_excluding_LTEE_named	all_structurally_mapped_proteins	UniProt_GO_MF	GO:0004222	0	14	5	267	1	1	1
+sensitivity_exact_excluding_LTEE_named	all_structurally_mapped_proteins	UniProt_GO_MF	GO:0005509	0	14	5	267	1	1	1
+sensitivity_exact_excluding_LTEE_named	all_structurally_mapped_proteins	UniProt_GO_MF	GO:0005524	0	14	39	267	1	1	1
+sensitivity_exact_excluding_LTEE_named	all_structurally_mapped_proteins	UniProt_GO_MF	GO:0008198	0	14	5	267	1	1	1
+sensitivity_exact_excluding_LTEE_named	all_structurally_mapped_proteins	UniProt_GO_MF	GO:0009055	0	14	6	267	1	1	1
+sensitivity_exact_excluding_LTEE_named	all_structurally_mapped_proteins	UniProt_GO_MF	GO:0016887	0	14	19	267	1	1	1
+sensitivity_exact_excluding_LTEE_named	all_structurally_mapped_proteins	UniProt_GO_MF	GO:0020037	0	14	6	267	1	1	1
+sensitivity_exact_excluding_LTEE_named	all_structurally_mapped_proteins	UniProt_GO_MF	GO:0030145	0	14	14	267	1	1	1
+sensitivity_exact_excluding_LTEE_named	all_structurally_mapped_proteins	UniProt_GO_MF	GO:0046872	0	14	11	267	1	1	1
+sensitivity_exact_excluding_LTEE_named	all_structurally_mapped_proteins	UniProt_GO_MF	GO:0051287	0	14	5	267	1	1	1
+sensitivity_exact_excluding_LTEE_named	all_structurally_mapped_proteins	UniProt_keyword	4Fe-4S	3	14	12	267	0.0191665995728221	0.996380233968018	1
+sensitivity_exact_excluding_LTEE_named	all_structurally_mapped_proteins	UniProt_keyword	FAD	2	14	6	267	0.0340103253928108	0.996380233968018	1
+sensitivity_exact_excluding_LTEE_named	all_structurally_mapped_proteins	UniProt_keyword	Iron-sulfur	3	14	15	267	0.0360137433964343	0.996380233968018	1
+sensitivity_exact_excluding_LTEE_named	all_structurally_mapped_proteins	UniProt_keyword	Metal-binding	10	14	130	267	0.0693939326727552	1	1
+sensitivity_exact_excluding_LTEE_named	all_structurally_mapped_proteins	UniProt_keyword	Flavoprotein	2	14	9	267	0.0744957188974218	1	1
+sensitivity_exact_excluding_LTEE_named	all_structurally_mapped_proteins	UniProt_keyword	Zinc	5	14	47	267	0.078319462526878	1	1
+sensitivity_exact_excluding_LTEE_named	all_structurally_mapped_proteins	UniProt_keyword	Iron	4	14	35	267	0.0947617108091559	1	1
+sensitivity_exact_excluding_LTEE_named	all_structurally_mapped_proteins	UniProt_keyword	Repeat	2	14	11	267	0.10710968853823	1	1
+sensitivity_exact_excluding_LTEE_named	all_structurally_mapped_proteins	UniProt_keyword	Phosphoprotein	2	14	14	267	0.16185547415917	1	1
+sensitivity_exact_excluding_LTEE_named	all_structurally_mapped_proteins	UniProt_keyword	DNA-binding	3	14	30	267	0.198624463454064	1	1
+sensitivity_exact_excluding_LTEE_named	all_structurally_mapped_proteins	UniProt_keyword	2Fe-2S	1	14	5	267	0.237682847147339	1	1
+sensitivity_exact_excluding_LTEE_named	all_structurally_mapped_proteins	UniProt_keyword	Cobalt	1	14	5	267	0.237682847147339	1	1
+sensitivity_exact_excluding_LTEE_named	all_structurally_mapped_proteins	UniProt_keyword	Fatty acid metabolism	1	14	5	267	0.237682847147339	1	1
+sensitivity_exact_excluding_LTEE_named	all_structurally_mapped_proteins	UniProt_keyword	Lipid biosynthesis	1	14	5	267	0.237682847147339	1	1
+sensitivity_exact_excluding_LTEE_named	all_structurally_mapped_proteins	UniProt_keyword	Lipoprotein	1	14	5	267	0.237682847147339	1	1
+sensitivity_exact_excluding_LTEE_named	all_structurally_mapped_proteins	UniProt_keyword	Palmitate	1	14	5	267	0.237682847147339	1	1
+sensitivity_exact_excluding_LTEE_named	all_structurally_mapped_proteins	UniProt_keyword	Isomerase	2	14	18	267	0.241331767755789	1	1
+sensitivity_exact_excluding_LTEE_named	all_structurally_mapped_proteins	UniProt_keyword	S-adenosyl-L-methionine	1	14	6	267	0.278417351498244	1	1
+sensitivity_exact_excluding_LTEE_named	all_structurally_mapped_proteins	UniProt_keyword	Electron transport	1	14	7	267	0.317122934176499	1	1
+sensitivity_exact_excluding_LTEE_named	all_structurally_mapped_proteins	UniProt_keyword	Nuclease	1	14	7	267	0.317122934176499	1	1
+sensitivity_exact_excluding_LTEE_named	all_structurally_mapped_proteins	UniProt_keyword	tRNA processing	1	14	7	267	0.317122934176499	1	1
+sensitivity_exact_excluding_LTEE_named	all_structurally_mapped_proteins	UniProt_keyword	Transcription regulation	2	14	22	267	0.323458577202261	1	1
+sensitivity_exact_excluding_LTEE_named	all_structurally_mapped_proteins	UniProt_keyword	Lipid metabolism	1	14	8	267	0.353893237720842	1	1
+sensitivity_exact_excluding_LTEE_named	all_structurally_mapped_proteins	UniProt_keyword	Oxidoreductase	3	14	42	267	0.382449034508452	1	1
+sensitivity_exact_excluding_LTEE_named	all_structurally_mapped_proteins	UniProt_keyword	Transcription	2	14	25	267	0.384476252876044	1	1
+sensitivity_exact_excluding_LTEE_named	all_structurally_mapped_proteins	UniProt_keyword	Amino-acid biosynthesis	1	14	9	267	0.388817927573769	1	1
+sensitivity_exact_excluding_LTEE_named	all_structurally_mapped_proteins	UniProt_keyword	Cell outer membrane	1	14	9	267	0.388817927573769	1	1
+sensitivity_exact_excluding_LTEE_named	all_structurally_mapped_proteins	UniProt_keyword	Activator	1	14	11	267	0.453470162001989	1	1
+sensitivity_exact_excluding_LTEE_named	all_structurally_mapped_proteins	UniProt_keyword	Carbohydrate metabolism	1	14	11	267	0.453470162001989	1	1
+sensitivity_exact_excluding_LTEE_named	all_structurally_mapped_proteins	UniProt_keyword	NADP	1	14	11	267	0.453470162001989	1	1
+sensitivity_exact_excluding_LTEE_named	all_structurally_mapped_proteins	UniProt_keyword	Manganese	1	14	15	267	0.564166062278076	1	1
+sensitivity_exact_excluding_LTEE_named	all_structurally_mapped_proteins	UniProt_keyword	Hydrolase	3	14	55	267	0.578967388706221	1	1
+sensitivity_exact_excluding_LTEE_named	all_structurally_mapped_proteins	UniProt_keyword	Acetylation	1	14	17	267	0.611337995776531	1	1
+sensitivity_exact_excluding_LTEE_named	all_structurally_mapped_proteins	UniProt_keyword	Cytoplasm	3	14	65	267	0.706317583899168	1	1
+sensitivity_exact_excluding_LTEE_named	all_structurally_mapped_proteins	UniProt_keyword	Periplasm	1	14	24	267	0.741671380740723	1	1
+sensitivity_exact_excluding_LTEE_named	all_structurally_mapped_proteins	UniProt_keyword	Transferase	2	14	55	267	0.824172818607679	1	1
+sensitivity_exact_excluding_LTEE_named	all_structurally_mapped_proteins	UniProt_keyword	Magnesium	2	14	57	267	0.840967726236618	1	1
+sensitivity_exact_excluding_LTEE_named	all_structurally_mapped_proteins	UniProt_keyword	Transport	1	14	34	267	0.858937483800205	1	1
+sensitivity_exact_excluding_LTEE_named	all_structurally_mapped_proteins	UniProt_keyword	Signal	1	14	36	267	0.875414262090968	1	1
+sensitivity_exact_excluding_LTEE_named	all_structurally_mapped_proteins	UniProt_keyword	Direct protein sequencing	5	14	128	267	0.888704084486333	1	1
+sensitivity_exact_excluding_LTEE_named	all_structurally_mapped_proteins	UniProt_keyword	Nucleotide-binding	2	14	66	267	0.901159483487603	1	1
+sensitivity_exact_excluding_LTEE_named	all_structurally_mapped_proteins	UniProt_keyword	Membrane	1	14	47	267	0.938353824434933	1	1
+sensitivity_exact_excluding_LTEE_named	all_structurally_mapped_proteins	UniProt_keyword	3D-structure	14	14	267	267	1	1	1
+sensitivity_exact_excluding_LTEE_named	all_structurally_mapped_proteins	UniProt_keyword	ATP-binding	0	14	58	267	1	1	1
+sensitivity_exact_excluding_LTEE_named	all_structurally_mapped_proteins	UniProt_keyword	Allosteric enzyme	0	14	6	267	1	1	1
+sensitivity_exact_excluding_LTEE_named	all_structurally_mapped_proteins	UniProt_keyword	Antibiotic resistance	0	14	9	267	1	1	1
+sensitivity_exact_excluding_LTEE_named	all_structurally_mapped_proteins	UniProt_keyword	Calcium	0	14	7	267	1	1	1
+sensitivity_exact_excluding_LTEE_named	all_structurally_mapped_proteins	UniProt_keyword	Cell cycle	0	14	5	267	1	1	1
+sensitivity_exact_excluding_LTEE_named	all_structurally_mapped_proteins	UniProt_keyword	Cell division	0	14	5	267	1	1	1
+sensitivity_exact_excluding_LTEE_named	all_structurally_mapped_proteins	UniProt_keyword	Cell inner membrane	0	14	36	267	1	1	1
+sensitivity_exact_excluding_LTEE_named	all_structurally_mapped_proteins	UniProt_keyword	Cell membrane	0	14	38	267	1	1	1
+sensitivity_exact_excluding_LTEE_named	all_structurally_mapped_proteins	UniProt_keyword	Chaperone	0	14	5	267	1	1	1
+sensitivity_exact_excluding_LTEE_named	all_structurally_mapped_proteins	UniProt_keyword	Copper	0	14	5	267	1	1	1
+sensitivity_exact_excluding_LTEE_named	all_structurally_mapped_proteins	UniProt_keyword	DNA damage	0	14	10	267	1	1	1
+sensitivity_exact_excluding_LTEE_named	all_structurally_mapped_proteins	UniProt_keyword	DNA repair	0	14	10	267	1	1	1
+sensitivity_exact_excluding_LTEE_named	all_structurally_mapped_proteins	UniProt_keyword	DNA replication	0	14	8	267	1	1	1
+sensitivity_exact_excluding_LTEE_named	all_structurally_mapped_proteins	UniProt_keyword	Disulfide bond	0	14	7	267	1	1	1
+sensitivity_exact_excluding_LTEE_named	all_structurally_mapped_proteins	UniProt_keyword	Helicase	0	14	5	267	1	1	1
+sensitivity_exact_excluding_LTEE_named	all_structurally_mapped_proteins	UniProt_keyword	Heme	0	14	5	267	1	1	1
+sensitivity_exact_excluding_LTEE_named	all_structurally_mapped_proteins	UniProt_keyword	Ion transport	0	14	10	267	1	1	1
+sensitivity_exact_excluding_LTEE_named	all_structurally_mapped_proteins	UniProt_keyword	Iron transport	0	14	5	267	1	1	1
+sensitivity_exact_excluding_LTEE_named	all_structurally_mapped_proteins	UniProt_keyword	Kinase	0	14	14	267	1	1	1
+sensitivity_exact_excluding_LTEE_named	all_structurally_mapped_proteins	UniProt_keyword	Ligase	0	14	14	267	1	1	1
+sensitivity_exact_excluding_LTEE_named	all_structurally_mapped_proteins	UniProt_keyword	Lyase	0	14	18	267	1	1	1
+sensitivity_exact_excluding_LTEE_named	all_structurally_mapped_proteins	UniProt_keyword	Metalloprotease	0	14	8	267	1	1	1
+sensitivity_exact_excluding_LTEE_named	all_structurally_mapped_proteins	UniProt_keyword	Methyltransferase	0	14	5	267	1	1	1
+sensitivity_exact_excluding_LTEE_named	all_structurally_mapped_proteins	UniProt_keyword	Multifunctional enzyme	0	14	6	267	1	1	1
+sensitivity_exact_excluding_LTEE_named	all_structurally_mapped_proteins	UniProt_keyword	NAD	0	14	14	267	1	1	1
+sensitivity_exact_excluding_LTEE_named	all_structurally_mapped_proteins	UniProt_keyword	Nucleotidyltransferase	0	14	11	267	1	1	1
+sensitivity_exact_excluding_LTEE_named	all_structurally_mapped_proteins	UniProt_keyword	Protease	0	14	10	267	1	1	1
+sensitivity_exact_excluding_LTEE_named	all_structurally_mapped_proteins	UniProt_keyword	RNA-binding	0	14	16	267	1	1	1
+sensitivity_exact_excluding_LTEE_named	all_structurally_mapped_proteins	UniProt_keyword	Reference proteome	14	14	267	267	1	1	1
+sensitivity_exact_excluding_LTEE_named	all_structurally_mapped_proteins	UniProt_keyword	Repressor	0	14	11	267	1	1	1
+sensitivity_exact_excluding_LTEE_named	all_structurally_mapped_proteins	UniProt_keyword	Ribonucleoprotein	0	14	6	267	1	1	1
+sensitivity_exact_excluding_LTEE_named	all_structurally_mapped_proteins	UniProt_keyword	Ribosomal protein	0	14	6	267	1	1	1
+sensitivity_exact_excluding_LTEE_named	all_structurally_mapped_proteins	UniProt_keyword	Stress response	0	14	13	267	1	1	1
+sensitivity_exact_excluding_LTEE_named	all_structurally_mapped_proteins	UniProt_keyword	Translocase	0	14	8	267	1	1	1
+sensitivity_exact_excluding_LTEE_named	all_structurally_mapped_proteins	UniProt_keyword	Transmembrane	0	14	24	267	1	1	1
+sensitivity_exact_excluding_LTEE_named	all_structurally_mapped_proteins	UniProt_keyword	Transmembrane beta strand	0	14	6	267	1	1	1
+sensitivity_exact_excluding_LTEE_named	all_structurally_mapped_proteins	UniProt_keyword	Transmembrane helix	0	14	18	267	1	1	1
+sensitivity_exact_excluding_LTEE_named	all_structurally_mapped_proteins	UniProt_keyword	Tricarboxylic acid cycle	0	14	8	267	1	1	1
+sensitivity_exact_excluding_LTEE_named	all_structurally_mapped_proteins	UniProt_keyword	Two-component regulatory system	0	14	5	267	1	1	1
+sensitivity_exact_excluding_LTEE_named	all_structurally_mapped_proteins	UniProt_keyword	rRNA-binding	0	14	5	267	1	1	1
+sensitivity_exact_excluding_LTEE_named	source_annotated_proteins_only	KEGG	eco02026	2	9	5	176	0.0215442909390464	0.6032401462933	1
+sensitivity_exact_excluding_LTEE_named	source_annotated_proteins_only	KEGG	eco00230	2	9	12	176	0.117459624144132	1	1
+sensitivity_exact_excluding_LTEE_named	source_annotated_proteins_only	KEGG	eco01232	2	9	12	176	0.117459624144132	1	1
+sensitivity_exact_excluding_LTEE_named	source_annotated_proteins_only	KEGG	eco00053	1	9	5	176	0.233229420303195	1	1
+sensitivity_exact_excluding_LTEE_named	source_annotated_proteins_only	KEGG	eco00040	1	9	6	176	0.273585766603027	1	1
+sensitivity_exact_excluding_LTEE_named	source_annotated_proteins_only	KEGG	eco00650	1	9	6	176	0.273585766603027	1	1
+sensitivity_exact_excluding_LTEE_named	source_annotated_proteins_only	KEGG	eco02024	1	9	6	176	0.273585766603027	1	1
+sensitivity_exact_excluding_LTEE_named	source_annotated_proteins_only	KEGG	eco01230	1	9	9	176	0.383571910538872	1	1
+sensitivity_exact_excluding_LTEE_named	source_annotated_proteins_only	KEGG	eco01100	6	9	112	176	0.575231112737976	1	1
+sensitivity_exact_excluding_LTEE_named	source_annotated_proteins_only	KEGG	eco02020	1	9	16	176	0.584787566893059	1	1
+sensitivity_exact_excluding_LTEE_named	source_annotated_proteins_only	KEGG	eco01240	1	9	18	176	0.630323836089929	1	1
+sensitivity_exact_excluding_LTEE_named	source_annotated_proteins_only	KEGG	eco01120	2	9	39	176	0.632494395110802	1	1
+sensitivity_exact_excluding_LTEE_named	source_annotated_proteins_only	KEGG	eco01110	2	9	44	176	0.706667388376204	1	1
+sensitivity_exact_excluding_LTEE_named	source_annotated_proteins_only	KEGG	eco00020	0	9	5	176	1	1	1
+sensitivity_exact_excluding_LTEE_named	source_annotated_proteins_only	KEGG	eco00051	0	9	5	176	1	1	1
+sensitivity_exact_excluding_LTEE_named	source_annotated_proteins_only	KEGG	eco00190	0	9	6	176	1	1	1
+sensitivity_exact_excluding_LTEE_named	source_annotated_proteins_only	KEGG	eco00240	0	9	10	176	1	1	1
+sensitivity_exact_excluding_LTEE_named	source_annotated_proteins_only	KEGG	eco00480	0	9	6	176	1	1	1
+sensitivity_exact_excluding_LTEE_named	source_annotated_proteins_only	KEGG	eco00520	0	9	5	176	1	1	1
+sensitivity_exact_excluding_LTEE_named	source_annotated_proteins_only	KEGG	eco00620	0	9	11	176	1	1	1
+sensitivity_exact_excluding_LTEE_named	source_annotated_proteins_only	KEGG	eco00630	0	9	7	176	1	1	1
+sensitivity_exact_excluding_LTEE_named	source_annotated_proteins_only	KEGG	eco00720	0	9	6	176	1	1	1
+sensitivity_exact_excluding_LTEE_named	source_annotated_proteins_only	KEGG	eco01200	0	9	15	176	1	1	1
+sensitivity_exact_excluding_LTEE_named	source_annotated_proteins_only	KEGG	eco01501	0	9	6	176	1	1	1
+sensitivity_exact_excluding_LTEE_named	source_annotated_proteins_only	KEGG	eco02010	0	9	12	176	1	1	1
+sensitivity_exact_excluding_LTEE_named	source_annotated_proteins_only	KEGG	eco03010	0	9	6	176	1	1	1
+sensitivity_exact_excluding_LTEE_named	source_annotated_proteins_only	KEGG	eco03018	0	9	7	176	1	1	1
+sensitivity_exact_excluding_LTEE_named	source_annotated_proteins_only	KEGG	eco03440	0	9	5	176	1	1	1
+sensitivity_exact_excluding_LTEE_named	source_annotated_proteins_only	UniProt_GO_BP	GO:0009410	2	14	7	249	0.0525202831682248	0.711627203206193	1
+sensitivity_exact_excluding_LTEE_named	source_annotated_proteins_only	UniProt_GO_BP	GO:0006351	2	14	8	249	0.0677740193529707	0.711627203206193	1
+sensitivity_exact_excluding_LTEE_named	source_annotated_proteins_only	UniProt_GO_BP	GO:0045893	2	14	12	249	0.140240721403227	0.981685049822591	1
+sensitivity_exact_excluding_LTEE_named	source_annotated_proteins_only	UniProt_GO_BP	GO:0009061	1	14	6	249	0.295909568225929	1	1
+sensitivity_exact_excluding_LTEE_named	source_annotated_proteins_only	UniProt_GO_BP	GO:0006974	1	14	23	249	0.752295687359644	1	1
+sensitivity_exact_excluding_LTEE_named	source_annotated_proteins_only	UniProt_GO_BP	GO:0002181	0	14	6	249	1	1	1
+sensitivity_exact_excluding_LTEE_named	source_annotated_proteins_only	UniProt_GO_BP	GO:0006099	0	14	6	249	1	1	1
+sensitivity_exact_excluding_LTEE_named	source_annotated_proteins_only	UniProt_GO_BP	GO:0006261	0	14	6	249	1	1	1
+sensitivity_exact_excluding_LTEE_named	source_annotated_proteins_only	UniProt_GO_BP	GO:0006355	0	14	11	249	1	1	1
+sensitivity_exact_excluding_LTEE_named	source_annotated_proteins_only	UniProt_GO_BP	GO:0006508	0	14	8	249	1	1	1
+sensitivity_exact_excluding_LTEE_named	source_annotated_proteins_only	UniProt_GO_BP	GO:0006879	0	14	5	249	1	1	1
+sensitivity_exact_excluding_LTEE_named	source_annotated_proteins_only	UniProt_GO_BP	GO:0006979	0	14	7	249	1	1	1
+sensitivity_exact_excluding_LTEE_named	source_annotated_proteins_only	UniProt_GO_BP	GO:0009314	0	14	6	249	1	1	1
+sensitivity_exact_excluding_LTEE_named	source_annotated_proteins_only	UniProt_GO_BP	GO:0009408	0	14	9	249	1	1	1
+sensitivity_exact_excluding_LTEE_named	source_annotated_proteins_only	UniProt_GO_BP	GO:0031564	0	14	6	249	1	1	1
+sensitivity_exact_excluding_LTEE_named	source_annotated_proteins_only	UniProt_GO_BP	GO:0032784	0	14	6	249	1	1	1
+sensitivity_exact_excluding_LTEE_named	source_annotated_proteins_only	UniProt_GO_BP	GO:0036460	0	14	5	249	1	1	1
+sensitivity_exact_excluding_LTEE_named	source_annotated_proteins_only	UniProt_GO_BP	GO:0042128	0	14	5	249	1	1	1
+sensitivity_exact_excluding_LTEE_named	source_annotated_proteins_only	UniProt_GO_BP	GO:0045892	0	14	11	249	1	1	1
+sensitivity_exact_excluding_LTEE_named	source_annotated_proteins_only	UniProt_GO_BP	GO:0051289	0	14	9	249	1	1	1
+sensitivity_exact_excluding_LTEE_named	source_annotated_proteins_only	UniProt_GO_BP	GO:0051301	0	14	5	249	1	1	1
+sensitivity_exact_excluding_LTEE_named	source_annotated_proteins_only	UniProt_GO_MF	GO:0071949	2	13	5	261	0.021092048335643	0.54839325672672	1
+sensitivity_exact_excluding_LTEE_named	source_annotated_proteins_only	UniProt_GO_MF	GO:0005506	2	13	10	261	0.0822707603817765	0.724081453339266	1
+sensitivity_exact_excluding_LTEE_named	source_annotated_proteins_only	UniProt_GO_MF	GO:0051539	2	13	11	261	0.0977282541336463	0.724081453339266	1
+sensitivity_exact_excluding_LTEE_named	source_annotated_proteins_only	UniProt_GO_MF	GO:0008270	4	13	39	261	0.111397146667579	0.724081453339266	1
+sensitivity_exact_excluding_LTEE_named	source_annotated_proteins_only	UniProt_GO_MF	GO:0003676	1	13	5	261	0.227011196744003	0.98371518589068	1
+sensitivity_exact_excluding_LTEE_named	source_annotated_proteins_only	UniProt_GO_MF	GO:0016491	1	13	5	261	0.227011196744003	0.98371518589068	1
+sensitivity_exact_excluding_LTEE_named	source_annotated_proteins_only	UniProt_GO_MF	GO:0003677	2	13	21	261	0.281258621652493	0.986929632599808	1
+sensitivity_exact_excluding_LTEE_named	source_annotated_proteins_only	UniProt_GO_MF	GO:0000987	1	13	7	261	0.303670656184556	0.986929632599808	1
+sensitivity_exact_excluding_LTEE_named	source_annotated_proteins_only	UniProt_GO_MF	GO:0003700	1	13	12	261	0.465684618400656	1	1
+sensitivity_exact_excluding_LTEE_named	source_annotated_proteins_only	UniProt_GO_MF	GO:0042803	2	13	49	261	0.739010341656125	1	1
+sensitivity_exact_excluding_LTEE_named	source_annotated_proteins_only	UniProt_GO_MF	GO:0042802	2	13	61	261	0.850903046927253	1	1
+sensitivity_exact_excluding_LTEE_named	source_annotated_proteins_only	UniProt_GO_MF	GO:0000287	1	13	42	261	0.903694950814775	1	1
+sensitivity_exact_excluding_LTEE_named	source_annotated_proteins_only	UniProt_GO_MF	GO:0000049	0	13	6	261	1	1	1
+sensitivity_exact_excluding_LTEE_named	source_annotated_proteins_only	UniProt_GO_MF	GO:0000976	0	13	5	261	1	1	1
+sensitivity_exact_excluding_LTEE_named	source_annotated_proteins_only	UniProt_GO_MF	GO:0003723	0	13	9	261	1	1	1
+sensitivity_exact_excluding_LTEE_named	source_annotated_proteins_only	UniProt_GO_MF	GO:0003735	0	13	6	261	1	1	1
+sensitivity_exact_excluding_LTEE_named	source_annotated_proteins_only	UniProt_GO_MF	GO:0004222	0	13	5	261	1	1	1
+sensitivity_exact_excluding_LTEE_named	source_annotated_proteins_only	UniProt_GO_MF	GO:0005509	0	13	5	261	1	1	1
+sensitivity_exact_excluding_LTEE_named	source_annotated_proteins_only	UniProt_GO_MF	GO:0005524	0	13	39	261	1	1	1
+sensitivity_exact_excluding_LTEE_named	source_annotated_proteins_only	UniProt_GO_MF	GO:0008198	0	13	5	261	1	1	1
+sensitivity_exact_excluding_LTEE_named	source_annotated_proteins_only	UniProt_GO_MF	GO:0009055	0	13	6	261	1	1	1
+sensitivity_exact_excluding_LTEE_named	source_annotated_proteins_only	UniProt_GO_MF	GO:0016887	0	13	19	261	1	1	1
+sensitivity_exact_excluding_LTEE_named	source_annotated_proteins_only	UniProt_GO_MF	GO:0020037	0	13	6	261	1	1	1
+sensitivity_exact_excluding_LTEE_named	source_annotated_proteins_only	UniProt_GO_MF	GO:0030145	0	13	14	261	1	1	1
+sensitivity_exact_excluding_LTEE_named	source_annotated_proteins_only	UniProt_GO_MF	GO:0046872	0	13	11	261	1	1	1
+sensitivity_exact_excluding_LTEE_named	source_annotated_proteins_only	UniProt_GO_MF	GO:0051287	0	13	5	261	1	1	1
+sensitivity_exact_excluding_LTEE_named	source_annotated_proteins_only	UniProt_keyword	4Fe-4S	3	14	12	267	0.0191665995728221	0.996380233968018	1
+sensitivity_exact_excluding_LTEE_named	source_annotated_proteins_only	UniProt_keyword	FAD	2	14	6	267	0.0340103253928108	0.996380233968018	1
+sensitivity_exact_excluding_LTEE_named	source_annotated_proteins_only	UniProt_keyword	Iron-sulfur	3	14	15	267	0.0360137433964343	0.996380233968018	1
+sensitivity_exact_excluding_LTEE_named	source_annotated_proteins_only	UniProt_keyword	Metal-binding	10	14	130	267	0.0693939326727552	1	1
+sensitivity_exact_excluding_LTEE_named	source_annotated_proteins_only	UniProt_keyword	Flavoprotein	2	14	9	267	0.0744957188974218	1	1
+sensitivity_exact_excluding_LTEE_named	source_annotated_proteins_only	UniProt_keyword	Zinc	5	14	47	267	0.078319462526878	1	1
+sensitivity_exact_excluding_LTEE_named	source_annotated_proteins_only	UniProt_keyword	Iron	4	14	35	267	0.0947617108091559	1	1
+sensitivity_exact_excluding_LTEE_named	source_annotated_proteins_only	UniProt_keyword	Repeat	2	14	11	267	0.10710968853823	1	1
+sensitivity_exact_excluding_LTEE_named	source_annotated_proteins_only	UniProt_keyword	Phosphoprotein	2	14	14	267	0.16185547415917	1	1
+sensitivity_exact_excluding_LTEE_named	source_annotated_proteins_only	UniProt_keyword	DNA-binding	3	14	30	267	0.198624463454064	1	1
+sensitivity_exact_excluding_LTEE_named	source_annotated_proteins_only	UniProt_keyword	2Fe-2S	1	14	5	267	0.237682847147339	1	1
+sensitivity_exact_excluding_LTEE_named	source_annotated_proteins_only	UniProt_keyword	Cobalt	1	14	5	267	0.237682847147339	1	1
+sensitivity_exact_excluding_LTEE_named	source_annotated_proteins_only	UniProt_keyword	Fatty acid metabolism	1	14	5	267	0.237682847147339	1	1
+sensitivity_exact_excluding_LTEE_named	source_annotated_proteins_only	UniProt_keyword	Lipid biosynthesis	1	14	5	267	0.237682847147339	1	1
+sensitivity_exact_excluding_LTEE_named	source_annotated_proteins_only	UniProt_keyword	Lipoprotein	1	14	5	267	0.237682847147339	1	1
+sensitivity_exact_excluding_LTEE_named	source_annotated_proteins_only	UniProt_keyword	Palmitate	1	14	5	267	0.237682847147339	1	1
+sensitivity_exact_excluding_LTEE_named	source_annotated_proteins_only	UniProt_keyword	Isomerase	2	14	18	267	0.241331767755789	1	1
+sensitivity_exact_excluding_LTEE_named	source_annotated_proteins_only	UniProt_keyword	S-adenosyl-L-methionine	1	14	6	267	0.278417351498244	1	1
+sensitivity_exact_excluding_LTEE_named	source_annotated_proteins_only	UniProt_keyword	Electron transport	1	14	7	267	0.317122934176499	1	1
+sensitivity_exact_excluding_LTEE_named	source_annotated_proteins_only	UniProt_keyword	Nuclease	1	14	7	267	0.317122934176499	1	1
+sensitivity_exact_excluding_LTEE_named	source_annotated_proteins_only	UniProt_keyword	tRNA processing	1	14	7	267	0.317122934176499	1	1
+sensitivity_exact_excluding_LTEE_named	source_annotated_proteins_only	UniProt_keyword	Transcription regulation	2	14	22	267	0.323458577202261	1	1
+sensitivity_exact_excluding_LTEE_named	source_annotated_proteins_only	UniProt_keyword	Lipid metabolism	1	14	8	267	0.353893237720842	1	1
+sensitivity_exact_excluding_LTEE_named	source_annotated_proteins_only	UniProt_keyword	Oxidoreductase	3	14	42	267	0.382449034508452	1	1
+sensitivity_exact_excluding_LTEE_named	source_annotated_proteins_only	UniProt_keyword	Transcription	2	14	25	267	0.384476252876044	1	1
+sensitivity_exact_excluding_LTEE_named	source_annotated_proteins_only	UniProt_keyword	Amino-acid biosynthesis	1	14	9	267	0.388817927573769	1	1
+sensitivity_exact_excluding_LTEE_named	source_annotated_proteins_only	UniProt_keyword	Cell outer membrane	1	14	9	267	0.388817927573769	1	1
+sensitivity_exact_excluding_LTEE_named	source_annotated_proteins_only	UniProt_keyword	Activator	1	14	11	267	0.453470162001989	1	1
+sensitivity_exact_excluding_LTEE_named	source_annotated_proteins_only	UniProt_keyword	Carbohydrate metabolism	1	14	11	267	0.453470162001989	1	1
+sensitivity_exact_excluding_LTEE_named	source_annotated_proteins_only	UniProt_keyword	NADP	1	14	11	267	0.453470162001989	1	1
+sensitivity_exact_excluding_LTEE_named	source_annotated_proteins_only	UniProt_keyword	Manganese	1	14	15	267	0.564166062278076	1	1
+sensitivity_exact_excluding_LTEE_named	source_annotated_proteins_only	UniProt_keyword	Hydrolase	3	14	55	267	0.578967388706221	1	1
+sensitivity_exact_excluding_LTEE_named	source_annotated_proteins_only	UniProt_keyword	Acetylation	1	14	17	267	0.611337995776531	1	1
+sensitivity_exact_excluding_LTEE_named	source_annotated_proteins_only	UniProt_keyword	Cytoplasm	3	14	65	267	0.706317583899168	1	1
+sensitivity_exact_excluding_LTEE_named	source_annotated_proteins_only	UniProt_keyword	Periplasm	1	14	24	267	0.741671380740723	1	1
+sensitivity_exact_excluding_LTEE_named	source_annotated_proteins_only	UniProt_keyword	Transferase	2	14	55	267	0.824172818607679	1	1
+sensitivity_exact_excluding_LTEE_named	source_annotated_proteins_only	UniProt_keyword	Magnesium	2	14	57	267	0.840967726236618	1	1
+sensitivity_exact_excluding_LTEE_named	source_annotated_proteins_only	UniProt_keyword	Transport	1	14	34	267	0.858937483800205	1	1
+sensitivity_exact_excluding_LTEE_named	source_annotated_proteins_only	UniProt_keyword	Signal	1	14	36	267	0.875414262090968	1	1
+sensitivity_exact_excluding_LTEE_named	source_annotated_proteins_only	UniProt_keyword	Direct protein sequencing	5	14	128	267	0.888704084486333	1	1
+sensitivity_exact_excluding_LTEE_named	source_annotated_proteins_only	UniProt_keyword	Nucleotide-binding	2	14	66	267	0.901159483487603	1	1
+sensitivity_exact_excluding_LTEE_named	source_annotated_proteins_only	UniProt_keyword	Membrane	1	14	47	267	0.938353824434933	1	1
+sensitivity_exact_excluding_LTEE_named	source_annotated_proteins_only	UniProt_keyword	3D-structure	14	14	267	267	1	1	1
+sensitivity_exact_excluding_LTEE_named	source_annotated_proteins_only	UniProt_keyword	ATP-binding	0	14	58	267	1	1	1
+sensitivity_exact_excluding_LTEE_named	source_annotated_proteins_only	UniProt_keyword	Allosteric enzyme	0	14	6	267	1	1	1
+sensitivity_exact_excluding_LTEE_named	source_annotated_proteins_only	UniProt_keyword	Antibiotic resistance	0	14	9	267	1	1	1
+sensitivity_exact_excluding_LTEE_named	source_annotated_proteins_only	UniProt_keyword	Calcium	0	14	7	267	1	1	1
+sensitivity_exact_excluding_LTEE_named	source_annotated_proteins_only	UniProt_keyword	Cell cycle	0	14	5	267	1	1	1
+sensitivity_exact_excluding_LTEE_named	source_annotated_proteins_only	UniProt_keyword	Cell division	0	14	5	267	1	1	1
+sensitivity_exact_excluding_LTEE_named	source_annotated_proteins_only	UniProt_keyword	Cell inner membrane	0	14	36	267	1	1	1
+sensitivity_exact_excluding_LTEE_named	source_annotated_proteins_only	UniProt_keyword	Cell membrane	0	14	38	267	1	1	1
+sensitivity_exact_excluding_LTEE_named	source_annotated_proteins_only	UniProt_keyword	Chaperone	0	14	5	267	1	1	1
+sensitivity_exact_excluding_LTEE_named	source_annotated_proteins_only	UniProt_keyword	Copper	0	14	5	267	1	1	1
+sensitivity_exact_excluding_LTEE_named	source_annotated_proteins_only	UniProt_keyword	DNA damage	0	14	10	267	1	1	1
+sensitivity_exact_excluding_LTEE_named	source_annotated_proteins_only	UniProt_keyword	DNA repair	0	14	10	267	1	1	1
+sensitivity_exact_excluding_LTEE_named	source_annotated_proteins_only	UniProt_keyword	DNA replication	0	14	8	267	1	1	1
+sensitivity_exact_excluding_LTEE_named	source_annotated_proteins_only	UniProt_keyword	Disulfide bond	0	14	7	267	1	1	1
+sensitivity_exact_excluding_LTEE_named	source_annotated_proteins_only	UniProt_keyword	Helicase	0	14	5	267	1	1	1
+sensitivity_exact_excluding_LTEE_named	source_annotated_proteins_only	UniProt_keyword	Heme	0	14	5	267	1	1	1
+sensitivity_exact_excluding_LTEE_named	source_annotated_proteins_only	UniProt_keyword	Ion transport	0	14	10	267	1	1	1
+sensitivity_exact_excluding_LTEE_named	source_annotated_proteins_only	UniProt_keyword	Iron transport	0	14	5	267	1	1	1
+sensitivity_exact_excluding_LTEE_named	source_annotated_proteins_only	UniProt_keyword	Kinase	0	14	14	267	1	1	1
+sensitivity_exact_excluding_LTEE_named	source_annotated_proteins_only	UniProt_keyword	Ligase	0	14	14	267	1	1	1
+sensitivity_exact_excluding_LTEE_named	source_annotated_proteins_only	UniProt_keyword	Lyase	0	14	18	267	1	1	1
+sensitivity_exact_excluding_LTEE_named	source_annotated_proteins_only	UniProt_keyword	Metalloprotease	0	14	8	267	1	1	1
+sensitivity_exact_excluding_LTEE_named	source_annotated_proteins_only	UniProt_keyword	Methyltransferase	0	14	5	267	1	1	1
+sensitivity_exact_excluding_LTEE_named	source_annotated_proteins_only	UniProt_keyword	Multifunctional enzyme	0	14	6	267	1	1	1
+sensitivity_exact_excluding_LTEE_named	source_annotated_proteins_only	UniProt_keyword	NAD	0	14	14	267	1	1	1
+sensitivity_exact_excluding_LTEE_named	source_annotated_proteins_only	UniProt_keyword	Nucleotidyltransferase	0	14	11	267	1	1	1
+sensitivity_exact_excluding_LTEE_named	source_annotated_proteins_only	UniProt_keyword	Protease	0	14	10	267	1	1	1
+sensitivity_exact_excluding_LTEE_named	source_annotated_proteins_only	UniProt_keyword	RNA-binding	0	14	16	267	1	1	1
+sensitivity_exact_excluding_LTEE_named	source_annotated_proteins_only	UniProt_keyword	Reference proteome	14	14	267	267	1	1	1
+sensitivity_exact_excluding_LTEE_named	source_annotated_proteins_only	UniProt_keyword	Repressor	0	14	11	267	1	1	1
+sensitivity_exact_excluding_LTEE_named	source_annotated_proteins_only	UniProt_keyword	Ribonucleoprotein	0	14	6	267	1	1	1
+sensitivity_exact_excluding_LTEE_named	source_annotated_proteins_only	UniProt_keyword	Ribosomal protein	0	14	6	267	1	1	1
+sensitivity_exact_excluding_LTEE_named	source_annotated_proteins_only	UniProt_keyword	Stress response	0	14	13	267	1	1	1
+sensitivity_exact_excluding_LTEE_named	source_annotated_proteins_only	UniProt_keyword	Translocase	0	14	8	267	1	1	1
+sensitivity_exact_excluding_LTEE_named	source_annotated_proteins_only	UniProt_keyword	Transmembrane	0	14	24	267	1	1	1
+sensitivity_exact_excluding_LTEE_named	source_annotated_proteins_only	UniProt_keyword	Transmembrane beta strand	0	14	6	267	1	1	1
+sensitivity_exact_excluding_LTEE_named	source_annotated_proteins_only	UniProt_keyword	Transmembrane helix	0	14	18	267	1	1	1
+sensitivity_exact_excluding_LTEE_named	source_annotated_proteins_only	UniProt_keyword	Tricarboxylic acid cycle	0	14	8	267	1	1	1
+sensitivity_exact_excluding_LTEE_named	source_annotated_proteins_only	UniProt_keyword	Two-component regulatory system	0	14	5	267	1	1	1
+sensitivity_exact_excluding_LTEE_named	source_annotated_proteins_only	UniProt_keyword	rRNA-binding	0	14	5	267	1	1	1

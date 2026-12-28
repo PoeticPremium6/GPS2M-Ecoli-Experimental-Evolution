@@ -1,0 +1,21 @@
+cohort	classification	category	sites	total_sites
+Public ALE	SIFTS	exact	519	553
+Public ALE	SIFTS	discordant	3	553
+Public ALE	SIFTS	unmapped	31	553
+Public ALE	public_mask	1_same_aa_same_decile	0	553
+Public ALE	public_mask	2_same_aa_within_one_decile	57	553
+Public ALE	public_mask	3_same_aa_any_position	253	553
+Public ALE	public_mask	4_same_class_within_one_decile	42	553
+Public ALE	public_mask	5_same_class_any_position	137	553
+Public ALE	public_mask	6_any_aa_within_one_decile	50	553
+Public ALE	public_mask	7_any_aa_any_position	14	553
+LTEE	SIFTS	exact	1353	1359
+LTEE	SIFTS	discordant	3	1359
+LTEE	SIFTS	unmapped	3	1359
+LTEE	public_mask	1_same_aa_same_decile	0	1359
+LTEE	public_mask	2_same_aa_within_one_decile	55	1359
+LTEE	public_mask	3_same_aa_any_position	684	1359
+LTEE	public_mask	4_same_class_within_one_decile	120	1359
+LTEE	public_mask	5_same_class_any_position	407	1359
+LTEE	public_mask	6_any_aa_within_one_decile	84	1359
+LTEE	public_mask	7_any_aa_any_position	9	1359

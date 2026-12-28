@@ -6,7 +6,7 @@ This is one part of the study. It does not rebuild the structural atlas, the ALE
 
 ## Run
 
-The reference execution used Python 3.8.17 and the direct dependency versions in `requirements.txt`; the full transitive environment is not yet locked. For a compatible environment, for example:
+The HPC reference execution used Python 3.8.17 and the direct dependency versions in `requirements.txt`. COBRApy 0.30.0 does not officially support Python 3.8; GitHub Actions uses Python 3.10 for its replay. The full transitive environment is not yet locked. For a compatible environment, for example:
 
     python -m pip install -r requirements.txt
     python run_replay.py --output /path/to/a/new/output_directory

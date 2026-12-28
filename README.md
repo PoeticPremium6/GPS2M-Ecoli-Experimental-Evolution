@@ -34,6 +34,10 @@ The [atlas geometry replay](atlas_geometry/README.md) recomputes the 666 archive
 
 The [manifest workflow](atlas_manifest/README.md) rebuilds the 6,330-site and 666-PDB manifests from archived preflight inputs. It does not reconstruct the original sequence-to-structure mapping.
 
+## Mutation-to-structure join
+
+The [mapping join](mapping_join/README.md) rebuilds the archived mutation and residue tables from existing UniProt mappings and structural-distance shards.
+
 ## Historical repository
 
 The original Data, Figures and Scripts directories remain as historical material. Their [original README](README_historical.md) describes an earlier interpretation.

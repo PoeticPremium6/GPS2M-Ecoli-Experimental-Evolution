@@ -12,4 +12,4 @@ The default workflow is a replay from frozen derived inputs, not a complete rebu
 
 The output report distinguishes an unrequested deposited-count replay from a passed one. The optional `--require-pixel-identical` report check enforces exact images in a controlled environment. Font and renderer differences can change pixels across systems, so the default CI check reports image matches without treating every difference as a scientific failure.
 
-The legacy public Git repository and this clean-history release have distinct histories. Preserve the old branch and compare the two before choosing an integration strategy. Do not publish the author kit or private record-level linkage. Source and component rights and the project licence must be resolved before public release.
+The manuscript analysis has been integrated into the existing repository history. The original directories remain for reference. The author kit and record-level cohort linkage are not included. See LICENSE.md and SOURCE_ACCESS.md for code licensing and source terms.

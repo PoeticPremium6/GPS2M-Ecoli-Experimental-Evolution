@@ -5,7 +5,7 @@ This analysis-only release accompanies the manuscript.
 * RpoB literature context and glucose scan: four exact variants; one outside the assayed region.
 * All 13 composite PNGs and all four new S8 panels passed pixel comparison in the local build.
 * The optional deposited-count replay matched slopes and fitting errors for 3,340 rows.
-* See SOURCE_ACCESS.md for upstream omissions and LICENSE.md for terms not yet approved.
+* See SOURCE_ACCESS.md for upstream limitations and third-party sources, and LICENSE.md for licensing.
 
-No DOI or new licence is asserted.
+No version-specific DOI is asserted.
 The author manuscript, original workbook and private linkage are excluded.

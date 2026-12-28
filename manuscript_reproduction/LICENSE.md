@@ -1,6 +1,5 @@
 # Licensing
 
-A public code license has not yet been selected by the authors. No license
-grant is made by this file. Third-party structures, datasets, model files and
-publication content remain subject to their respective terms. Confirm rights
-and select an appropriate license before public distribution.
+Project-authored code in this package is licensed under the MIT License. The licence text and copyright notice are in [LICENSE](../LICENSE).
+
+Third-party structures, datasets, model files and publication content retain their own terms. See [SOURCE_ACCESS.md](SOURCE_ACCESS.md).

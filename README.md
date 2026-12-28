@@ -24,4 +24,4 @@ Use Python 3.12 and follow the commands in the [analysis README](manuscript_repr
 
 ## Licence and source terms
 
-The historical repository licence is in [LICENSE](LICENSE). The manuscript package and third-party components have separate [licensing notes](manuscript_reproduction/LICENSE.md) and [source terms](manuscript_reproduction/SOURCE_ACCESS.md); these require author review before public redistribution.
+The historical repository licence is in [LICENSE](LICENSE). The manuscript package and third-party components have separate [licensing notes](manuscript_reproduction/LICENSE.md) and [source terms](manuscript_reproduction/SOURCE_ACCESS.md); see those files for source and reuse details.

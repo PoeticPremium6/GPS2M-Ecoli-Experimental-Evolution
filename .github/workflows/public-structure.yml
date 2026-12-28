@@ -17,5 +17,7 @@ jobs:
         run: python -B -m unittest discover -s upstream_public_structure/tests -v
       - name: Test atlas sodium-label repair
         run: python -B -m unittest discover -s atlas_integrity/tests -v
+      - name: Test atlas geometry comparison
+        run: python -B -m unittest discover -s atlas_geometry/tests -v
       - name: Rebuild and compare structural results
         run: python -B -u upstream_public_structure/run_structure.py --output "$RUNNER_TEMP/public_structure.tsv"

@@ -26,6 +26,10 @@ The [structural workflow](upstream_public_structure/README.md) rebuilds the publ
 
 The [sodium-label audit and repair](atlas_integrity/README.md) documents the missing labels and recreates corrected copies from the frozen atlas and original shard evidence.
 
+## Atlas coordinate geometry
+
+The [atlas geometry replay](atlas_geometry/README.md) recomputes the 666 archived PDB entries from local coordinates, using archived site mappings.
+
 ## Historical repository
 
 The original Data, Figures and Scripts directories remain as historical material. Their [original README](README_historical.md) describes an earlier interpretation.

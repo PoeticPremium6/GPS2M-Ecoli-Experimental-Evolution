@@ -1,0 +1,11 @@
+{
+  ".gitattributes": "705fd4d6451a31d36b3df7de96f83f30ac976c9b4a6d1e51671d8e2f33e2d0da",
+  "README.md": "0073c38f22d1692709709ac880a0e2d0816a4ca14c055f5e29837d01803ccd8b",
+  "comparison.py": "131249a94293c78c738d10a125d75c407148c59c92128d3fe3226665ae942111",
+  "requirements-hpc.txt": "6790bd800e38d2bf60164acc65332188ba8bad453c7b8739a054dd3dab569421",
+  "run_geometry.py": "3de281c39405c3e7cb337c8346a1811e3a0e288b04da5056006ed89370c4f784",
+  "sources/analyze_stage8f1_assembly_shard.py": "16ea97a3b6efc38695a13d490ffa1f3ca795403d55d1b7d0b218b39b7f1c4254",
+  "sources/analyze_stage8f1r_repair_shard.py": "6e1480de942ae8e5ad7ae735420f1f13db845a087dc0b2040ca8670f471b3ab6",
+  "tests/test_comparison.py": "640e3080a7ca6d15f453efdc7285bd2b9323646a20d65d827e8308d6015b93d7",
+  "tests/test_runner.py": "fcc84efb65684c47827f321d9b55731deda50a0fa1b8cb9b6a2e0977770e4175"
+}

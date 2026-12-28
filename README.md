@@ -30,6 +30,10 @@ The [sodium-label audit and repair](atlas_integrity/README.md) documents the mis
 
 The [atlas geometry replay](atlas_geometry/README.md) recomputes the 666 archived PDB entries from local coordinates, using archived site mappings.
 
+## Structural manifest reconstruction
+
+The [manifest workflow](atlas_manifest/README.md) rebuilds the 6,330-site and 666-PDB manifests from archived preflight inputs. It does not reconstruct the original sequence-to-structure mapping.
+
 ## Historical repository
 
 The original Data, Figures and Scripts directories remain as historical material. Their [original README](README_historical.md) describes an earlier interpretation.

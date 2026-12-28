@@ -1,0 +1,17 @@
+name: Reproduce public ALE cohort
+
+on: [push, pull_request, workflow_dispatch]
+
+jobs:
+  public-cohort:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - name: Test cohort checks
+        run: python -B -m unittest discover -s upstream_cohort/tests -v
+      - name: Rebuild and compare cohort
+        run: python -B upstream_cohort/run_cohort.py --output "$RUNNER_TEMP/public_ale_tiers.tsv"

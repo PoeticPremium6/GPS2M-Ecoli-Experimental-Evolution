@@ -14,6 +14,10 @@ The [manuscript reproduction package](manuscript_reproduction/README.md) contain
 
 The replay starts from frozen derived inputs. It reselects matched controls, recalculates structural tests and intervals, checks archived model and expression summaries, and regenerates the figures. That replay does not rebuild the original structural atlas, raw expression processing or metabolic optimizations. A separate [GuaD/BioB model-context workflow](upstream_model_context/README.md) reruns selected metabolic optimizations using the frozen model and medium.
 
+## Public ALE cohort reconstruction
+
+The [cohort workflow](upstream_cohort/README.md) rebuilds the public ALE record-inclusion tiers from frozen evidence tables; it does not retrieve the original source records.
+
 ## Historical repository
 
 The original Data, Figures and Scripts directories remain as historical material. Their [original README](README_historical.md) describes an earlier interpretation.

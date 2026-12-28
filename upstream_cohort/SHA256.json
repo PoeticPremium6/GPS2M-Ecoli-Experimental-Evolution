@@ -1,0 +1,10 @@
+{
+  ".gitattributes": "705fd4d6451a31d36b3df7de96f83f30ac976c9b4a6d1e51671d8e2f33e2d0da",
+  "README.md": "80111ccb9fb97369f4678aea79312ddfa208c0e8646347e84ad7541d4ad792be",
+  "inputs/experiment_conditions.tsv": "99a4d27192f8274151ab132bee2ed955620e0daa6506ccc16ff80926ce279198",
+  "inputs/experiment_links.tsv": "e47b2f0f7df024678b91e3c517bfb616bab709f13045a21d68d5b1e676f930d1",
+  "inputs/record_policy.tsv": "4eaa97424ec9e8fb528405193936a2e4ac8a4ab939041c746d12b31618515c31",
+  "reference/public_ale_tiers.tsv": "8bf4dc6a07dea70081b31ec22c72313ef6daadca4c215a32ecc260d2b021d9cc",
+  "run_cohort.py": "79829a4e583dfdfee1f348aed8f14e4f2d2e3a8e13afa7a8ad7ac6b800f4392f",
+  "tests/test_cohort.py": "e23cbc59b22f081a56fce49f573363c3d7eaeb0a1f8c9bde53f47a4927dd6508"
+}

@@ -22,6 +22,10 @@ The [cohort workflow](upstream_cohort/README.md) rebuilds the public ALE record-
 
 The [structural workflow](upstream_public_structure/README.md) rebuilds the public-mask matched controls and compares the six outcomes per cohort with the archived sensitivity analysis.
 
+## Structural atlas integrity
+
+The [sodium-label audit and repair](atlas_integrity/README.md) documents the missing labels and recreates corrected copies from the frozen atlas and original shard evidence.
+
 ## Historical repository
 
 The original Data, Figures and Scripts directories remain as historical material. Their [original README](README_historical.md) describes an earlier interpretation.

@@ -1,0 +1,5 @@
+gene	model_gene_id	target_reaction	gene_associated_reactions	structural_case	structural_metal	metal_distance_A	category
+guaD	b2883	GUAD	GUAD	guaD-H82Q(CAT>CAG)	ZN	2.0085	Zn-proximal primary candidate
+bioB	b0775	BTS5	BTS5	bioB-Y258C(TAC>TGC)	FE	7.8113	Fe-S-proximal primary candidate
+sodB	b1656	SPODM	SPODM	sodB-Y174H(TAT>CAT)	FE	7.4569	Fe-proximal primary candidate
+fucI	b2802	FCI	ARABDI|FCI	fucI-R363S(CGT>AGT)	MN	8.7071	metal-distal comparator (8.71 A)

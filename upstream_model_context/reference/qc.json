@@ -1,0 +1,31 @@
+{
+  "status": "PASS_NUMERICAL_CONTEXT_AUDIT",
+  "conditions": 5,
+  "biob_sensitivity_rows": 30,
+  "biob_fva_rows": 10,
+  "guanine_context_rows": 15,
+  "guanine_exchange_exists": true,
+  "biob_KO_tolerance_sensitive_conditions": [
+    "anaerobic_formate_nitrate"
+  ],
+  "fva_errors": [],
+  "guad_fva_errors": [],
+  "runtime_seconds": 9.8,
+  "source_sha256": {
+    "model": "b0f9199f048779bb08a14dfa6c09ec56d35b8750d2f99681980d0f098355fbf5",
+    "media": "411ed4bce97aa09416123b48e8e4dd7312a92810c321b25607eef393384635bb",
+    "stage8g_qc": "df567d464a8073dd5725b2e792b35d8159fc91841538b1829e979121908377af",
+    "stage8g_structural_GEM_mapping": "84521d54f31a2b60db67c5052f2d832f694121d48332b00e04b4974c2440dfe5",
+    "script": "78651688aedbbe4cfc2f6c0131a330f1e2e05b58d27708907378309c617b82c3"
+  },
+  "original_sources_modified": false,
+  "mutation_specific_kinetics_modelled": false,
+  "physical_metal_pools_modelled": false,
+  "oxygen_radical_stress_modelled": false,
+  "comments": [
+    "BioB knockout outcome may depend on GLPK numerical tolerances, particularly at low growth.",
+    "Guanine uptake availability is an exploratory substrate-capacity change, not a physiological medium measurement.",
+    "No guanine uptake was forced; no genetic effect assigned to GuaD H82Q.",
+    "No genotype-specific, metal-occupancy, or oxidative stress biology was calibrated."
+  ]
+}

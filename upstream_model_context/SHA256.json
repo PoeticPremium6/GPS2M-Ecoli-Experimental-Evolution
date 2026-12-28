@@ -1,0 +1,18 @@
+{
+  ".gitattributes": "705fd4d6451a31d36b3df7de96f83f30ac976c9b4a6d1e51671d8e2f33e2d0da",
+  "BIGG_MODEL_LICENSE.txt": "d6c3dae1be535ceef81973bb858f91cf43ef849282f6a8009692edef23c36eb2",
+  "README.md": "c886ebaf3c91534d0db37b64d54869c6fe04b89702f2d617c21607918ea62872",
+  "inputs/gem_condition_matrix.tsv": "411ed4bce97aa09416123b48e8e4dd7312a92810c321b25607eef393384635bb",
+  "inputs/iML1515.json": "b0f9199f048779bb08a14dfa6c09ec56d35b8750d2f99681980d0f098355fbf5",
+  "inputs/stage8g/qc.json": "df567d464a8073dd5725b2e792b35d8159fc91841538b1829e979121908377af",
+  "inputs/stage8g/structural_to_GEM_mapping.tsv": "84521d54f31a2b60db67c5052f2d832f694121d48332b00e04b4974c2440dfe5",
+  "reference/biob_bts5_near_optimal_fva.tsv": "6e3f49562e19ddbe9039f2ebcde5758420f9a29f73110c561cc6553842c4e268",
+  "reference/biob_tolerance_sensitivity.tsv": "a5b89ee68375df0041df6ef949739572356adef0975e7c6a5ef73b505e6c5bb2",
+  "reference/guad_guanine_context.tsv": "0b3d2c35ade3dee054b18e37f7f4a96ea659b58c0c0aa169e09285e8221fe685",
+  "reference/qc.json": "59631168112712e9d11c722b597cfe12f17881918f2f96dff6e6cb501524b4b8",
+  "requirements.txt": "0ed285b338d6e36599234e56a9e068d5b53c4bab720ad3e73776491e9dcc9a86",
+  "run_replay.py": "ec3d8062e4edefdd4e5df94ec4b8b6799be2b1b12b0d04dda11b481cf084a425",
+  "scripts/model_context.py": "1e62e6b52ec1c41f7d0dd530b41e9a6ccc4991234dacae4ab13992c552e5c688",
+  "source_script_sha256.txt": "78b588a52a01de10873ba9fda5d9811bc5ca4a1a0a5367c5a856b884e469de31",
+  "tests/test_replay.py": "69f5c4792c139228b206cb6921fdebeb1e8f5eac5dccb6977a7ebc849c1f3b22"
+}

@@ -12,7 +12,7 @@ The [manuscript reproduction package](manuscript_reproduction/README.md) contain
 - [Reproducibility status](manuscript_reproduction/REPRODUCIBILITY_STATUS.md)
 - [Source access and component terms](manuscript_reproduction/SOURCE_ACCESS.md)
 
-The replay starts from frozen derived inputs. It reselects matched controls, recalculates structural tests and intervals, checks archived model and expression summaries, and regenerates the figures. It does not rebuild the original structural atlas, raw expression processing or metabolic optimizations.
+The replay starts from frozen derived inputs. It reselects matched controls, recalculates structural tests and intervals, checks archived model and expression summaries, and regenerates the figures. That replay does not rebuild the original structural atlas, raw expression processing or metabolic optimizations. A separate [GuaD/BioB model-context workflow](upstream_model_context/README.md) reruns selected metabolic optimizations using the frozen model and medium.
 
 ## Historical repository
 

@@ -1,0 +1,6 @@
+condition_id	glucose_uptake	oxygen_uptake	nitrate_uptake	formate_uptake	interpretation
+aerobic_glucose_reference	10.0	20.0	0.0	0.0	Aerobic glucose reference.
+anaerobic_glucose	10.0	0.0	0.0	0.0	Fermentative anaerobic glucose control.
+anaerobic_glucose_nitrate	10.0	0.0	20.0	0.0	Primary nitrate-respiration condition.
+anaerobic_glucose_formate_nitrate	10.0	0.0	20.0	20.0	Nitrate respiration with exogenous formate.
+anaerobic_formate_nitrate	0.0	0.0	20.0	20.0	Electron-donor feasibility control; not assumed to support formate-only growth.

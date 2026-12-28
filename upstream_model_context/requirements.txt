@@ -1,0 +1,7 @@
+# Direct versions recorded on the HPC replay, Python 3.8.17.
+cobra==0.30.0
+optlang==1.8.2
+swiglpk==5.0.13
+numpy==1.24.4
+pandas==2.0.3
+scipy==1.10.1

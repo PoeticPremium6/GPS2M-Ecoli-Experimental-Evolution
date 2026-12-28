@@ -1,0 +1,26 @@
+{
+  "status": "PASS_FLUX_CONTEXT",
+  "model": "iML1515",
+  "cobra_version": "0.30.0",
+  "conditions": 5,
+  "target_genes": [
+    "guaD",
+    "bioB",
+    "sodB",
+    "fucI"
+  ],
+  "reaction_flux_rows": 20,
+  "knockout_rows": 40,
+  "fva_warning_rows": 0,
+  "all_baseline_growth_positive": true,
+  "source_sha256": {
+    "references/model_sources/bigg_iML1515/iML1515.json": "b0f9199f048779bb08a14dfa6c09ec56d35b8750d2f99681980d0f098355fbf5",
+    "data/interim/gem_me_simulation/current/outputs/gem_condition_matrix.tsv": "411ed4bce97aa09416123b48e8e4dd7312a92810c321b25607eef393384635bb",
+    "audits/gps2m_stage8/case_gate_v1_20261122T111039Z/metal_case_selection.tsv": "bb4fb0f4d1c35e8df05bf5acfcd87b924aef06e6e1a8d2f6a232a26891fb4406"
+  },
+  "original_sources_modified": false,
+  "allele_specific_mutant_effects_modelled": false,
+  "physical_metal_balance_modelled": false,
+  "ROS_homeostasis_biologically_parameterized": false,
+  "note": "Native media 99% optimal FVA and exact gene/reaction KO only; no variant activity measurements."
+}

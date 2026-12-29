@@ -53,3 +53,7 @@ Project-authored code is licensed under the [MIT licence](LICENSE). Third-party 
 ### Upstream SIFTS and distance calculations
 
 `upstream_mapping_sources/` contains portable SIFTS XML parsing and residue-to-metal distance scripts. Both were replayed against all archived shards on the HPC. Their external inputs and the remaining mapping-selection limitations are described in that directory.
+
+### Representative selection and shard preparation
+
+`upstream_selection/` contains the portable selection and preparation script. Its archived shard outputs were reproduced on the HPC; required external inputs and remaining provenance limits are described in that directory.

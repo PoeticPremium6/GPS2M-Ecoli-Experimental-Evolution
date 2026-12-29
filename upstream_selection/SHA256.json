@@ -1,0 +1,7 @@
+{
+    ".gitattributes":  "705fd4d6451a31d36b3df7de96f83f30ac976c9b4a6d1e51671d8e2f33e2d0da",
+    "README.md":  "1a99b81edbc0f52d56412f239dfe6e1d568bd97efa008c478f6995ea036b4c14",
+    "source_provenance.json":  "bb83a34e34dc613b26b42f79293abb7f3e8c0b5d414a5524a67615d54b79b737",
+    "sources/prepare_primary_distance_shards.py":  "8b461977ffd2473ecd13c7b7ca9a1207033fd7677623aeddba7e534990518f1d",
+    "tests/test_selection.py":  "dbd57a83f76f078fe589d4cb414cb843d278b3eb8f4ba26328052e2445f986a2"
+}

@@ -15,3 +15,6 @@ jobs:
         run: python -m pip install numpy==1.26.4 gemmi==0.7.4 lxml==5.4.0
       - name: Test XML parsing and distance calculation
         run: python -B -m unittest discover -s upstream_mapping_sources/tests -v
+
+      - name: Test representative selection
+        run: python -B -m unittest discover -s upstream_selection/tests -v

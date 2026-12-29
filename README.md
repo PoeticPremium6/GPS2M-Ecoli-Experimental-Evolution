@@ -49,3 +49,7 @@ Use Python 3.12 and follow the commands in the [analysis README](manuscript_repr
 ## Licence and source terms
 
 Project-authored code is licensed under the [MIT licence](LICENSE). Third-party materials retain their own terms; see the [licensing notes](manuscript_reproduction/LICENSE.md) and [source information](manuscript_reproduction/SOURCE_ACCESS.md).
+
+### Upstream SIFTS and distance calculations
+
+`upstream_mapping_sources/` contains portable SIFTS XML parsing and residue-to-metal distance scripts. Both were replayed against all archived shards on the HPC. Their external inputs and the remaining mapping-selection limitations are described in that directory.

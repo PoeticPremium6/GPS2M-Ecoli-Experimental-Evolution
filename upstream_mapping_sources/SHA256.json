@@ -1,0 +1,8 @@
+{
+    ".gitattributes":  "705fd4d6451a31d36b3df7de96f83f30ac976c9b4a6d1e51671d8e2f33e2d0da",
+    "README.md":  "a47616f233618b879e20d2c8c781459bc74064285f4fdedc4a60c3c1e0226905",
+    "source_provenance.json":  "903eb9c60eaeea705adc50b859fe6aa971092f9e74c0c002f1a227e86271e6b6",
+    "sources/compute_residue_metal_distances_shard.py":  "6b948ca65cdb0ee33dabf6a72d06796ad38513656c32b0fbae5fa69882c8c142",
+    "sources/parse_sifts_xml_shard.py":  "a6edebd1475ff73c2a2f64f68cc05f995cb701fc88140394e80032c0f0f9d552",
+    "tests/test_sources.py":  "b5178cac1a1f3a0f354544a02cbda3c95fcda27c10041133c8ae589ceaf09a86"
+}

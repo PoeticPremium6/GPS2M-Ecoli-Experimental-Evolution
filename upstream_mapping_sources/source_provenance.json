@@ -1,0 +1,12 @@
+{
+  "parse_sifts_xml_shard.py": {
+    "original_sha256": "6d606ab3c9fc862c28a62c484a47b48699485b73bc102db3c15de5282ff842e6",
+    "portable_sha256": "a6edebd1475ff73c2a2f64f68cc05f995cb701fc88140394e80032c0f0f9d552",
+    "change": "Removed cluster-specific sys.prefix check."
+  },
+  "compute_residue_metal_distances_shard.py": {
+    "original_sha256": "cc12a3e4b4f74c049d937fee0d3f6ae14bf0e22a3521194654a7eab15912ecac",
+    "portable_sha256": "6b948ca65cdb0ee33dabf6a72d06796ad38513656c32b0fbae5fa69882c8c142",
+    "change": "Removed cluster-specific sys.prefix check."
+  }
+}
